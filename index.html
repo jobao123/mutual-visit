@@ -88,6 +88,14 @@
       white-space: pre-wrap;
       overflow-wrap: anywhere;
     }
+    .draft-text { display: block; }
+    .draft-zh {
+      display: block;
+      margin-top: 8px;
+      color: var(--body);
+      font-size: 13px;
+      line-height: 1.6;
+    }
     .draft:active { transform: scale(0.985); }
     #go {
       margin-top: 48px;
@@ -317,12 +325,25 @@
       renderDrafts(person, card);
     }
 
+    function parseReply(item) {
+      if (typeof item === "string") {
+        var s = item.trim();
+        return s ? { text: s, zh: "" } : null;
+      }
+      if (!item || typeof item !== "object") return null;
+      var text = typeof item.text === "string" ? item.text.trim() : "";
+      if (!text) return null;
+      var zh = typeof item.zh === "string" ? item.zh.trim() : "";
+      return { text: text, zh: zh };
+    }
+
     function draftsOf(p) {
       var list = p && p.replies;
       if (!Array.isArray(list)) return [];
       var out = [];
-      list.forEach(function (s) {
-        if (typeof s === "string" && s.trim() && out.length < 2) out.push(s.trim());
+      list.forEach(function (item) {
+        var d = parseReply(item);
+        if (d && out.length < 2) out.push(d);
       });
       return out;
     }
@@ -337,11 +358,21 @@
         return;
       }
       box.hidden = false;
-      drafts.forEach(function (text) {
+      drafts.forEach(function (draft) {
         var btn = document.createElement("button");
         btn.type = "button";
         btn.className = "draft";
-        btn.textContent = text;
+        btn.dataset.text = draft.text;
+        var textEl = document.createElement("span");
+        textEl.className = "draft-text";
+        textEl.textContent = draft.text;
+        btn.appendChild(textEl);
+        if (draft.zh) {
+          var zhEl = document.createElement("span");
+          zhEl.className = "draft-zh";
+          zhEl.textContent = draft.zh;
+          btn.appendChild(zhEl);
+        }
         box.appendChild(btn);
       });
     }
@@ -415,7 +446,7 @@
     document.getElementById("drafts").addEventListener("click", function (e) {
       var btn = e.target.closest(".draft");
       if (!btn) return;
-      copyText(btn.textContent).then(function (ok) {
+      copyText(btn.dataset.text || "").then(function (ok) {
         if (ok) showToast();
       });
     });
