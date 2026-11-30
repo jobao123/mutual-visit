@@ -153,6 +153,23 @@
     }
     #toast.show { opacity: 1; }
     #toast[hidden] { display: none; }
+    #rate {
+      margin: 20px 0 0;
+      display: flex;
+      justify-content: center;
+      gap: 28px;
+    }
+    #rate[hidden] { display: none; }
+    #rate button {
+      border: 0;
+      background: none;
+      padding: 8px 12px;
+      font-size: 22px;
+      line-height: 1;
+      cursor: pointer;
+      opacity: 0.72;
+    }
+    #rate button:active { transform: scale(0.95); opacity: 1; }
     button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
   </style>
 </head>
@@ -164,6 +181,10 @@
       <p id="handle"></p>
       <p id="excerpt" hidden></p>
       <div id="drafts" hidden></div>
+      <div id="rate" hidden>
+        <button type="button" data-rating="up" aria-label="可以">👍</button>
+        <button type="button" data-rating="down" aria-label="不行">🗑️</button>
+      </div>
       <button type="button" id="go">去回复</button>
       <button type="button" id="next">下一个人</button>
       <button type="button" id="skip">换一条</button>
@@ -175,6 +196,7 @@
   <script>
   (function () {
     var TZ = "Asia/Shanghai";
+    var RATE_URL = "https://ntfy.sh/mvrjEfPXT3yoIjUAIL7TTbhIOuhFMNVdO6Q";
     var data = null;
     var date = null;
     var postIndex = {};
@@ -353,11 +375,14 @@
       box.innerHTML = "";
       var drafts = draftsOf(person);
       card.classList.toggle("has-drafts", drafts.length > 0);
+      var rate = document.getElementById("rate");
       if (!drafts.length) {
         box.hidden = true;
+        rate.hidden = true;
         return;
       }
       box.hidden = false;
+      rate.hidden = false;
       drafts.forEach(function (draft) {
         var btn = document.createElement("button");
         btn.type = "button";
@@ -403,8 +428,9 @@
     }
 
     var toastTimer;
-    function showToast() {
+    function showToast(msg) {
       var el = document.getElementById("toast");
+      if (msg) el.textContent = msg;
       el.hidden = false;
       el.classList.add("show");
       clearTimeout(toastTimer);
@@ -447,8 +473,55 @@
       var btn = e.target.closest(".draft");
       if (!btn) return;
       copyText(btn.dataset.text || "").then(function (ok) {
-        if (ok) showToast();
+        if (ok) showToast("已复制");
       });
+    });
+
+    var ratingBusy = false;
+    function sendRating(rating) {
+      if (ratingBusy) return;
+      var person = currentPerson();
+      if (!person) return;
+      if (rating !== "up" && rating !== "down") return;
+      var drafts = draftsOf(person);
+      if (!drafts.length) return;
+      var post = currentPost(person);
+      var payload = {
+        date: date,
+        rating: rating,
+        username: person.username || "",
+        name: person.name || "",
+        person_id: person.id || "",
+        post_url: post.post_url || person.post_url || "",
+        post_id: post.post_id || person.post_id || "",
+        excerpt: (post.excerpt || person.excerpt || "").trim(),
+        replies: drafts.map(function (d) {
+          var row = { text: d.text };
+          if (d.zh) row.zh = d.zh;
+          return row;
+        }),
+        at: new Date().toISOString()
+      };
+      ratingBusy = true;
+      fetch(RATE_URL, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=UTF-8" },
+        body: JSON.stringify(payload)
+      }).then(function (res) {
+        showToast(res.ok ? "已记下" : "没发成");
+      }).catch(function () {
+        showToast("没发成");
+      }).then(function () {
+        ratingBusy = false;
+      });
+    }
+
+    document.getElementById("rate").addEventListener("click", function (e) {
+      var btn = e.target.closest("button[data-rating]");
+      if (!btn) return;
+      e.preventDefault();
+      e.stopPropagation();
+      sendRating(btn.getAttribute("data-rating"));
     });
 
     document.getElementById("go").addEventListener("click", function () {
