@@ -1,0 +1,541 @@
+{
+  "date": "2026-11-30",
+  "tz": "Asia/Shanghai",
+  "updated_at": "2026-11-30T13:41:00+08:00",
+  "goal": 50,
+  "confirmed": {
+    "people": 11,
+    "replies": 14,
+    "by_user": [
+      {
+        "id": "2004592725472276480",
+        "username": "COU194982032450",
+        "name": "渡辺甲",
+        "replies_today": 3,
+        "status": "capped"
+      },
+      {
+        "id": "2105640403143905280",
+        "username": "iamtheQwen",
+        "name": "我是倩文",
+        "replies_today": 2,
+        "status": "capped"
+      },
+      {
+        "id": "2010957547424137218",
+        "username": "Smlay_ero",
+        "name": "smlay",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2095392916734976000",
+        "username": "elidlicom",
+        "name": "Litany（李丰一）",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2109841453648355328",
+        "username": "XuK512520",
+        "name": "许可之",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1937489637389533186",
+        "username": "mspd4100",
+        "name": "鸡骑猫",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2101544198839394304",
+        "username": "mylesBaiM",
+        "name": "myles bsi",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1533713706122907648",
+        "username": "poolmoon6",
+        "name": "寒塘poolmoon",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1744722596225290240",
+        "username": "hboot0230",
+        "name": "hboot",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": null,
+        "username": "wjf110",
+        "name": "好家伙",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": null,
+        "username": "SpaceX",
+        "name": "SpaceX",
+        "replies_today": 1,
+        "status": "one"
+      }
+    ]
+  },
+  "queue": [
+    {
+      "id": "522894773",
+      "username": "_iNSlog",
+      "name": "How",
+      "post_id": "2127193927040352270",
+      "post_url": "https://x.com/_iNSlog/status/2127193927040352270",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "2071570470512508928",
+      "username": "ABCDMMviha",
+      "name": "倾城一笑",
+      "post_id": "2122147280967107014",
+      "post_url": "https://x.com/ABCDMMviha/status/2122147280967107014",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1451633392009744391",
+      "username": "AbdulMu09708501",
+      "name": "Shawon MN",
+      "post_id": "2127258604130767180",
+      "post_url": "https://x.com/AbdulMu09708501/status/2127258604130767180",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "2098238428827844608",
+      "username": "ASHyy240113",
+      "name": "Ash",
+      "post_id": "2127233978713432069",
+      "post_url": "https://x.com/ASHyy240113/status/2127233978713432069",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "2032662831389356034",
+      "username": "asi5201",
+      "name": "大鸟哥",
+      "post_id": "2127276274288640276",
+      "post_url": "https://x.com/asi5201/status/2127276274288640276",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "2065708774334332928",
+      "username": "awe0_io",
+      "name": "阿零",
+      "post_id": "2127251167159955630",
+      "post_url": "https://x.com/awe0_io/status/2127251167159955630",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1751388921618112512",
+      "username": "botcatbro",
+      "name": "bot哥",
+      "post_id": "2127265757730148780",
+      "post_url": "https://x.com/botcatbro/status/2127265757730148780",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1963860413394882560",
+      "username": "CCTechNotes1917",
+      "name": "CC｜科技札记",
+      "post_id": "2127207863953334635",
+      "post_url": "https://x.com/CCTechNotes1917/status/2127207863953334635",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "2108535159125651456",
+      "username": "Colin_4270",
+      "name": "Colin",
+      "post_id": "2127032149538975856",
+      "post_url": "https://x.com/Colin_4270/status/2127032149538975856",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "839794170688479232",
+      "username": "culKitten",
+      "name": "CatsFriends",
+      "post_id": "2127266379472449762",
+      "post_url": "https://x.com/culKitten/status/2127266379472449762",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1892941824597389312",
+      "username": "DawnFrank90917",
+      "name": "牛得华",
+      "post_id": "2126955827634593889",
+      "post_url": "https://x.com/DawnFrank90917/status/2126955827634593889",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "2018341978963156993",
+      "username": "EastgoCC",
+      "name": "Eastgo",
+      "post_id": "2127252221230518533",
+      "post_url": "https://x.com/EastgoCC/status/2127252221230518533",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1652146539232653312",
+      "username": "Edwardbkkh",
+      "name": "Edward 柯乐",
+      "post_id": "2127273476444819864",
+      "post_url": "https://x.com/Edwardbkkh/status/2127273476444819864",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1980930984951394304",
+      "username": "FuRen86266",
+      "name": "半仙",
+      "post_id": "2127273923033104490",
+      "post_url": "https://x.com/FuRen86266/status/2127273923033104490",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1492552952074338304",
+      "username": "fzc8848848",
+      "name": "Zichao 🐸",
+      "post_id": "2127021254972494230",
+      "post_url": "https://x.com/fzc8848848/status/2127021254972494230",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1750171112007155712",
+      "username": "heitieya",
+      "name": "黑铁",
+      "post_id": "2127266497294987711",
+      "post_url": "https://x.com/heitieya/status/2127266497294987711",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "866957209879535616",
+      "username": "hgp_han",
+      "name": "Peng.works｜摸鱼设计师",
+      "post_id": "2127274273962394108",
+      "post_url": "https://x.com/hgp_han/status/2127274273962394108",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1020518828092952581",
+      "username": "hip958",
+      "name": "嗨皮hipi (互)",
+      "post_id": "2126612210067907065",
+      "post_url": "https://x.com/hip958/status/2126612210067907065",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1880796500735000576",
+      "username": "iecbearli",
+      "name": "白熊发疯君",
+      "post_id": "2127244906964087130",
+      "post_url": "https://x.com/iecbearli/status/2127244906964087130",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1092451779072090112",
+      "username": "ItsShangqi",
+      "name": "祝商祺|AI与数码",
+      "post_id": "2127194145106329965",
+      "post_url": "https://x.com/ItsShangqi/status/2127194145106329965",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "2035032829999075328",
+      "username": "Jack_FluxAI",
+      "name": "Jack Flux",
+      "post_id": "2127223904892752259",
+      "post_url": "https://x.com/Jack_FluxAI/status/2127223904892752259",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "2054487610220011520",
+      "username": "JackruoX",
+      "name": "西罗",
+      "post_id": "2127200242399621224",
+      "post_url": "https://x.com/JackruoX/status/2127200242399621224",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1518923771775787012",
+      "username": "Jason85885174",
+      "name": "林奇Lynch",
+      "post_id": "2127275357674086581",
+      "post_url": "https://x.com/Jason85885174/status/2127275357674086581",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1667454947259211779",
+      "username": "jiam58",
+      "name": "C",
+      "post_id": "2127140536813510790",
+      "post_url": "https://x.com/jiam58/status/2127140536813510790",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1086906465988763650",
+      "username": "JTao1994",
+      "name": "一定会自由",
+      "post_id": "2126792953079402698",
+      "post_url": "https://x.com/JTao1994/status/2126792953079402698",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1672419552666460160",
+      "username": "lixinbao_X",
+      "name": "Simbao",
+      "post_id": "2127275685412794369",
+      "post_url": "https://x.com/lixinbao_X/status/2127275685412794369",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1401384416417501184",
+      "username": "lzy230202",
+      "name": "理智🐑",
+      "post_id": "2127275430805676048",
+      "post_url": "https://x.com/lzy230202/status/2127275430805676048",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1869225302821629953",
+      "username": "morisewing",
+      "name": "Mori",
+      "post_id": "2127268297158848606",
+      "post_url": "https://x.com/morisewing/status/2127268297158848606",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1989908541403246592",
+      "username": "MrSuccess08",
+      "name": "至功先生",
+      "post_id": "2127270750096851305",
+      "post_url": "https://x.com/MrSuccess08/status/2127270750096851305",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1843663420169854976",
+      "username": "nirox0216",
+      "name": "NiRox｜美股实盘·出海工具",
+      "post_id": "2127273538352779739",
+      "post_url": "https://x.com/nirox0216/status/2127273538352779739",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1689995966047465472",
+      "username": "NpieAI",
+      "name": "嗯哌AI",
+      "post_id": "2127256170620735731",
+      "post_url": "https://x.com/NpieAI/status/2127256170620735731",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "2095722313744601088",
+      "username": "Rennix7t",
+      "name": "三分钟懂行",
+      "post_id": "2126679451304161363",
+      "post_url": "https://x.com/Rennix7t/status/2126679451304161363",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1720851554343989248",
+      "username": "RJasonHA",
+      "name": "Fries",
+      "post_id": "2126996367189156183",
+      "post_url": "https://x.com/RJasonHA/status/2126996367189156183",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "2053733184517677056",
+      "username": "Rk1ngggg",
+      "name": "R&K",
+      "post_id": "2127275616986649040",
+      "post_url": "https://x.com/Rk1ngggg/status/2127275616986649040",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "2115677235122409473",
+      "username": "roreuslee",
+      "name": "百里大右",
+      "post_id": "2126589216935297168",
+      "post_url": "https://x.com/roreuslee/status/2126589216935297168",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1483470205762551808",
+      "username": "RoyceLee597",
+      "name": "Royce Lee",
+      "post_id": "2124882573386195358",
+      "post_url": "https://x.com/RoyceLee597/status/2124882573386195358",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1976692405287170048",
+      "username": "sekurimrs",
+      "name": "sekuri(薄肌养成版）",
+      "post_id": "2127035965881700361",
+      "post_url": "https://x.com/sekurimrs/status/2127035965881700361",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1901144333719683072",
+      "username": "shengtang135754",
+      "name": "麦麦提",
+      "post_id": "2127271626534478291",
+      "post_url": "https://x.com/shengtang135754/status/2127271626534478291",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "2071871914533068800",
+      "username": "swordBluesy",
+      "name": "剑的 AI 实验室",
+      "post_id": "2127265636233408809",
+      "post_url": "https://x.com/swordBluesy/status/2127265636233408809",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "2059782307893141504",
+      "username": "ulgqob",
+      "name": "一飞冲天",
+      "post_id": "2126483607468585426",
+      "post_url": "https://x.com/ulgqob/status/2126483607468585426",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "2054406660282875904",
+      "username": "wdhxts",
+      "name": "麻园老喵 🙀🐾",
+      "post_id": "2127245081438831068",
+      "post_url": "https://x.com/wdhxts/status/2127245081438831068",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "705728771186294786",
+      "username": "williamdotai",
+      "name": "William-Xu",
+      "post_id": "2127250847822454808",
+      "post_url": "https://x.com/williamdotai/status/2127250847822454808",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1808167839498706944",
+      "username": "willwang_xx",
+      "name": "Comi",
+      "post_id": "2127266372325433701",
+      "post_url": "https://x.com/willwang_xx/status/2127266372325433701",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "2006279851385540608",
+      "username": "wjamdoing",
+      "name": "modigliani",
+      "post_id": "2127264952935411873",
+      "post_url": "https://x.com/wjamdoing/status/2127264952935411873",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "2106376228202766336",
+      "username": "woshiyiziyu",
+      "name": "我是一只鱼",
+      "post_id": "2127240846542274995",
+      "post_url": "https://x.com/woshiyiziyu/status/2127240846542274995",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1555791894742908929",
+      "username": "xiaoer_w",
+      "name": "暴躁快递哥",
+      "post_id": "2127275732246389239",
+      "post_url": "https://x.com/xiaoer_w/status/2127275732246389239",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1905932760570855424",
+      "username": "xiaojia77888",
+      "name": "小家",
+      "post_id": "2127246697109873041",
+      "post_url": "https://x.com/xiaojia77888/status/2127246697109873041",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1439549208969744390",
+      "username": "XiaotiaoWang",
+      "name": "Pei",
+      "post_id": "2127274362189549988",
+      "post_url": "https://x.com/XiaotiaoWang/status/2127274362189549988",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "965707616843370497",
+      "username": "yikailu",
+      "name": "yikailu",
+      "post_id": "2126358701439410617",
+      "post_url": "https://x.com/yikailu/status/2126358701439410617",
+      "excerpt": "",
+      "alt_posts": []
+    },
+    {
+      "id": "1844033451261059072",
+      "username": "ymer66",
+      "name": "Ymer",
+      "post_id": "2127275468475019616",
+      "post_url": "https://x.com/ymer66/status/2127275468475019616",
+      "excerpt": "",
+      "alt_posts": []
+    }
+  ]
+}
