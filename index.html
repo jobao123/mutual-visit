@@ -103,6 +103,19 @@
     }
     #card.has-drafts #go { margin-top: 28px; }
     #go:active { transform: scale(0.985); }
+    #next {
+      margin-top: 12px;
+      width: 100%;
+      height: 52px;
+      border: 1px solid var(--ink);
+      border-radius: 999px;
+      background: transparent;
+      color: var(--ink);
+      font: inherit;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    #next:active { transform: scale(0.985); }
     #skip {
       margin-top: 16px;
       border: 0;
@@ -144,6 +157,7 @@
       <p id="excerpt" hidden></p>
       <div id="drafts" hidden></div>
       <button type="button" id="go">去回复</button>
+      <button type="button" id="next">下一个人</button>
       <button type="button" id="skip">换一条</button>
     </section>
     <section id="done" hidden></section>
@@ -156,6 +170,7 @@
     var data = null;
     var date = null;
     var postIndex = {};
+    var pinnedKey = null;
 
     function todayStr() {
       return new Intl.DateTimeFormat("en-CA", {
@@ -259,11 +274,21 @@
       });
     }
 
+    function personByKey(k) {
+      if (!k || !data) return null;
+      return byKey(data.queue || [])[k] || null;
+    }
+
     function currentPerson() {
-      var goal = data.goal || 50;
-      if (progressCount() >= goal) return null;
+      if (!data) return null;
+      var pinned = personByKey(pinnedKey);
+      if (pinned) return pinned;
+      pinnedKey = null;
+      if (progressCount() >= (data.goal || 50)) return null;
       var left = remaining();
-      return left[0] || null;
+      var person = left[0] || null;
+      if (person) pinnedKey = keyOf(person);
+      return person;
     }
 
     function render() {
@@ -358,10 +383,16 @@
       }, 1200);
     }
 
-    function openAndAdvance(person) {
+    function openPost(person) {
       var post = currentPost(person);
       if (post.post_url) window.open(post.post_url, "x-reply");
-      markOpened(person, post);
+    }
+
+    function goNext() {
+      var person = currentPerson();
+      if (!person) return;
+      markOpened(person, currentPost(person));
+      pinnedKey = null;
       render();
     }
 
@@ -384,19 +415,19 @@
     document.getElementById("drafts").addEventListener("click", function (e) {
       var btn = e.target.closest(".draft");
       if (!btn) return;
-      var person = currentPerson();
-      if (!person) return;
-      var text = btn.textContent;
-      copyText(text).then(function (ok) {
+      copyText(btn.textContent).then(function (ok) {
         if (ok) showToast();
       });
-      openAndAdvance(person);
     });
 
     document.getElementById("go").addEventListener("click", function () {
       var person = currentPerson();
       if (!person) return;
-      openAndAdvance(person);
+      openPost(person);
+    });
+
+    document.getElementById("next").addEventListener("click", function () {
+      goNext();
     });
 
     document.getElementById("skip").addEventListener("click", function () {
@@ -410,6 +441,7 @@
       } else {
         postIndex[k] = 0;
         moveToEnd(person);
+        pinnedKey = null;
       }
       render();
     });
