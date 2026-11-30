@@ -296,7 +296,7 @@
       date = wanted;
       var fallback = parseFallback();
       try {
-        var res = await fetch("./" + wanted + ".json", { cache: "no-store" });
+        var res = await fetch("./" + wanted + ".json?t=" + Date.now(), { cache: "no-store" });
         if (res.ok) {
           data = await res.json();
           if (data && data.date) date = data.date;
