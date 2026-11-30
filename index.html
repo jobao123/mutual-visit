@@ -97,7 +97,14 @@
       line-height: 1.6;
     }
     .draft:active { transform: scale(0.985); }
+    h1 a, #handle a {
+      color: inherit;
+      text-decoration: none;
+    }
     #go {
+      display: flex;
+      align-items: center;
+      justify-content: center;
       margin-top: 48px;
       width: 100%;
       height: 52px;
@@ -107,7 +114,13 @@
       color: var(--bg);
       font: inherit;
       font-size: 16px;
+      text-decoration: none;
       cursor: pointer;
+    }
+    #go:not([href]) {
+      opacity: 0.4;
+      pointer-events: none;
+      cursor: default;
     }
     #card.has-drafts #go { margin-top: 28px; }
     #go:active { transform: scale(0.985); }
@@ -170,22 +183,22 @@
       opacity: 0.72;
     }
     #rate button:active { transform: scale(0.95); opacity: 1; }
-    button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+    button:focus-visible, a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
   </style>
 </head>
 <body>
   <main>
     <p id="progress">今天 — / 50</p>
     <section id="card" hidden>
-      <h1 id="name"></h1>
-      <p id="handle"></p>
+      <h1><a id="name" target="x-reply" rel="noopener"></a></h1>
+      <p id="handle"><a target="x-reply" rel="noopener"></a></p>
       <p id="excerpt" hidden></p>
       <div id="drafts" hidden></div>
       <div id="rate" hidden>
         <button type="button" data-rating="up" aria-label="可以">👍</button>
         <button type="button" data-rating="down" aria-label="不行">🗑️</button>
       </div>
-      <button type="button" id="go">去回复</button>
+      <a id="go" target="x-reply" rel="noopener">去回复</a>
       <button type="button" id="next">下一个人</button>
       <button type="button" id="skip">换一条</button>
     </section>
@@ -337,14 +350,32 @@
       done.hidden = true;
       card.hidden = false;
       document.getElementById("name").textContent = person.name || person.username || "";
-      document.getElementById("handle").textContent = person.username ? "@" + person.username : "";
+      var handle = document.getElementById("handle");
+      var handleLink = handle.querySelector("a");
+      handleLink.textContent = person.username ? "@" + person.username : "";
       var post = currentPost(person);
       var excerpt = document.getElementById("excerpt");
       var text = (post.excerpt || "").trim();
       excerpt.hidden = !text;
       excerpt.textContent = text;
+      setPostLinks(post.post_url || person.post_url || "");
       card.dataset.key = keyOf(person);
       renderDrafts(person, card);
+    }
+
+    function setPostLinks(url) {
+      var handleLink = document.querySelector("#handle a");
+      var nodes = [document.getElementById("go"), document.getElementById("name"), handleLink];
+      nodes.forEach(function (el) {
+        if (!el) return;
+        if (url) {
+          el.href = url;
+          el.target = "x-reply";
+          el.rel = "noopener";
+        } else {
+          el.removeAttribute("href");
+        }
+      });
     }
 
     function parseReply(item) {
@@ -440,11 +471,6 @@
       }, 1200);
     }
 
-    function openPost(person) {
-      var post = currentPost(person);
-      if (post.post_url) window.open(post.post_url, "x-reply");
-    }
-
     function goNext() {
       var person = currentPerson();
       if (!person) return;
@@ -522,12 +548,6 @@
       e.preventDefault();
       e.stopPropagation();
       sendRating(btn.getAttribute("data-rating"));
-    });
-
-    document.getElementById("go").addEventListener("click", function () {
-      var person = currentPerson();
-      if (!person) return;
-      openPost(person);
     });
 
     document.getElementById("next").addEventListener("click", function () {
