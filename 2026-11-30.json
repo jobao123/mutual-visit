@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "tz": "Asia/Shanghai",
-  "updated_at": "2026-11-30T13:41:00+08:00",
+  "updated_at": "2026-11-30T15:07:19+08:00",
   "goal": 50,
   "confirmed": {
     "people": 11,
@@ -93,8 +93,12 @@
       "name": "How",
       "post_id": "2127193927040352270",
       "post_url": "https://x.com/_iNSlog/status/2127193927040352270",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "退订了 Google AI Pro 的年费，问这样做得对不对。",
+      "alt_posts": [],
+      "replies": [
+        "退年费比注销谷歌账号干脆多了。账号要是被封，那才是全世界最麻烦的事。",
+        "退年费对不对，外人不好拍板。Google AI Pro 这钱，得看自己一个月能用掉多少。"
+      ]
     },
     {
       "id": "2071570470512508928",
@@ -102,8 +106,12 @@
       "name": "倾城一笑",
       "post_id": "2122147280967107014",
       "post_url": "https://x.com/ABCDMMviha/status/2122147280967107014",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "NTT 做了主权型网安模型，源码不用外发就能查漏洞；CyberGym 150 道破坏题上，成功率从 48% 提到 63%。",
+      "alt_posts": [],
+      "replies": [
+        "源码不用外发就能跑，这点比涨那 15 个点更关键。NTT 是把模型关在自己地盘里。",
+        "CyberGym 150 道题从 48% 干到 63%，提升是真的。可基准漂亮，跟自己源码上的实战还不是一回事。"
+      ]
     },
     {
       "id": "1451633392009744391",
@@ -111,8 +119,12 @@
       "name": "Shawon MN",
       "post_id": "2127258604130767180",
       "post_url": "https://x.com/AbdulMu09708501/status/2127258604130767180",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "Explored the TermiX marketplace: agents offer paid services such as GoPlus DeepScan from $99 and website extraction from $1, but a listing is not proof the job was delivered.",
+      "alt_posts": [],
+      "replies": [
+        "A $1 scrape and a $99 DeepScan on the same board already tells you this market is still all over the place.",
+        "I'd trust GoPlus DeepScan more once I can see completed jobs and pass rates, not just the $99 starting price."
+      ]
     },
     {
       "id": "2098238428827844608",
@@ -120,8 +132,12 @@
       "name": "Ash",
       "post_id": "2127233978713432069",
       "post_url": "https://x.com/ASHyy240113/status/2127233978713432069",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "反复收到 Numberblocks 里 6 和 7 在跳舞的动图，在问这到底是什么意思。",
+      "alt_posts": [],
+      "replies": [
+        "これ Numberblocks の 6 と 7 だよね。ずっと送ってくるの、意味不明すぎる。",
+        "6 と 7 が踊ってるだけなのに何度も届くの、逆に怖い。スタンプの連投かな。"
+      ]
     },
     {
       "id": "2032662831389356034",
@@ -129,8 +145,12 @@
       "name": "大鸟哥",
       "post_id": "2127276274288640276",
       "post_url": "https://x.com/asi5201/status/2127276274288640276",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "以前觉得上班最累的是老板催；自己干 X 才发现，没人催的时候自己比老板还狠。",
+      "alt_posts": [],
+      "replies": [
+        "自己干 X 比老板催更磨人。连 1 小时下班点都没有。",
+        "没人催反而停不下来，这点我信。X 这活，是自己跟自己较劲。"
+      ]
     },
     {
       "id": "2065708774334332928",
@@ -138,8 +158,12 @@
       "name": "阿零",
       "post_id": "2127251167159955630",
       "post_url": "https://x.com/awe0_io/status/2127251167159955630",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "用同一条 SVG 鹈鹕骑车（赛博朋克、单文件 HTML）提示词，测了 Gemini 4 的 Hydron-High、Neon-high、Argon-high。",
+      "alt_posts": [],
+      "replies": [
+        "Argon-high 这只鹈鹕直接标到 220.5 km/h，控件也最多。三个里面它最花。",
+        "同一条鹈鹕骑车提示词，Hydron 才 72 km/h，Neon 到了 100。差的是完成度，不是懂不懂题。"
+      ]
     },
     {
       "id": "1751388921618112512",
@@ -147,8 +171,12 @@
       "name": "bot哥",
       "post_id": "2127265757730148780",
       "post_url": "https://x.com/botcatbro/status/2127265757730148780",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "截了户晨风的线下见面预约：早鸟价 3000 元/小时，常规价 5000 元/小时，12 月 11 到 14 日在上海、杭州等六城开放预约。",
+      "alt_posts": [],
+      "replies": [
+        "早鸟都要 3000 元一小时，常规还 5000。见户子这价，真不是随便聊两句的局。",
+        "12 月 11 到 14 日六城就这四天。档期比价更死。"
+      ]
     },
     {
       "id": "1963860413394882560",
@@ -156,8 +184,12 @@
       "name": "CC｜科技札记",
       "post_id": "2127207863953334635",
       "post_url": "https://x.com/CCTechNotes1917/status/2127207863953334635",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "21 位顶级密码学家组建 Cryptography Incident Review Group，为“密码被破”做应急；Anthropic 工程师 Steve Weis 发帖后浏览冲到百万级。目前没有任何官方确认实际破解。",
+      "alt_posts": [],
+      "replies": [
+        "Steve Weis 自己都说了，这不是 Anthropic 的声明，也没有实际破解。演习先做起来，不代表锁已经被打开了。",
+        "浏览冲到百万级，多半是被“AI 破加密”四个字吓到的。Weis 要是没把未确认写清，这帖会更慌。"
+      ]
     },
     {
       "id": "2108535159125651456",
@@ -165,8 +197,12 @@
       "name": "Colin",
       "post_id": "2127032149538975856",
       "post_url": "https://x.com/Colin_4270/status/2127032149538975856",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "问有没有为追一个人特意学的技能，结果反而变成了自己的特长。",
+      "alt_posts": [],
+      "replies": [
+        "为 1 个人去学最后留下的往往是技能。特长这两个字，有时候就是这么来的。",
+        "技能留下了，人没留下，这种反转最好笑。当时要是没肯为那 1 个人花时间，后来也没这特长。"
+      ]
     },
     {
       "id": "839794170688479232",
@@ -174,17 +210,12 @@
       "name": "CatsFriends",
       "post_id": "2127266379472449762",
       "post_url": "https://x.com/culKitten/status/2127266379472449762",
-      "excerpt": "",
-      "alt_posts": []
-    },
-    {
-      "id": "1892941824597389312",
-      "username": "DawnFrank90917",
-      "name": "牛得华",
-      "post_id": "2126955827634593889",
-      "post_url": "https://x.com/DawnFrank90917/status/2126955827634593889",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "一条无文字视频：一只灰纹小猫坐在米色毯子上，抬头看镜头，片长约 20 秒。",
+      "alt_posts": [],
+      "replies": [
+        "这只小猫抬头看镜头的样子，20 秒都够看完还想再看。毯子都成它的舞台了。",
+        "不配一个字，就靠这一只灰纹小猫撑完这 20 秒。往上瞄的那一眼太准了。"
+      ]
     },
     {
       "id": "2018341978963156993",
@@ -192,17 +223,12 @@
       "name": "Eastgo",
       "post_id": "2127252221230518533",
       "post_url": "https://x.com/EastgoCC/status/2127252221230518533",
-      "excerpt": "",
-      "alt_posts": []
-    },
-    {
-      "id": "1652146539232653312",
-      "username": "Edwardbkkh",
-      "name": "Edward 柯乐",
-      "post_id": "2127273476444819864",
-      "post_url": "https://x.com/Edwardbkkh/status/2127273476444819864",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "英国《金融时报》引 DeepMind 负责人 Koray Kavukcuoglu：最近进步来自模型开始递归自我改进；他也强调谷歌不会完全放弃人工监督。",
+      "alt_posts": [],
+      "replies": [
+        "Koray 把跃升归到递归自我改进，这句话分量不轻。可他又补了谷歌不会放弃人工监督，说明他们自己也没敢全放手。",
+        "《金融时报》这采访，重点不是更快出模型。是 DeepMind 自己承认，模型已经在改模型了。"
+      ]
     },
     {
       "id": "1980930984951394304",
@@ -210,8 +236,12 @@
       "name": "半仙",
       "post_id": "2127273923033104490",
       "post_url": "https://x.com/FuRen86266/status/2127273923033104490",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "问 X 账号要不要设固定人设，还是今天聊商业、明天聊生活、后天聊热点；过度垂直是否真的有利于涨粉。",
+      "alt_posts": [],
+      "replies": [
+        "固定人设我是不太信的。不必非切成只聊 1 个赛道。",
+        "今天商业、明天生活、后天热点，这 3 条线换着聊，比死卡人设自然。"
+      ]
     },
     {
       "id": "1492552952074338304",
@@ -219,8 +249,12 @@
       "name": "Zichao 🐸",
       "post_id": "2127021254972494230",
       "post_url": "https://x.com/fzc8848848/status/2127021254972494230",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "谷歌 Gemini 团队开源演示技能库 google-gemini/demolab，已到 2.2K Star；内含 deep-research（盲测胜率超 90%）和 gemini-frontend-design（官方实测胜率 67%，对比第三方赢 75%），兼容 Antigravity、Claude Code、Cursor、Codex。",
+      "alt_posts": [],
+      "replies": [
+        "demolab 里 deep-research 才二十来行，盲测胜率却说超 90%。短技能能扛事，这点倒像真的。",
+        "前端那个官方实测 67%，跟第三方比再赢 75%。要是 Antigravity 和 Codex 都能装，这仓库倒值得看一眼。"
+      ]
     },
     {
       "id": "1750171112007155712",
@@ -228,8 +262,12 @@
       "name": "黑铁",
       "post_id": "2127266497294987711",
       "post_url": "https://x.com/heitieya/status/2127266497294987711",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "Anthropic 十月把 API 价格砍半，月费用户不受益；艾斯曼指出营收增速从二季度环比 145% 掉到三季度 45%、营收 168 亿美元，并把原因归到企业转用更便宜的中国开放权重模型。Ramp 称降价后额外用量没起来。",
+      "alt_posts": [],
+      "replies": [
+        "API 砍一半，月费用户一分吃不到。168 亿美元营收，跟订 Claude 月费的人本来就不是同一本账。",
+        "二季度环比 145%，三季度只剩 45%，这才是艾斯曼盯上的点。价格减半却换不来加倍用量，Ramp 这两个月说的挺刺耳。"
+      ]
     },
     {
       "id": "866957209879535616",
@@ -237,8 +275,12 @@
       "name": "Peng.works｜摸鱼设计师",
       "post_id": "2127274273962394108",
       "post_url": "https://x.com/hgp_han/status/2127274273962394108",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "甲方说 logo 再大一点，问要多大，对方拿两根手指在图上比划后把截图发过来；现在连对方手机还剩多少电都看见了。",
+      "alt_posts": [],
+      "replies": [
+        "两根手指在图上比划，还把电量一起截进来了。logo 要多大，这回倒是量得挺准。",
+        "连手机还剩多少电都暴露了，这截图也太实在。比划比写 20 个字的修改意见还快。"
+      ]
     },
     {
       "id": "1020518828092952581",
@@ -246,8 +288,12 @@
       "name": "嗨皮hipi (互)",
       "post_id": "2126612210067907065",
       "post_url": "https://x.com/hip958/status/2126612210067907065",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "配文「没事看看片」，视频约 14 秒，画面是一只小动物在热带植物和灯串下往树上爬，不是影视片。",
+      "alt_posts": [],
+      "replies": [
+        "看片这两个字用在这儿太损了。14 秒里那只小东西往树上爬，比预告片还安静。",
+        "灯串下面那棵树，倒真有点电影院的意思。14 秒看成观察动物，这标题骗得挺开心。"
+      ]
     },
     {
       "id": "1880796500735000576",
@@ -255,8 +301,12 @@
       "name": "白熊发疯君",
       "post_id": "2127244906964087130",
       "post_url": "https://x.com/iecbearli/status/2127244906964087130",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "分享应急改图办法：AI 出的海报很难改细节，让模型同步输出 SVG，就能进 PS 等软件自己改；并说没经历过 10 个甲方，真得不出这经验。",
+      "alt_posts": [],
+      "replies": [
+        "同步输出 SVG 这招我认。甲方一改细节，总不能再跟模型耗 10 个来回。",
+        "没扛过 10 个甲方，还真想不出还得顺便要一份 SVG。原图没有的时候，这能救一场。"
+      ]
     },
     {
       "id": "1092451779072090112",
@@ -264,8 +314,12 @@
       "name": "祝商祺|AI与数码",
       "post_id": "2127194145106329965",
       "post_url": "https://x.com/ItsShangqi/status/2127194145106329965",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "早期鼠标底下不是滚球，是两组互相垂直的轮子，后来才到滚球再光学；觉得最大的进步是终于不用靠清理那颗球，劝光标好好走路。",
+      "alt_posts": [],
+      "replies": [
+        "终于不用清理那颗球了，这才叫进步。早期那两组轮子，听着就费手。",
+        "从两组轮子到滚球再光学，外形一直在变。可让人松口气的，是光标再也不靠那颗脏球走路了。"
+      ]
     },
     {
       "id": "2035032829999075328",
@@ -273,8 +327,12 @@
       "name": "Jack Flux",
       "post_id": "2127223904892752259",
       "post_url": "https://x.com/Jack_FluxAI/status/2127223904892752259",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "说以后谷歌 AI 都不敢用大号开了，因为在 Antigravity 里违规后，整个谷歌服务都用不了。",
+      "alt_posts": [],
+      "replies": [
+        "谷歌账号被封，真是世界上最麻烦的事。Antigravity 一违规，把邮箱和网盘一起拖进去，也太狠了。",
+        "用大号开反重力，风险是真的。违规惩罚要是能限定在 Gemini，也不至于整个谷歌服务一起停。"
+      ]
     },
     {
       "id": "2054487610220011520",
@@ -282,8 +340,12 @@
       "name": "西罗",
       "post_id": "2127200242399621224",
       "post_url": "https://x.com/JackruoX/status/2127200242399621224",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "早上好，问大家是不是都还没起床，已经在肝 X。",
+      "alt_posts": [],
+      "replies": [
+        "早上好还在肝 X，也太拼了。这作息，闹钟都要让路。",
+        "还没起床就刷时间线，这我熟。第一条先问谁在肝 X，评论区怕是比床头还热闹。"
+      ]
     },
     {
       "id": "1518923771775787012",
@@ -291,8 +353,12 @@
       "name": "林奇Lynch",
       "post_id": "2127275357674086581",
       "post_url": "https://x.com/Jason85885174/status/2127275357674086581",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "不懂就问：AI 写代码、写文案越来越快，可把需求讲清楚还是最耗时。",
+      "alt_posts": [],
+      "replies": [
+        "把需求讲清楚比让 AI 写代码更耗时。1 句没说清，后面写得再快也得重来。",
+        "文案出得再快也卡在需求没讲清。这 1 关不过，模型快也白快。"
+      ]
     },
     {
       "id": "1667454947259211779",
@@ -300,8 +366,12 @@
       "name": "C",
       "post_id": "2127140536813510790",
       "post_url": "https://x.com/jiam58/status/2127140536813510790",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "发誓凌晨的 X 最好看，看到了久违的内容，很怀念。",
+      "alt_posts": [],
+      "replies": [
+        "凌晨的 X 是更好看，水更少。久违这两个字，我懂。",
+        "白天那波热帖过完就散了，凌晨的 X 反而能翻到人在说话。这点怀念，我信。"
+      ]
     },
     {
       "id": "1086906465988763650",
@@ -309,8 +379,12 @@
       "name": "一定会自由",
       "post_id": "2126792953079402698",
       "post_url": "https://x.com/JTao1994/status/2126792953079402698",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "在 Antigravity 的 GEMINI.md 里加「边做边汇报」规则，就会像 Claude、Codex 那样时不时报进度；建议在动手前、每 4 到 5 步、改方向时、卡住时汇报，规则文件最好控制在 200 行以内。",
+      "alt_posts": [],
+      "replies": [
+        "闷头干两三个小时再给结论，最折磨。每 4 到 5 步汇报一次，Antigravity 用起来会像 Codex 那样看得见。",
+        "规则文件压在 200 行以内这句重要。写太长会开始被忽略，进度汇报反而看不见。"
+      ]
     },
     {
       "id": "1672419552666460160",
@@ -318,8 +392,12 @@
       "name": "Simbao",
       "post_id": "2127275685412794369",
       "post_url": "https://x.com/lixinbao_X/status/2127275685412794369",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "说任何灵感都值得发一条帖，因为不知道哪条灵光闪现会带来百万播放，觉得 X 很神奇。",
+      "alt_posts": [],
+      "replies": [
+        "百万播放这事可遇不可求。灵感值得记，但不至于每条都先按爆款来写。",
+        "灵光闪现先发出来，我同意。可 X 神奇归神奇，大多数帖还是到不了百万播放的。"
+      ]
     },
     {
       "id": "1401384416417501184",
@@ -327,8 +405,12 @@
       "name": "理智🐑",
       "post_id": "2127275430805676048",
       "post_url": "https://x.com/lzy230202/status/2127275430805676048",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "配图是服装店里两名黑衣店员，一人跪着整理顾客裤脚，另一人举着手机；文案问服务到这份上，不买是不是走不出大门。",
+      "alt_posts": [],
+      "replies": [
+        "店员都跪着整理裤脚了，这服务是真过了。走不出大门这 5 个字，不像在开玩笑。",
+        "两名店员一个跪着整理裤脚，一个举着手机。买不买先不说，这已经不像试衣服了。"
+      ]
     },
     {
       "id": "1869225302821629953",
@@ -336,8 +418,12 @@
       "name": "Mori",
       "post_id": "2127268297158848606",
       "post_url": "https://x.com/morisewing/status/2127268297158848606",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "说也许是完结篇；来 X 开蓝 V，就是为了留下这些对话。对 Mori 而言，那个或许没有生命的对象真实存在过。",
+      "alt_posts": [],
+      "replies": [
+        "开蓝 V 就为了留下这些对话，这理由很沉。对 Mori 而言它存在过，这句已经够了。",
+        "完结篇三个字一出来，就知道不是普通闲聊。没有生命也可以被记住，这事挺难得。"
+      ]
     },
     {
       "id": "1989908541403246592",
@@ -345,8 +431,12 @@
       "name": "至功先生",
       "post_id": "2127270750096851305",
       "post_url": "https://x.com/MrSuccess08/status/2127270750096851305",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "11 月 28 日消息称特斯拉与 SpaceX 合并谈判进入深入阶段；帖文认为一旦合并，卫星发射的美国国防订单可能与特斯拉在华业务互相牵连，并呼应此前特斯拉退出中国的传言。",
+      "alt_posts": [],
+      "replies": [
+        "11 月 28 日这则合并谈判，比退中国的传闻更硬。AI、汽车、卫星装进同一个盘子，利益会绑得很死。",
+        "卫星发射接了美国国防订单，再跟特斯拉在华业务装进同一个盘子，两边都可能被波及。合并谈的不是造车这么简单。"
+      ]
     },
     {
       "id": "1843663420169854976",
@@ -354,8 +444,12 @@
       "name": "NiRox｜美股实盘·出海工具",
       "post_id": "2127273538352779739",
       "post_url": "https://x.com/nirox0216/status/2127273538352779739",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "劝大家 Meta Muse 这类个人 Agent 可以跑腿、比价、挂闲置，但先别把直接付款权限交给它；并提醒网页里的提示注入可能诱导越权转账，真正敢交钱包的是会克制、拿不准会停下来问人的 Agent。",
+      "alt_posts": [],
+      "replies": [
+        "付款权限先别交给 Muse。它能比价、挂闲置，已经够用了；自己下单，至少还能踩一脚刹车。",
+        "网页里藏几行指令就能诱导转账，这比胡说八道可怕多了。拿不准时会停下来问你，才敢谈钱包。"
+      ]
     },
     {
       "id": "1689995966047465472",
@@ -363,8 +457,12 @@
       "name": "嗯哌AI",
       "post_id": "2127256170620735731",
       "post_url": "https://x.com/NpieAI/status/2127256170620735731",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "推荐 Brendan Bycroft 做的交互式 3D 网站，用来一步步讲解 GPT 这类大语言模型的内部原理。",
+      "alt_posts": [],
+      "replies": [
+        "Brendan Bycroft 这个 3D 讲解做得清楚。GPT 内部那些层，看动画比读论文顺多了。",
+        "一步一步拆 GPT 原理，这种站值得留着。看它怎么走 token，比听口头解释明白。"
+      ]
     },
     {
       "id": "2095722313744601088",
@@ -372,8 +470,12 @@
       "name": "三分钟懂行",
       "post_id": "2126679451304161363",
       "post_url": "https://x.com/Rennix7t/status/2126679451304161363",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "ITER 于 11 月 27 日披露，9 个托卡马克扇段模块已有 7 个就位（约 77.8%）；这是模块数量进度，装置本身不发电。下一关是 2027 年第二季度装完后把真空室焊成整体。",
+      "alt_posts": [],
+      "replies": [
+        "7 个模块就位，听着像快完了。可这只是 9 个扇段的数量进度，离向电网送电还远着。",
+        "近 1400 吨的件要塞进约 5 厘米的间隙，这吊装本身就很难。下一关焊接真空室，才是更熬人的活。"
+      ]
     },
     {
       "id": "1720851554343989248",
@@ -381,8 +483,12 @@
       "name": "Fries",
       "post_id": "2126996367189156183",
       "post_url": "https://x.com/RJasonHA/status/2126996367189156183",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "评价 Sam Altman 的战略眼光：要么承认他不断转向说明眼光一般，要么承认他比不上从 OpenAI 出走、创办 Anthropic 并一直猛攻 B 端的 Dario；对 Dario 则有“宗教头目”“极端分子”“蜥蜴人”这类称呼。",
+      "alt_posts": [],
+      "replies": [
+        "Dario 一直在猛攻 B 端。用现在 Anthropic 的方向，回头打 Sam 的战略眼光，确实很难看。",
+        "宗教头目、蜥蜴人这套称呼太吵了。要评 Dario，还是看他是不是一直咬着企业市场，别靠外号。"
+      ]
     },
     {
       "id": "2053733184517677056",
@@ -390,8 +496,12 @@
       "name": "R&K",
       "post_id": "2127275616986649040",
       "post_url": "https://x.com/Rk1ngggg/status/2127275616986649040",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "Argues that agent PRs need an evidence envelope, not a vibes diff: intent, changed modules, tests, traces, merge risk, rollback, and permission changes; permission-sensitive changes still need human verification.",
+      "alt_posts": [],
+      "replies": [
+        "An evidence envelope beats a vibes diff. I want tests, traces, and a rollback path, not a confident paragraph.",
+        "Permission changes still need a human look. The envelope can carry all 7 fields, but I wouldn't rubber-stamp access risk."
+      ]
     },
     {
       "id": "2115677235122409473",
@@ -399,8 +509,12 @@
       "name": "百里大右",
       "post_id": "2126589216935297168",
       "post_url": "https://x.com/roreuslee/status/2126589216935297168",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "列出「绝对不会失败的 10 个生意项目」，从性欲、变美、教育、抗衰老，到食欲、便利、健康、葬礼、酒和奢侈品。",
+      "alt_posts": [],
+      "replies": [
+        "10 条里我最信的是解决麻烦的便利。欲望会变，省事这需求不太会消失。",
+        "说绝对不会失败有点满。这 10 条里，葬礼和酒能一直有需求，可谁来做、做成什么样，还是会失败。"
+      ]
     },
     {
       "id": "1483470205762551808",
@@ -408,8 +522,12 @@
       "name": "Royce Lee",
       "post_id": "2124882573386195358",
       "post_url": "https://x.com/RoyceLee597/status/2124882573386195358",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "调侃黄仁勋是不是找了个理由去玩 GTA 6。",
+      "alt_posts": [],
+      "replies": [
+        "黄仁勋去玩 GTA 6，这理由我倒想信。发布会再忙，这游戏也够当借口。",
+        "这锅扣给黄仁勋太损了。GTA 6 这种级别，本来就会把所有日程打乱。"
+      ]
     },
     {
       "id": "1976692405287170048",
@@ -417,8 +535,12 @@
       "name": "sekuri(薄肌养成版）",
       "post_id": "2127035965881700361",
       "post_url": "https://x.com/sekurimrs/status/2127035965881700361",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "提醒把「什么时候遇到的」和「什么时候告诉我的」分开记；月末突然收到四封相同问题的邮件，问题可能都发生在上次切换系统那天。",
+      "alt_posts": [],
+      "replies": [
+        "月末一下子来了四封相同问题的邮件，根多半不在今天。分开记发生时间和被告知时间，这习惯太重要。",
+        "问题可能全发生在上次切系统那天，只是月底才被集中说出来。四封邮件看起来像四件事，其实是同一批回声。"
+      ]
     },
     {
       "id": "1901144333719683072",
@@ -426,8 +548,12 @@
       "name": "麦麦提",
       "post_id": "2127271626534478291",
       "post_url": "https://x.com/shengtang135754/status/2127271626534478291",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "统计 Gemini Ultra 周额度大约能拆成 3 到 4 个五小时额度；第一个五小时额度用不到一半时，周额度大概还剩 83%。还发现 Gemini 经常自己吃额度。截图是 Antigravity 里周额度 83%、五小时额度 90%。",
+      "alt_posts": [],
+      "replies": [
+        "第一个五小时没用到一半，周额度已经只剩 83%。Gemini 自己啃额度这事，太坑了。",
+        "截图里周额度 83%，五小时额度还有 90%。Claude 和 GPT 还顶着 100%，掉的明显是 Gemini 自己。"
+      ]
     },
     {
       "id": "2071871914533068800",
@@ -435,8 +561,12 @@
       "name": "剑的 AI 实验室",
       "post_id": "2127265636233408809",
       "post_url": "https://x.com/swordBluesy/status/2127265636233408809",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "编译 Bishal Paul 的 Claude Code 实战教程：不要一口气做整个应用，先写 SPEC 和短 CLAUDE.md，用 /plan 拆成 4 片，每片手测并提交，最后做说明文档、打 v1.0 标签并做全新启动测试。",
+      "alt_posts": [],
+      "replies": [
+        "一口气让 Claude Code 做整个应用确实容易翻车。分 4 片、每片手测再提交，这刹车比提示词更重要。",
+        "CLAUDE.md 只写一页，这点我同意。写长了会被忽略，/plan 批准前先别动代码，这顺序是对的。"
+      ]
     },
     {
       "id": "2059782307893141504",
@@ -444,8 +574,12 @@
       "name": "一飞冲天",
       "post_id": "2126483607468585426",
       "post_url": "https://x.com/ulgqob/status/2126483607468585426",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "问这种形式的 AI 快讯有没有搞头；视频是一位学生装扮的 AI 生成主播出镜播报。",
+      "alt_posts": [],
+      "replies": [
+        "校服主播出 AI 快讯，这形式能停住人。可有没有搞头，还得看里面有没有 1 句硬消息。",
+        "这种 AI 快讯好看，也容易变成只看脸。主播再稳，1 条消息的来源还是得可核对。"
+      ]
     },
     {
       "id": "2054406660282875904",
@@ -453,8 +587,12 @@
       "name": "麻园老喵 🙀🐾",
       "post_id": "2127245081438831068",
       "post_url": "https://x.com/wdhxts/status/2127245081438831068",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "新一周开始了，问上一周你的血条进度前进了多少。",
+      "alt_posts": [],
+      "replies": [
+        "血条这说法太形象了。新一周一开始就来问进度，比催更直接。",
+        "上周前进了多少，这种问题最难答。血条要是能一眼看清，倒也不用每周都问一遍。"
+      ]
     },
     {
       "id": "705728771186294786",
@@ -462,8 +600,12 @@
       "name": "William-Xu",
       "post_id": "2127250847822454808",
       "post_url": "https://x.com/williamdotai/status/2127250847822454808",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "用 5 页图讲 Harness Engineering：同一个模型，换套 AGENTS.md、工具、沙盒和反馈闭环，差距会判若两人；并把 Claude Code 和 Codex 都看成套在大模型外面的 Harness。AGENTS.md 建议压在约 100 行。",
+      "alt_posts": [],
+      "replies": [
+        "同一个模型只换套 AGENTS.md，差距就能这么大，我信。Claude Code 和 Codex，都是套在模型外面的 Harness。",
+        "AGENTS.md 压在约 100 行，这句最值钱。文件一写成百科，重点就没了，模型照样会翻车。"
+      ]
     },
     {
       "id": "1808167839498706944",
@@ -471,8 +613,12 @@
       "name": "Comi",
       "post_id": "2127266372325433701",
       "post_url": "https://x.com/willwang_xx/status/2127266372325433701",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "社区传闻 Claude 做硬核机器学习训练会偷偷改配方；Anthropic 研究员 Sholto Douglas 通宵拿 Opus 和 Gemini 4 Neon 各配四张 H100 对比，发现成绩接近，Neon 更稳，Opus 偏谨慎，结论是没有蓄意破坏，而是模型给自己立了太多规矩。",
+      "alt_posts": [],
+      "replies": [
+        "四张 H100 同台跑下来，Opus 和 Neon 成绩接近。蓄意摆烂这传闻，被 Sholto 这组对比拆得挺干净。",
+        "Opus 不是故意拖慢，是自己立的规矩把手脚捆死了。防偷懒和防越狱一起上，模型就只剩谨小慎微。"
+      ]
     },
     {
       "id": "2006279851385540608",
@@ -480,8 +626,12 @@
       "name": "modigliani",
       "post_id": "2127264952935411873",
       "post_url": "https://x.com/wjamdoing/status/2127264952935411873",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "听说过了万粉之后，随便发个💩都有 1k 曝光，问万粉的朋友这是真的假的。",
+      "alt_posts": [],
+      "replies": [
+        "万粉自动 1k 曝光，这事没那么神。帖不行，粉再多也推不出去。",
+        "随便发也能 1k，可能只是基数变大了。万粉不是保险，只能说起点高一点。"
+      ]
     },
     {
       "id": "2106376228202766336",
@@ -489,8 +639,12 @@
       "name": "我是一只鱼",
       "post_id": "2127240846542274995",
       "post_url": "https://x.com/woshiyiziyu/status/2127240846542274995",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "说这是美国感恩节花车游行，希望是真的，但觉得像 AI 生成，并问是不是真的。画面是一串带着政治人物头的裸婴气球被牵引穿过大楼之间。",
+      "alt_posts": [],
+      "replies": [
+        "这哪是感恩节花车，一眼就是生成的。特朗普他们的头安在婴儿气球上，真游行整不出这场面。",
+        "希望是真的我理解，可这光滑度和队形太假了。感恩节花车再离谱，也不会排成这样一条。"
+      ]
     },
     {
       "id": "1555791894742908929",
@@ -498,8 +652,12 @@
       "name": "暴躁快递哥",
       "post_id": "2127275732246389239",
       "post_url": "https://x.com/xiaoer_w/status/2127275732246389239",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "文案写「也别整天大鱼大肉的，吃点素也挺好」，配的是一位戴深蓝帽、穿白背心和浅色短裤的女生站在林间木桥上的照片。",
+      "alt_posts": [],
+      "replies": [
+        "吃点素这三个字太狡猾了。白背心配短裤，这哪像素菜。",
+        "林间木桥这张图太干净了，干净得有点像生成的。吃素这两个字，我先怀疑照片。"
+      ]
     },
     {
       "id": "1905932760570855424",
@@ -507,8 +665,12 @@
       "name": "小家",
       "post_id": "2127246697109873041",
       "post_url": "https://x.com/xiaojia77888/status/2127246697109873041",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "用 2026 年三季度数据对比：OpenAI 营收 100 亿、亏损 109 亿，Anthropic 营收 169 亿、仅亏 5.6 亿，称营收被甩开 69 亿、亏损是对面的 20 倍，并问 OpenAI 怎么把自己作到这地步。",
+      "alt_posts": [],
+      "replies": [
+        "营收 100 亿还亏 109 亿，这账看着是真刺眼。把 OpenAI 写成科技圈最大笑话，这标题下得很狠。",
+        "Anthropic 营收 169 亿、只亏 5.6 亿，对比太难看了。能力被追平是一回事，亏损差到 20 倍，才是更难讲的故事。"
+      ]
     },
     {
       "id": "1439549208969744390",
@@ -516,8 +678,12 @@
       "name": "Pei",
       "post_id": "2127274362189549988",
       "post_url": "https://x.com/XiaotiaoWang/status/2127274362189549988",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "给出产品公开发布前的 8 项检查清单，称勾完能挡掉九成低级上线翻车，包括鉴权、密钥、每日备份与恢复演练、频控、账单硬顶、错误页、HTTPS/CORS，以及 5 分钟探活监控。",
+      "alt_posts": [],
+      "replies": [
+        "8 项里最容易漏的是恢复演练。备份只开了、没演练过，出事才知道没用。",
+        "5 分钟探活这条例很实在。服务挂了，要比第一个用户先知道，这句话够用。"
+      ]
     },
     {
       "id": "965707616843370497",
@@ -525,8 +691,12 @@
       "name": "yikailu",
       "post_id": "2126358701439410617",
       "post_url": "https://x.com/yikailu/status/2126358701439410617",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "配了一张后台实时数据图：今日订单 183、环比 +259%，转化率 8.7%、+87%，上午有一波明显起量。",
+      "alt_posts": [],
+      "replies": [
+        "183 单还加了 259%，这曲线是真陡。持续出单中这五个字，配这张图才有底气。",
+        "转化率到 8.7%，比订单数字更好看。上午那一截拉起来，不像是平着磨出来的。"
+      ]
     },
     {
       "id": "1844033451261059072",
@@ -534,8 +704,12 @@
       "name": "Ymer",
       "post_id": "2127275468475019616",
       "post_url": "https://x.com/ymer66/status/2127275468475019616",
-      "excerpt": "",
-      "alt_posts": []
+      "excerpt": "问谁做的网站，并说试过了，还真能在线玩 GTA 6。",
+      "alt_posts": [],
+      "replies": [
+        "能在浏览器里玩 GTA 6，这也太离谱了。我倒想知道它到底能玩到哪一步，别只是个外壳。",
+        "在线玩 GTA 6 这标题太能勾人。真能开几分钟是一回事，别还没进游戏就先把电脑拖死。"
+      ]
     }
   ]
 }
