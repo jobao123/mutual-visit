@@ -197,6 +197,7 @@
       <div id="rate" hidden>
         <button type="button" data-rating="up" aria-label="可以">👍</button>
         <button type="button" data-rating="down" aria-label="不行">🗑️</button>
+        <button type="button" data-rating="boring" aria-label="无聊">🥱</button>
       </div>
       <a id="go" target="x-reply" rel="noopener">去回复</a>
       <button type="button" id="next">下一个人</button>
@@ -505,12 +506,12 @@
 
     var ratingBusy = false;
     function sendRating(rating) {
-      if (ratingBusy) return;
+      if (ratingBusy) return Promise.resolve(false);
       var person = currentPerson();
-      if (!person) return;
-      if (rating !== "up" && rating !== "down") return;
+      if (!person) return Promise.resolve(false);
+      if (rating !== "up" && rating !== "down" && rating !== "boring") return Promise.resolve(false);
       var drafts = draftsOf(person);
-      if (!drafts.length) return;
+      if (!drafts.length) return Promise.resolve(false);
       var post = currentPost(person);
       var payload = {
         date: date,
@@ -529,16 +530,19 @@
         at: new Date().toISOString()
       };
       ratingBusy = true;
-      fetch(RATE_URL, {
+      return fetch(RATE_URL, {
         method: "POST",
         headers: { "Content-Type": "text/plain;charset=UTF-8" },
         body: JSON.stringify(payload)
       }).then(function (res) {
         showToast(res.ok ? "已记下" : "没发成");
+        return res.ok;
       }).catch(function () {
         showToast("没发成");
-      }).then(function () {
+        return false;
+      }).then(function (ok) {
         ratingBusy = false;
+        return ok;
       });
     }
 
@@ -547,14 +551,17 @@
       if (!btn) return;
       e.preventDefault();
       e.stopPropagation();
-      sendRating(btn.getAttribute("data-rating"));
+      var rating = btn.getAttribute("data-rating");
+      sendRating(rating).then(function (ok) {
+        if (ok && rating === "boring") skipCurrent();
+      });
     });
 
     document.getElementById("next").addEventListener("click", function () {
       goNext();
     });
 
-    document.getElementById("skip").addEventListener("click", function () {
+    function skipCurrent() {
       var person = currentPerson();
       if (!person) return;
       var posts = postsOf(person);
@@ -568,6 +575,10 @@
         pinnedKey = null;
       }
       render();
+    }
+
+    document.getElementById("skip").addEventListener("click", function () {
+      skipCurrent();
     });
 
     function parseFallback() {
