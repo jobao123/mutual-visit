@@ -1,51 +1,142 @@
 {
   "date": "2026-12-01",
   "tz": "Asia/Shanghai",
-  "updated_at": "2026-12-01T16:15:47+08:00",
+  "updated_at": "2026-12-01T20:18:24+08:00",
   "goal": 50,
   "confirmed": {
-    "people": 8,
-    "replies": 9,
+    "people": 21,
+    "replies": 35,
     "by_user": [
       {
-        "id": "2095392916734976000",
-        "username": "elidlicom",
-        "name": "Litany（李丰一）",
-        "replies_today": 2,
+        "id": "1953337039510003712",
+        "username": "thsottiaux",
+        "name": "Tibo",
+        "replies_today": 5,
         "status": "capped"
-      },
-      {
-        "id": "1714438092655149056",
-        "username": "ChatGPT",
-        "name": "ChatGPT",
-        "replies_today": 1,
-        "status": "one"
-      },
-      {
-        "id": "1858863448286969856",
-        "username": "Jackson77li",
-        "name": "Jackson li",
-        "replies_today": 1,
-        "status": "one"
-      },
-      {
-        "id": "1337743762080944135",
-        "username": "PixelBro_Z",
-        "name": "像素哥",
-        "replies_today": 1,
-        "status": "one"
       },
       {
         "id": "2010957547424137218",
         "username": "Smlay_ero",
         "name": "smlay",
-        "replies_today": 1,
-        "status": "one"
+        "replies_today": 3,
+        "status": "capped"
+      },
+      {
+        "id": "2095392916734976000",
+        "username": "elidlicom",
+        "name": "Litany（李丰一）",
+        "replies_today": 3,
+        "status": "capped"
       },
       {
         "id": "1994485839402057728",
         "username": "YxzRainy",
         "name": "兴雨",
+        "replies_today": 3,
+        "status": "capped"
+      },
+      {
+        "id": "1972522209425195008",
+        "username": "JangXiin",
+        "name": "Xiin",
+        "replies_today": 2,
+        "status": "capped"
+      },
+      {
+        "id": "1937489637389533186",
+        "username": "mspd4100",
+        "name": "鸡骑猫",
+        "replies_today": 2,
+        "status": "capped"
+      },
+      {
+        "id": "1858863448286969856",
+        "username": "Jackson77li",
+        "name": "Jackson li",
+        "replies_today": 2,
+        "status": "capped"
+      },
+      {
+        "id": "2043320765454462977",
+        "username": "Densitylucky",
+        "name": "Density | AI 魔法师",
+        "replies_today": 2,
+        "status": "capped"
+      },
+      {
+        "id": "3304432252",
+        "username": "victornunez",
+        "name": "Victor E. Nunez",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2003395740476014593",
+        "username": "meishengsimon",
+        "name": "seteiro",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1825885447530164224",
+        "username": "xiaozhang0218",
+        "name": "小张",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1969446743231381507",
+        "username": "Asehunyoyo",
+        "name": "小野",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "732358673725431808",
+        "username": "xiangning0",
+        "name": "相宁",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2016377836471529473",
+        "username": "woyaoqifei2027",
+        "name": "liftoff",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "740186560423809024",
+        "username": "UFO2002616",
+        "name": "Heithon",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2087817810970034176",
+        "username": "aiiii498",
+        "name": "Yarry",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2105640403143905280",
+        "username": "iamtheQwen",
+        "name": "我是倩文",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2019021305002258432",
+        "username": "Aurora0x3f",
+        "name": "Aurora",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1714438092655149056",
+        "username": "ChatGPT",
+        "name": "ChatGPT",
         "replies_today": 1,
         "status": "one"
       },
@@ -57,9 +148,9 @@
         "status": "one"
       },
       {
-        "id": "3304432252",
-        "username": "victornunez",
-        "name": "Victor E. Nunez",
+        "id": "1337743762080944135",
+        "username": "PixelBro_Z",
+        "name": "像素哥",
         "replies_today": 1,
         "status": "one"
       }
@@ -77,19 +168,6 @@
       "replies": [
         "有人说徐峥已经淡出了。可《囧妈》改成线上播出以后，争议到现在还没停，他想消失都难。",
         "《囧妈》的线上争议到现在还没完。有人问徐峥是不是淡出了，结果先把当年的商业协议又讲了一遍。"
-      ]
-    },
-    {
-      "id": "2110413139036815360",
-      "username": "F5Adon",
-      "name": "adon",
-      "post_id": "2127392051193143658",
-      "post_url": "https://x.com/F5Adon/status/2127392051193143658",
-      "excerpt": "截了商务部与海关总署2026年第63号公告：11月30日公布对部分腿式机器人实施出口管制，作者说12月29日起一部分机器狗出口到美国要先拿许可证。",
-      "alt_posts": [],
-      "replies": [
-        "出口管制这回掉了个个儿。12月29日起，机器狗想出口到美国，得先拿中国的许可证，以前卡芯片的是美国。",
-        "双足机器人整机逃过了这轮名单。软件和技术可没逃掉，12月29日起，操作系统和仿真系统照样要许可证。"
       ]
     },
     {
@@ -116,19 +194,6 @@
       "replies": [
         "HungerG 匿名上线还不收钱。你还说效果好、速度快，已经在猜它是不是新的 DeepSeek。",
         "你用 HungerG 一句话做完了几个任务。Qoder 上这个免费匿名模型，连 OpenCode 的 Go 会员也能免费用。"
-      ]
-    },
-    {
-      "id": "2089077995323498496",
-      "username": "tutugnth",
-      "name": "荼Tutu(薄肌版）",
-      "post_id": "2127077375850479701",
-      "post_url": "https://x.com/tutugnth/status/2127077375850479701",
-      "excerpt": "黄仁勋周二先接受三个众议院委员会闭门质询，周四再出席参议院银行委员会公开听证会，焦点是英伟达先进AI芯片是否经中间商流入中国。",
-      "alt_posts": [],
-      "replies": [
-        "黄仁勋这一周是来挨问的。周二先过三个众议院委员会的闭门质询，周四还得去参议院银行委员会公开作证，焦点是先进 AI 芯片有没有经中间商流入中国。",
-        "闭门质询过完还不算完。黄仁勋周四还得去参议院银行委员会公开作证，核心仍是英伟达的先进 AI 芯片有没有流入中国。"
       ]
     },
     {
@@ -193,7 +258,7 @@
       "alt_posts": [],
       "replies": [
         "这碗牛杂面只用了一个夯字。视频里红油大锅在街头炖着，辣椒漂在上面，正文再也没写出第二句。",
-        "街头大锅正在红油里炖牛杂。旁边热汤锅还在往碗里舀，这碗武汉牛杂面把场面铺得够满。"
+        "这碗面的配菜比正文还长。视频里香菜、蒜和红油牛杂都在，文字却只剩一个夯字。"
       ]
     },
     {
@@ -226,13 +291,13 @@
       "id": "2095044312044027905",
       "username": "jzewn",
       "name": "一只白猫",
-      "post_id": "2127585719455830370",
-      "post_url": "https://x.com/jzewn/status/2127585719455830370",
-      "excerpt": "说带着三个二货来吃饭、一个比一个奇葩。视频带「AI生成」水印，蓝头发女仆把脸埋进烤肉店里一座小山似的米饭。",
+      "post_id": "2127568705873924387",
+      "post_url": "https://x.com/jzewn/status/2127568705873924387",
+      "excerpt": "视频里蓝发女仆妆的人把一颗白糖丢进可口可乐瓶，泡沫从瓶口喷出来，最后双手举起像是哭了。作者说不要学大肥鱼这样玩。",
       "alt_posts": [],
       "replies": [
-        "蓝头发那位直接把脸埋进米饭里了。你说带着三个二货来吃饭，一个比一个奇葩，这盘米还堆成了小山。",
-        "画面上还标了 AI 生成。你说带着三个二货来吃饭，结果这位蓝头发女仆整张脸都扣进米饭里了。"
+        "那颗糖刚掉进可乐瓶，泡沫就从瓶口喷了出来。你让大家不要学大肥鱼，可视频里那双手已经把糖塞进去了。",
+        "大肥鱼最后举起双手哭上了。可乐泡沫从瓶口往外涌，你还专门写了一句不要这样玩。"
       ]
     },
     {
@@ -302,8 +367,8 @@
       "excerpt": "说Anthropic新版Projects向Team和Enterprise用户开放测试，把多Agent协作降到发一条消息就能开工，举例开网店时可同时写文案、做网页、整理客服FAQ。",
       "alt_posts": [],
       "replies": [
-        "开网店变成一条消息就能办的事了。Anthropic 新版 Projects 向 Team 和 Enterprise 开放测试，你说 Claude 能同时写文案、做网页、整理客服 FAQ。",
-        "合上电脑以后任务还能继续跑。新版 Projects 刚向 Team 和 Enterprise 用户开放测试，你把多 Agent 协作写成发一条消息就能开工。"
+        "开一家网店只剩发一条消息了。你说 Claude 能同时写文案、做网页、整理客服 FAQ，人要做的只剩下开口。",
+        "多 Agent 协作被你降到了一条消息。新版 Projects 还只向 Team 和 Enterprise 开放测试，门槛先从发消息这头拆掉了。"
       ]
     },
     {
@@ -395,6 +460,32 @@
       "replies": [
         "翻译文案客服已经被画到右侧去了。微软研究院这张72个职业的图，越往右越容易被 AI 替代，这三个位置最刺眼。",
         "历史学家的点位比程序员更靠右。微软研究院这张图把72个职业摊开，律师和平面设计师却还留在左侧。"
+      ]
+    },
+    {
+      "id": "1503380347668803586",
+      "username": "CaptainWang_",
+      "name": "王船长",
+      "post_id": "2127373241245471197",
+      "post_url": "https://x.com/CaptainWang_/status/2127373241245471197",
+      "excerpt": "说戒烟和戒酒只能戒一样，并点名问 @grok 最该戒谁。",
+      "alt_posts": [],
+      "replies": [
+        "烟和酒只能戒一样。你把这道题扔给了 @grok，最该戒谁还得它来判。",
+        "戒烟和戒酒被你写成了单选题。@grok 还没开口，这两样已经在帖子里打架了。"
+      ]
+    },
+    {
+      "id": "1901144333719683072",
+      "username": "shengtang135754",
+      "name": "麦麦提",
+      "post_id": "2127336716830986619",
+      "post_url": "https://x.com/shengtang135754/status/2127336716830986619",
+      "excerpt": "说掐指一算 Gemini 又快重置了，根本用不完。配了两页图，拆为什么额度花不完，以及重置前要不要降档、怎么把剩余额度用掉。",
+      "alt_posts": [],
+      "replies": [
+        "Gemini 还没重置，额度就已经花不完了。你掐指一算说又要重置，配图还在教人怎么把剩余额度榨干。",
+        "这张配图把用不完写成了产品策略。你口头上说根本用不完，下一页却在教重置前 48 小时怎么把额度榨干。"
       ]
     }
   ]
