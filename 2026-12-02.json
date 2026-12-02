@@ -1,0 +1,395 @@
+{
+  "date": "2026-12-02",
+  "tz": "Asia/Shanghai",
+  "updated_at": "2026-12-02T12:26:36+08:00",
+  "goal": 50,
+  "confirmed": {
+    "people": 8,
+    "replies": 8,
+    "by_user": [
+      {
+        "id": "1337743762080944135",
+        "username": "PixelBro_Z",
+        "name": "像素哥",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1972522209425195008",
+        "username": "JangXiin",
+        "name": "Xiin",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1533713706122907648",
+        "username": "poolmoon6",
+        "name": "寒塘poolmoon",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2010957547424137218",
+        "username": "Smlay_ero",
+        "name": "smlay",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2095392916734976000",
+        "username": "elidlicom",
+        "name": "Litany（李丰一）",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2104784279280701440",
+        "username": "katcat_AI",
+        "name": "Katcat.AI",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1953337039510003712",
+        "username": "thsottiaux",
+        "name": "Tibo",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1899375311680372736",
+        "username": "larsencc",
+        "name": "Larsen Cundric",
+        "replies_today": 1,
+        "status": "one"
+      }
+    ]
+  },
+  "queue": [
+    {
+      "id": "2120013570708803584",
+      "username": "Xiaoyaoli0ucu",
+      "name": "Xiaoyaoli",
+      "post_id": "2126903606339424301",
+      "excerpt": "作者说刚装上 Antigravity 会觉得难用，按 6 步改设置后就能用起来，包括中文界面、额度圆环，以及把布局切成「软件工程」。",
+      "replies": [
+        "刚装上 Antigravity，第一眼也像还没设置完。把中文界面和右上角额度圆环打开以后，它才开始像能干活的工具。",
+        "它默认把终端和文件改动藏起来，还得改成「软件工程」布局才能看见。权限也要自己开成自动放行，不然改个文件就弹窗。"
+      ],
+      "post_url": "https://x.com/Xiaoyaoli0ucu/status/2126903606339424301",
+      "alt_posts": []
+    },
+    {
+      "id": "2108126039591489536",
+      "username": "LanzhiAI",
+      "name": "澜知 AI",
+      "post_id": "2127950411197980808",
+      "excerpt": "谷歌通知 12 月 15 日下线 Gemini-4-Argon，请求自动切到 Carbon 并按新模型计费，但 AI Studio 还没给付费 Pro 开放 Carbon 权限。",
+      "replies": [
+        "Argon 被下线了，请求却自动切到 Carbon。付费 Pro 在 AI Studio 里连新模型的开关都摸不着，扣费却按新价算。",
+        "12 月 15 日全面切走，老实付钱的人反而先给灰度挡刀。路由已经转到 Carbon，权限却还没放到用户手里。"
+      ],
+      "post_url": "https://x.com/LanzhiAI/status/2127950411197980808",
+      "alt_posts": []
+    },
+    {
+      "id": "2004805673834741762",
+      "username": "MMolstad3491",
+      "name": "聚思成锋",
+      "post_id": "2125419754974490650",
+      "excerpt": "作者在小区里偶遇一只橘猫，配了照片，问它的颜值在猫界能打几分。",
+      "replies": [
+        "这只橘猫在小区里偶遇，颜值这题我先打 9 分。",
+        "它这个表情也太会了，我要是遇见也得跟拍两张。"
+      ],
+      "post_url": "https://x.com/MMolstad3491/status/2125419754974490650",
+      "alt_posts": []
+    },
+    {
+      "id": "2051647851823022080",
+      "username": "Wavequester",
+      "name": "WQ哥",
+      "post_id": "2127767457511133198",
+      "excerpt": "GitHub 上 12 万星的 Caveman 声称能让 Claude Code 省 65% Token，JetBrains 花 106 美元在 86 个任务里实测，只省了 8.5%。",
+      "replies": [
+        "Caveman 宣传能省 65% Token，实测只省了 8.5%。JetBrains 花了 106 美元，在 86 个任务里把它打回原形。",
+        "代码质量确实没掉，可省下来的那点钱，任务多循环一轮就吐回去了。烧钱的大头根本不是寒暄那两句，是它反复读文件、跑工具。"
+      ],
+      "post_url": "https://x.com/Wavequester/status/2127767457511133198",
+      "alt_posts": []
+    },
+    {
+      "id": "2038507458256351232",
+      "username": "aChow_hz",
+      "name": "阿Chow",
+      "post_id": "2127673495849247089",
+      "excerpt": "作者说云端编程 Agent 以前改完前端却看不见页面，OpenAI 刚给 Codex Cloud 补了内置浏览器和桌面环境，还能给出预览链接。",
+      "replies": [
+        "以前 Codex 改完前端，自己看不见页面，只能盲写完丢过来。现在 Codex Cloud 能在云端自己开浏览器点界面。",
+        "改完以后直接给一条预览链接，你在自己浏览器里就能试。以前还得拉回本地起服务，这一步终于不用自己补了。"
+      ],
+      "post_url": "https://x.com/aChow_hz/status/2127673495849247089",
+      "alt_posts": []
+    },
+    {
+      "id": "141634533",
+      "username": "sandmrk",
+      "name": "AI art gallery",
+      "post_id": "2127745858745831884",
+      "excerpt": "作者发现自己有 50 几个帖被打上成人标签，连金标账号也不例外，并说舞蹈赛道以后难走了。",
+      "replies": [
+        "金标也被打上成人标签了，X 这回倒是一视同仁。",
+        "一次被标了 50 几个帖，舞蹈赛道还怎么往下走。"
+      ],
+      "post_url": "https://x.com/sandmrk/status/2127745858745831884",
+      "alt_posts": []
+    },
+    {
+      "id": "2031760158486085632",
+      "username": "YuzhiyanLucian",
+      "name": "予知言 Lucian",
+      "post_id": "2127961841607282909",
+      "excerpt": "作者问：在 AI 还没出现之前，大学生都是怎么写毕业论文的。",
+      "replies": [
+        "这个问题把人问住了，AI 出现以前，毕业论文到底是怎么写完的。",
+        "现在再问这句，味道已经完全变了，因为谁都知道可以先让 AI 出一稿。"
+      ],
+      "post_url": "https://x.com/YuzhiyanLucian/status/2127961841607282909",
+      "alt_posts": []
+    },
+    {
+      "id": "874926850648272896",
+      "username": "VoltBuddy",
+      "name": "电小二",
+      "post_id": "2127749303271907633",
+      "excerpt": "Kimi 在 11 月放出新模型完整权重，但换上了带营收限制的定制协议，不许拿去转手卖接口。作者问这还算不算真开源。",
+      "replies": [
+        "Kimi 把 2.8 万亿参数的源码白送出来，合同里却写着不许拿去卖接口。",
+        "权重是放开了，商用打包的旧规矩却收回去了。这还算不算真开源，得先翻合同。"
+      ],
+      "post_url": "https://x.com/VoltBuddy/status/2127749303271907633",
+      "alt_posts": []
+    },
+    {
+      "id": "2119230953726107648",
+      "username": "swordMcCain",
+      "name": "阿灰",
+      "post_id": "2127811183734599848",
+      "excerpt": "作者说 Gemini 4 Neon 号称比 Opus 5.5 便宜 25%，但同一道 CSV 解析任务里 Neon 用了 5495 个 token，Opus 只用 694 个，算下来反而贵 3 倍。",
+      "replies": [
+        "Neon 号称比 Opus 便宜 25%，算下来却贵了 3 倍。同一个 CSV 解析，它用了 5495 个 token，Opus 只想了 694 个。",
+        "单价便宜没用，用量翻了好几倍，这不就是把折扣吃回去了。Google 这账算得可真精。"
+      ],
+      "post_url": "https://x.com/swordMcCain/status/2127811183734599848",
+      "alt_posts": []
+    },
+    {
+      "id": "2073784722132779008",
+      "username": "antonyaigc",
+      "name": "Antony",
+      "post_id": "2127940854828724303",
+      "excerpt": "作者称 Anthropic 通过 Claude Code 查设备序列号，国行 MacBook 会被直接封号。",
+      "replies": [
+        "用国行 MacBook 跑 Claude Code，设备序列号一查就要封号。",
+        "这软件能不能用，居然要先看电脑是不是国行，这门槛设得也太离谱了。"
+      ],
+      "post_url": "https://x.com/antonyaigc/status/2127940854828724303",
+      "alt_posts": []
+    },
+    {
+      "id": "2050976395795255296",
+      "username": "Jackmudr",
+      "name": "Jack",
+      "post_id": "2127929230059352260",
+      "excerpt": "Artificial Analysis 测了 Gemini 4 Neon、Claude Fable 5.2、GPT-6.2 Astra 的表达风格：AI 味分别是 70、19、7，Neon 表达能力最高，AI 味也最重。",
+      "replies": [
+        "Neon 的 AI 味打到 70，Claude 只有 19，GPT 才 7。表达能力最高的那个，AI 味也最重。",
+        "信息丰富度 Neon 是 88，GPT 只有 30，可 GPT 的 AI 味最低。这组分数摆在一起，本身就很打脸。"
+      ],
+      "post_url": "https://x.com/Jackmudr/status/2127929230059352260",
+      "alt_posts": []
+    },
+    {
+      "id": "2088586076848054272",
+      "username": "modaleap",
+      "name": "丁震宇",
+      "post_id": "2127623820857196911",
+      "excerpt": "作者晒出当前订阅：两份 Gemini Ultra、两份 Claude Ultra，再加 Codex Pro Max、Grok 和 Kimi 顶配，并说设计和前端抽 Claude、后端抽 GPT、杂活丢给 Grok 效率最高。",
+      "replies": [
+        "两份 Gemini Ultra，两份 Claude Ultra，还外加 Codex 和 Grok，这订阅清单也太狠了。",
+        "设计交给 Neon，前端抽 Claude，后端抽 GPT，杂活丢给 Grok。一个人把各家顶配拆开用。"
+      ],
+      "post_url": "https://x.com/modaleap/status/2127623820857196911",
+      "alt_posts": []
+    },
+    {
+      "id": "2012791640503590912",
+      "username": "leo202699",
+      "name": "LeoPro",
+      "post_id": "2127900801884442908",
+      "excerpt": "作者吐槽微软产品缩写不统一：Word、Excel、Outlook、OneNote、OneDrive 都不缩写，PowerPoint 却变成 PPT，SharePoint 变成 ShareP，并猜是不是字数超过 10 就缩写。",
+      "replies": [
+        "Word、Excel、Outlook 都不缩写，轮到 PowerPoint 就变成了 PPT。",
+        "SharePoint 被缩成 ShareP，原来字数一过 10 个就开始动手。"
+      ],
+      "post_url": "https://x.com/leo202699/status/2127900801884442908",
+      "alt_posts": []
+    },
+    {
+      "id": "2006279851385540608",
+      "username": "wjamdoing",
+      "name": "modigliani",
+      "post_id": "2127653224907985023",
+      "excerpt": "作者怀疑平台能分辨认真互动和敷衍，并问自己回哈哈呵呵会不会被降权。",
+      "replies": [
+        "平台真能分清认真互动和敷衍吗，还是只要看到哈哈呵呵就给降权。",
+        "要是随口回一句呵呵就会被下手，那以后还敢在楼下随便说话吗。"
+      ],
+      "post_url": "https://x.com/wjamdoing/status/2127653224907985023",
+      "alt_posts": []
+    },
+    {
+      "id": "1727697053206413312",
+      "username": "don_tech1",
+      "name": "晨空",
+      "post_id": "2127938299394232453",
+      "excerpt": "Anthropic 上线了官方 Claude for Apple Watch，免费账号也能用，作者说它抢在 OpenAI 前面把大模型搬上了手表。",
+      "replies": [
+        "Siri 在手表上摆了这么多年烂，第一个上去的主流模型竟是 Claude。",
+        "免费账号也能用上 Claude 手表版，OpenAI 这次反而慢了一步。"
+      ],
+      "post_url": "https://x.com/don_tech1/status/2127938299394232453",
+      "alt_posts": []
+    },
+    {
+      "id": "1708068824489349120",
+      "username": "SIAxiom",
+      "name": "SI Axiom",
+      "post_id": "2127654918052106421",
+      "excerpt": "作者建议把读过的好书做成 Skill，例如用《孙子兵法》处理竞争、用《红楼梦》分析人际关系，并说 Skill 就是一份可反复使用的说明书。",
+      "replies": [
+        "把读过的《孙子兵法》做成 Skill，遇到竞争就让 AI 按这本书出主意。",
+        "Skill 说白了就是一份能反复用的说明书。从书里提炼方法，就能开始让 AI 按那套来。"
+      ],
+      "post_url": "https://x.com/SIAxiom/status/2127654918052106421",
+      "alt_posts": []
+    },
+    {
+      "id": "1838605527854854144",
+      "username": "MagNornsX",
+      "name": "Magnus",
+      "post_id": "2127568728351289549",
+      "excerpt": "作者观察 X 简中区不如英文区爱转帖，并给出简中区活跃用户约 500 到 900 万、蓝 V 约 1 到 5 万的数字。",
+      "replies": [
+        "简中区活跃用户只有 500 到 900 万，大家却绷着都不转帖。",
+        "英文区认可了就顺手转一下，简中区池子更小，流量反而更不互相推。"
+      ],
+      "post_url": "https://x.com/MagNornsX/status/2127568728351289549",
+      "alt_posts": []
+    },
+    {
+      "id": "4144427234",
+      "username": "HelouMaster",
+      "name": "何陋轩主人",
+      "post_id": "2127763367024837031",
+      "excerpt": "作者说买过的 AI 课目前没有一门有用，开源社区的免费群讨论更具体；并认为卖课靠买量吸引 FOMO 人群，交完钱课就吃灰。",
+      "replies": [
+        "花钱买的 AI 课交完就吃灰，免费群里的问题反而更具体。",
+        "卖课会疯狂买量，冲进来的大多只是想先缓解焦虑，根本不会真动手。"
+      ],
+      "post_url": "https://x.com/HelouMaster/status/2127763367024837031",
+      "alt_posts": []
+    },
+    {
+      "id": "1718117978607394816",
+      "username": "SolaxisX",
+      "name": "Phoebe",
+      "post_id": "2127668174044946832",
+      "excerpt": "作者刚订阅 ChatGPT Plus，却没看到 dots，并说前些天有消息称 dots 已开始向 Plus 开放。",
+      "replies": [
+        "刚订了 ChatGPT Plus，打开一看，说好的 dots 却没有出现。",
+        "前些天还说 dots 开始给 Plus 用了，现在订上了反而找不着。"
+      ],
+      "post_url": "https://x.com/SolaxisX/status/2127668174044946832",
+      "alt_posts": []
+    },
+    {
+      "id": "1229687509912825856",
+      "username": "5yNMMShAXi5kYQg",
+      "name": "Hansle🍐🍐(小鸡哥)",
+      "post_id": "2127971014261059855",
+      "excerpt": "作者说疯狂小杨哥复出一个多月，直播间常常只有几百人；徒弟起初把师傅账号置顶，后来见人气没有起色又悄悄取消。",
+      "replies": [
+        "小杨哥复出一个多月，直播间常常只剩下几百人。",
+        "师傅刚回来时徒弟把账号置顶，人气没起来又悄悄取消了。"
+      ],
+      "post_url": "https://x.com/5yNMMShAXi5kYQg/status/2127971014261059855",
+      "alt_posts": []
+    },
+    {
+      "id": "1736699634146516992",
+      "username": "ItsBaoAI",
+      "name": "Bao",
+      "post_id": "2125702750872953183",
+      "excerpt": "Anthropic 新模型尚未发布，创作者 Jayden Davis 声称用 Opus 5.6 为 Fable 5.5 做了概念宣传片《What is Your Story?》。作者说网友比官方还着急。",
+      "replies": [
+        "Anthropic 的新模型还没发布，网友已经把宣传片做出来了。",
+        "有人拿未发布的 Opus 5.6，给 Fable 5.5 做了一支概念片。官方还没出，预热倒先有了。"
+      ],
+      "post_url": "https://x.com/ItsBaoAI/status/2125702750872953183",
+      "alt_posts": []
+    },
+    {
+      "id": "1432607684675571714",
+      "username": "piazzzzzz",
+      "name": "easyjackson",
+      "post_id": "2127954294687285623",
+      "excerpt": "作者称 Nano Banana 3 已进入发布前最后准备，谷歌为 Gemini 网页端准备了新界面，包括无需登录即可生成图片，以及首页的互动香蕉彩蛋。",
+      "replies": [
+        "Nano Banana 3 连首页的香蕉彩蛋都做好了，就差临门一脚。",
+        "新界面居然不用登录就能生成图片，谷歌这是要把门槛拆掉了。"
+      ],
+      "post_url": "https://x.com/piazzzzzz/status/2127954294687285623",
+      "alt_posts": []
+    },
+    {
+      "id": "2029692299496804354",
+      "username": "TqMiracle18260",
+      "name": "深海的鱼",
+      "post_id": "2127715672092479978",
+      "excerpt": "作者预测 12 月大模型更新：Grok 4.8 更可能上半月公开，DeepSeek 可能先更新 V4.1 Pro，并提到 Claude Opus 5.6。",
+      "replies": [
+        "他赌 Grok 4.8 会在 12 月上半月公开，还喊老马别再拖了。",
+        "DeepSeek 可能先更新 V4.1 Pro，Claude Opus 5.6 能不能出来，得看达里奥怎么说。"
+      ],
+      "post_url": "https://x.com/TqMiracle18260/status/2127715672092479978",
+      "alt_posts": []
+    },
+    {
+      "id": "126255549",
+      "username": "HarriesSteele",
+      "name": "Harries",
+      "post_id": "2127694581596868888",
+      "excerpt": "作者觉得 Grok Bot 额度变多了：往常这个时候已用到 80%，现在才 30%。",
+      "replies": [
+        "平时这个点 Grok Bot 额度都到 80% 了，现在才用到 30%。",
+        "Grok Bot 这回额度真的松了，同样的时间，进度条却慢了一大截。"
+      ],
+      "post_url": "https://x.com/HarriesSteele/status/2127694581596868888",
+      "alt_posts": []
+    },
+    {
+      "id": "1750171112007155712",
+      "username": "heitieya",
+      "name": "黑铁",
+      "post_id": "2127803913176858714",
+      "excerpt": "作者用三行概括年底三巨头：Claude 能力最强但封号严得像开盲盒，ChatGPT 额度越收越紧、写东西有说教味，Gemini 实力追上来还够大方，但绑着谷歌全家桶，误杀会一锅端。",
+      "replies": [
+        "Claude 能力最强，封号却严得像开盲盒。",
+        "ChatGPT 额度越收越紧，Gemini 倒是大方，可误杀会把谷歌全家桶一锅端。"
+      ],
+      "post_url": "https://x.com/heitieya/status/2127803913176858714",
+      "alt_posts": []
+    }
+  ]
+}
