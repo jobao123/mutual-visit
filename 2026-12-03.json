@@ -1,0 +1,360 @@
+{
+  "date": "2026-12-03",
+  "tz": "Asia/Shanghai",
+  "updated_at": "2026-12-03T12:28:57+08:00",
+  "goal": 50,
+  "confirmed": {
+    "people": 4,
+    "replies": 4,
+    "by_user": [
+      {
+        "id": "2832427459",
+        "username": "poteto",
+        "name": "lauren",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2087817810970034176",
+        "username": "aiiii498",
+        "name": "Yarry",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1953337039510003712",
+        "username": "thsottiaux",
+        "name": "Tibo",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "732358673725431808",
+        "username": "xiangning0",
+        "name": "相宁",
+        "replies_today": 1,
+        "status": "one"
+      }
+    ]
+  },
+  "queue": [
+    {
+      "id": "1880796500735000576",
+      "username": "iecbearli",
+      "name": "白熊发疯君",
+      "post_id": "2128302635468173594",
+      "excerpt": "作者写刘强东连夜买了黄仁勋 12 小时听证会的文档，搜了 times 和 minute 两个关键词之后，给自己办了一张 3 年的健身房卡。",
+      "replies": [
+        "刘强东把黄仁勋 12 小时听证会搜完，最后给自己办了张 3 年的健身卡。",
+        "关键词只搜了 times 和 minute，结果他给自己办了张三年健身卡。"
+      ],
+      "post_url": "https://x.com/iecbearli/status/2128302635468173594",
+      "alt_posts": []
+    },
+    {
+      "id": "2022664901932781568",
+      "username": "Tuo1uoluo",
+      "name": "Tuo TuO",
+      "post_id": "2128104872734241216",
+      "excerpt": "作者说自己常常因为在 X 上整不出骚话而感到焦虑。",
+      "replies": [
+        "为了在 X 上整出一句骚话，人都能焦虑起来了😂",
+        "整不出骚话这件事，居然能让人认真焦虑一回。"
+      ],
+      "post_url": "https://x.com/Tuo1uoluo/status/2128104872734241216",
+      "alt_posts": []
+    },
+    {
+      "id": "1922127308564865025",
+      "username": "CChang21746",
+      "name": "千百遍",
+      "post_id": "2126225857400438915",
+      "excerpt": "作者觉得 GPT Plus 不够用，5 小时额度一下子就蹬完了，很羡慕能无限火力蹬 AI 的人。",
+      "replies": [
+        "GPT Plus 的 5 小时额度，一蹬就见底了。",
+        "5 小时额度刚上手就蹬完了，无限火力这种事只能眼馋。"
+      ],
+      "post_url": "https://x.com/CChang21746/status/2126225857400438915",
+      "alt_posts": []
+    },
+    {
+      "id": "1431807855082934274",
+      "username": "huagechen",
+      "name": "孙小画",
+      "post_id": "2128284072862740864",
+      "excerpt": "作者说最近用 AI 写代码的体感是：Claude 在申诉里黑着，GPT 在降速里困着，最后在 Gemini 里见到光明，连 Neon 都不用，一个 Hydrogen 就够用。",
+      "replies": [
+        "Claude 在申诉里黑着，GPT 在降速里困着，最后一个 Hydrogen 就把人救走了。",
+        "连 Neon 都还没用上，光一个 Hydrogen 就把人夸成真神了。"
+      ],
+      "post_url": "https://x.com/huagechen/status/2128284072862740864",
+      "alt_posts": []
+    },
+    {
+      "id": "2006279851385540608",
+      "username": "wjamdoing",
+      "name": "modigliani",
+      "post_id": "2128251497544905027",
+      "excerpt": "作者先说早上好，又说天还没亮、再睡个回笼觉，结尾直接道晚安。",
+      "replies": [
+        "早上好刚开口，下一句直接说晚安，这回笼觉睡得也太快了😂",
+        "天还没亮就把晚安说出口了，这哪是起床，分明是接着睡。"
+      ],
+      "post_url": "https://x.com/wjamdoing/status/2128251497544905027",
+      "alt_posts": []
+    },
+    {
+      "id": "2124000067694817280",
+      "username": "jitui98",
+      "name": "鸡腿",
+      "post_id": "2128138357142425630",
+      "excerpt": "一家每天光用 Claude 顶配就烧 984 美元的 AI 客服公司，黑五后最忙的一周被 Anthropic 不打招呼封了主力模型。风控怀疑他们偷题蒸馏，限 24 小时解释，他们几小时内交齐日志，却已读不回了 7 天。后来发现被误杀的是上线前测试脚本，好在他们切到了 OpenAI，商户没断服。这事 12 月 1 日冲上 Hacker News 485 分热榜。",
+      "replies": [
+        "一天烧 984 美元的 Claude，Anthropic 连招呼都不打就把接口掐了。",
+        "日志几小时就交齐了，官方却已读不回了整整 7 天。"
+      ],
+      "post_url": "https://x.com/jitui98/status/2128138357142425630",
+      "alt_posts": []
+    },
+    {
+      "id": "1718117978607394816",
+      "username": "SolaxisX",
+      "name": "Phoebe",
+      "post_id": "2128090731277631746",
+      "excerpt": "作者说自己终于不用陪着 AI 一起上班了，连指挥 AI 的活儿也交给了 AI。它们忙着写小说，作者忙着享受生活，并分享了自己搭的 AI 小编辑部和提示词。",
+      "replies": [
+        "连指挥 AI 的活儿都交给 AI 了，人终于可以去享受生活。",
+        "AI 在忙着写小说，人在旁边享受生活，这编辑部搭得也太会偷懒了。"
+      ],
+      "post_url": "https://x.com/SolaxisX/status/2128090731277631746",
+      "alt_posts": []
+    },
+    {
+      "id": "163713680",
+      "username": "yangye01",
+      "name": "yangye",
+      "post_id": "2128304964774580676",
+      "excerpt": "杭州一家国际五星住客点了碗 20 元热汤面，想让机器人送到楼上，前台按集团惯例拒绝，让人下楼自取。客人说几百块的亚朵都能送到房门口，一晚 1500 的五星却不送外卖。",
+      "replies": [
+        "一晚 1500 的五星酒店，连一碗 20 元的热汤面都不肯送上楼。",
+        "亚朵几百块都能送到房门口，1500 一晚的老牌五星反而让人自己下楼取面。"
+      ],
+      "post_url": "https://x.com/yangye01/status/2128304964774580676",
+      "alt_posts": []
+    },
+    {
+      "id": "2064209807654199296",
+      "username": "zujingpgg",
+      "name": "Jenzin",
+      "post_id": "2128049000326774830",
+      "excerpt": "JetBrains 在 26 周年公告里宣布启动员工自愿离职计划，同时说 IntelliJ IDEA、Kotlin 和 JetBrains Air 都会继续投入。作者感慨 AI 还没淘汰完写代码的人，卖写代码工具的公司倒先开始瘦身。",
+      "replies": [
+        "JetBrains 26 周年刚过，官方就要启动员工自愿离职了。",
+        "AI 还没把写代码的人替换掉，卖写代码工具的公司倒先开始瘦身了。"
+      ],
+      "post_url": "https://x.com/zujingpgg/status/2128049000326774830",
+      "alt_posts": []
+    },
+    {
+      "id": "2044282459949322240",
+      "username": "TylerBai_loveai",
+      "name": "Tyler White",
+      "post_id": "2128289374890799497",
+      "excerpt": "作者说 Dots 在 OpenAI DevDay 推出后很快冷了下来，Tibo 为了把用户数做上去，现在把入口伸到了 Plus 订阅用户，还扩大了开放地区。作者担心用 Dots 会消耗本来就不多的 Plus 额度，甚至触发 5 小时限制。",
+      "replies": [
+        "Dots 热度刚掉下去，Tibo 就把入口伸到 Plus 用户这儿了。",
+        "就怕这玩意儿一开，那点可怜的 Plus 额度直接触发 5 小时限制。"
+      ],
+      "post_url": "https://x.com/TylerBai_loveai/status/2128289374890799497",
+      "alt_posts": []
+    },
+    {
+      "id": "1092451779072090112",
+      "username": "ItsShangqi",
+      "name": "祝商祺|AI与数码",
+      "post_id": "2127194145106329965",
+      "excerpt": "作者回顾鼠标演变：早期底下是两组互相垂直的轮子，后来才有滚球鼠标，再到光学鼠标。他觉得最能理解的进步不是外形变酷，而是终于不用清理那颗球、劝光标好好走路。",
+      "replies": [
+        "鼠标最大的进步，居然是再也不用掏出那颗脏球来清理。",
+        "以前光标不好使，得先把那颗滚球抠出来劝它好好走路。"
+      ],
+      "post_url": "https://x.com/ItsShangqi/status/2127194145106329965",
+      "alt_posts": []
+    },
+    {
+      "id": "1901144333719683072",
+      "username": "shengtang135754",
+      "name": "麦麦提",
+      "post_id": "2128136691471028275",
+      "excerpt": "作者用 Omin 1.2 flash 做了两段 15 秒的文生视频，都是一镜到底，觉得大家可能低估了 Google 的文生视频模型，并配上了两段提示词。",
+      "replies": [
+        "两个 15 秒的视频都是一镜到底，Omin 1.2 flash 这回确实被低估了。",
+        "Google 这个 Omin 1.2 flash，15 秒一镜推过去居然能稳住。"
+      ],
+      "post_url": "https://x.com/shengtang135754/status/2128136691471028275",
+      "alt_posts": []
+    },
+    {
+      "id": "1680543714136178689",
+      "username": "vincent_ddup",
+      "name": "V哥来了",
+      "post_id": "2127978579564614128",
+      "excerpt": "作者说 Tibo 是 X 运营天才，发帖有热度，不发帖也有热度。",
+      "replies": [
+        "Tibo 不发帖都有热度，这运营也太会偷懒了吧😂",
+        "别人发帖才有热度，Tibo 消停着也能把话题烧起来。"
+      ],
+      "post_url": "https://x.com/vincent_ddup/status/2127978579564614128",
+      "alt_posts": []
+    },
+    {
+      "id": "2000581649906667521",
+      "username": "aiZttt__",
+      "name": "mengtao wang",
+      "post_id": "2128280663602413576",
+      "excerpt": "作者说 Cursor 还叫这个名字时要移除所有 OpenAI 模型，改名叫 Grok Build 之后反而把 OpenAI 最新旗舰全部加了回来，包括 GPT-6.2 Astra 和 Sol。他昨天还在吐槽改名，今天改口说改得漂亮。",
+      "replies": [
+        "叫 Cursor 的时候要把 OpenAI 模型撤掉，改名 Grok Build 又全加回来了。",
+        "GPT-6.2 Astra 和 Sol 刚加回来，昨天还在吐槽改名的人今天就改口了。"
+      ],
+      "post_url": "https://x.com/aiZttt__/status/2128280663602413576",
+      "alt_posts": []
+    },
+    {
+      "id": "2088586076848054272",
+      "username": "modaleap",
+      "name": "丁震宇",
+      "post_id": "2127623820857196911",
+      "excerpt": "作者晒了自己的订阅：两个 Gemini Ultra 顶配、两个 Claude Ultra、一个 Codex Pro Max、一个 Grok 老套餐顶配（附赠 Cursor Ultra），还有一个 100 刀的 Kimi 老套餐顶配。他现在让 Neon 做设计和前端时抽 Claude，后端和规则抽 GPT，杂活丢给 Grok，Kimi 给 Opus 打下手或做国内调研。",
+      "replies": [
+        "订阅栏里躺着两个 Gemini Ultra，旁边还跟着两个 Claude Ultra。",
+        "设计和前端抽 Claude，杂活丢给 Grok，一个人把五家订阅使成了流水线。"
+      ],
+      "post_url": "https://x.com/modaleap/status/2127623820857196911",
+      "alt_posts": []
+    },
+    {
+      "id": "1708068824489349120",
+      "username": "SIAxiom",
+      "name": "SI Axiom",
+      "post_id": "2128171259146162195",
+      "excerpt": "作者建议用 Codex 的人先去装 GitHub：脑子里刚闪过一个想法，先去 GitHub 搜一下，几分钟就能找到很多已经开源的类似项目，十有八九有前辈做过。",
+      "replies": [
+        "脑中刚闪过一个想法，去 GitHub 一搜，前辈早就把项目开源了。",
+        "Codex 还没动手，GitHub 上已经躺着一堆现成的开源项目了。"
+      ],
+      "post_url": "https://x.com/SIAxiom/status/2128171259146162195",
+      "alt_posts": []
+    },
+    {
+      "id": "2051647851823022080",
+      "username": "Wavequester",
+      "name": "WQ哥",
+      "post_id": "2128193416278450251",
+      "excerpt": "作者说字节发布了新一代豆包语音合成模型 Seed TTS 3.0，原生支持 80 多种情绪标签和 17 种中文方言，并已塞进即梦、剪映和 API。剪视频时标个叹气、低语或哭腔就能出声，一分钟配音只要几毛钱，他觉得配音演员真要失业了。",
+      "replies": [
+        "豆包 Seed TTS 3.0 一出来，标个叹气就能出声，一分钟配音只要几毛钱。",
+        "80 多种情绪标签、17 种方言，剪映里随手一标，配音这行真要不好干了。"
+      ],
+      "post_url": "https://x.com/Wavequester/status/2128193416278450251",
+      "alt_posts": []
+    },
+    {
+      "id": "1874157623714426880",
+      "username": "ai_muzi",
+      "name": "木子不写代码",
+      "post_id": "2127705595243340117",
+      "excerpt": "作者在外面用 Mac 开网易 UU 远程连回家里的 Windows，再按 fn 键调用终身免费的语音工具「叭哥说」口述需求。他说得很乱、口头语一堆，叭哥说会整理成两段话放进输入框，Codex 也能听懂要去 C 盘找「拖延」那条片子的素材并粗剪。UU 远程免费，叭哥说也是终身免费。",
+      "replies": [
+        "口头语一堆、说得乱七八糟，叭哥说按完 fn 键就给整理成两段话了。",
+        "人在外面用 Mac 连回家，对着 UU 远程一通乱讲，Codex 居然听懂要去 C 盘找素材。"
+      ],
+      "post_url": "https://x.com/ai_muzi/status/2127705595243340117",
+      "alt_posts": []
+    },
+    {
+      "id": "1796203393066909696",
+      "username": "xKaka1456",
+      "name": "卡卡",
+      "post_id": "2128038980017107415",
+      "excerpt": "作者说这就是 X 存在的意义：反重力账号出问题时，谷歌官方客服指望不上，却能直接 1 对 1 私聊一位 Google DeepMind 工程师把问题解决。",
+      "replies": [
+        "反重力账号出了问题，谷歌官方客服指望不上，人直接去私聊 DeepMind 工程师了。",
+        "官方客服找不到人，DeepMind 工程师却能在 X 上 1 对 1 把问题解决了。"
+      ],
+      "post_url": "https://x.com/xKaka1456/status/2128038980017107415",
+      "alt_posts": []
+    },
+    {
+      "id": "1930199851977117696",
+      "username": "Vivianhu123",
+      "name": "Vivian Hu",
+      "post_id": "2128273592345628789",
+      "excerpt": "作者在问 Grok：简中区大约有多少活跃账号，又有多少蓝 V。",
+      "replies": [
+        "简中区到底有多少蓝 V，这问题我自己也想知道。",
+        "活跃账号还好估，蓝 V 的真实数量才是更难掰扯清楚的那笔账。"
+      ],
+      "post_url": "https://x.com/Vivianhu123/status/2128273592345628789",
+      "alt_posts": []
+    },
+    {
+      "id": "141634533",
+      "username": "sandmrk",
+      "name": "AI art gallery",
+      "post_id": "2128262111772155930",
+      "excerpt": "作者用 Muse 做了一段文生视频：暴雪夜里，提灯的人只剩背影剪影，橙色灯一路推到结霜的窗前，雪屋的窗透着一点绿光，镜头不切、一镜到底往前推近，一抽成片。",
+      "replies": [
+        "Muse 一镜到底往前推，提灯的人只剩一个背影，镜头居然不切。",
+        "橙色灯一路推到结霜的窗前，一抽就能出片，这镜头稳得有点吓人。"
+      ],
+      "post_url": "https://x.com/sandmrk/status/2128262111772155930",
+      "alt_posts": []
+    },
+    {
+      "id": "2106376228202766336",
+      "username": "woshiyiziyu",
+      "name": "我是一只鱼",
+      "post_id": "2128153331977814241",
+      "excerpt": "作者说发帖前反复改了八遍文案，配图也修了半小时，发出去却只有 3 个赞，觉得还不如直接发一串数字。",
+      "replies": [
+        "文案改了八遍，配图修了半小时，发出去却只有 3 个赞。",
+        "改了八遍才发出去，结果那 3 个赞让人想直接改发一串数字。"
+      ],
+      "post_url": "https://x.com/woshiyiziyu/status/2128153331977814241",
+      "alt_posts": []
+    },
+    {
+      "id": "1496273959838355457",
+      "username": "Nexuessy",
+      "name": "Nexus",
+      "post_id": "2128315150470115710",
+      "excerpt": "Tibo 宣布全员重置额度后，作者觉得最松弛的反而是 20 刀的 ChatGPT Plus 用户。200 刀的 Pro 大户怕浪费余额，狂开七八个 Astra Fast 窗口猛蹬；Plus 用户随便切个 Astra Max 挂上 Fast，两轮对话就光盘清零。",
+      "replies": [
+        "Tibo 一宣布全员重置，20 刀的 Plus 用户反而成了最松弛的一拨。",
+        "Pro 大户狂开七八个 Astra Fast 猛蹬，20 刀的 Plus 挂上两轮就光盘了。"
+      ],
+      "post_url": "https://x.com/Nexuessy/status/2128315150470115710",
+      "alt_posts": []
+    },
+    {
+      "id": "2004592725472276480",
+      "username": "COU194982032450",
+      "name": "渡辺甲",
+      "post_id": "2128262943607324790",
+      "excerpt": "作者发了一段视频，标题是 DeepSeek 让 Q 版 Claude 跳起舞来。",
+      "replies": [
+        {
+          "text": "DeepSeek just made a chibi Claude start dancing, and I cannot look away.",
+          "zh": "Q 版 Claude 跳起舞来了，还是 DeepSeek 做的。"
+        },
+        {
+          "text": "I did not expect DeepSeek to spend its energy making Claude dance in chibi form.",
+          "zh": "我没想到会轮到 DeepSeek 来做这事。"
+        }
+      ],
+      "post_url": "https://x.com/COU194982032450/status/2128262943607324790",
+      "alt_posts": []
+    }
+  ]
+}
