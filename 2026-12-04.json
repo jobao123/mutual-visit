@@ -1,288 +1,451 @@
 {
-  "date": "2026-12-04",
-  "tz": "Asia/Shanghai",
-  "updated_at": "2026-12-04T12:20:00+08:00",
-  "goal": 50,
-  "confirmed": {
-    "people": 2,
-    "replies": 2,
-    "by_user": [
-      {
-        "id": "2019021305002258432",
-        "username": "Aurora0x3f",
-        "name": "Aurora",
-        "replies_today": 1,
-        "status": "one"
-      },
-      {
-        "id": "740186560423809024",
-        "username": "UFO2002616",
-        "name": "Heithon",
-        "replies_today": 1,
-        "status": "one"
-      }
-    ]
-  },
-  "queue": [
-    {
-      "id": "2878375452",
-      "username": "heydengai",
-      "name": "小邓同学",
-      "post_id": "2128645321140195356",
-      "excerpt": "作者说 AI 诈骗电话越来越像真人，教了一招：接起电话突然问一句莫名其妙的问题，真人只会回一句「啊？」。",
-      "replies": [
-        "骗子的 AI 能模仿声音，却接不住一句莫名其妙的问题😂",
-        "以后大家接到陌生电话，可以先问一句「你今天吃香菜了吗」，对面不回「啊？」就直接挂掉！"
-      ],
-      "post_url": "https://x.com/heydengai/status/2128645321140195356",
-      "alt_posts": []
-    },
-    {
-      "id": "1728671180230647808",
-      "username": "star_flow_ai",
-      "name": "星川 ✨ StarFlow",
-      "post_id": "2128670635190571262",
-      "excerpt": "作者说 OpenAI 刚给 Plus 用户开放 Dots，谷歌也把 Gemini Task 模式免费开到 184 个国家和地区；可是 Task 模式干什么都要弹授权，她还得一直盯着。",
-      "replies": [
-        "Gemini Task 模式动不动就弹授权，AI 在干活，人还得在旁边当监工😂",
-        "Dots 都开放给 Plus 用户了，Gemini 还在一步一问「允不允许」，谷歌也太不放心用户了吧！"
-      ],
-      "post_url": "https://x.com/star_flow_ai/status/2128670635190571262",
-      "alt_posts": []
-    },
-    {
-      "id": "2090748984327606272",
-      "username": "duoyun_77",
-      "name": "多云",
-      "post_id": "2128636775044378840",
-      "excerpt": "作者用同一张参考图、同一条提示词对比做姜饼人：MiniMax M4 用模具压面团、修掉 16 块边角料，Opus 5.6 直接拿几个圆球拼了个姜饼人交差。",
-      "replies": [
-        "Opus 5.6 拿几个圆球拼个姜饼人就交差了，这偷懒偷得也太明显了😂",
-        "MiniMax M4 连 16 块边角料都修掉了，Opus 5.6 却直接跳过了做饼干这一步！"
-      ],
-      "post_url": "https://x.com/duoyun_77/status/2128636775044378840",
-      "alt_posts": []
-    },
-    {
-      "id": "1962926156153589760",
-      "username": "Lovislexus",
-      "name": "Lovislexus",
-      "post_id": "2128655527744025038",
-      "excerpt": "作者在土区花 2949 土耳其里拉开了 Google AI Ultra 20x，想接进 Claude Code 用，结果一直报 429，排查配置时 Google 账号直接被封了。",
-      "replies": [
-        "三折开的 Ultra 20x，最后到手的是一张封号体验卡，这折扣打得也太狠了😂",
-        "土区三折省下来的钱，Google 用一次封号就全部收回去了！"
-      ],
-      "post_url": "https://x.com/Lovislexus/status/2128655527744025038",
-      "alt_posts": []
-    },
-    {
-      "id": "1883862060217552897",
-      "username": "2025jiker",
-      "name": "冰美式",
-      "post_id": "2128659016884875635",
-      "excerpt": "作者发问：高考分数能决定一个人的一生吗？",
-      "replies": [
-        "高考分数决定不了一生，可是它能决定你大学四年待在哪座城市！",
-        "考砸了后来混得好的人一大把，可是高考那年的焦虑，大家都记了一辈子😂"
-      ],
-      "post_url": "https://x.com/2025jiker/status/2128659016884875635",
-      "alt_posts": []
-    },
-    {
-      "id": "2057322349528064000",
-      "username": "OwenJzhlYzll",
-      "name": "欧文owen",
-      "post_id": "2128660557821579733",
-      "excerpt": "作者说普通家庭的孩子毕业后三年：还助学贷款、给家人买东西、整牙、做近视手术、买电子产品、报复性胡吃海喝补偿童年，然后就快三十了。",
-      "replies": [
-        "还完助学贷款再整完牙，一回头就快三十岁了，这条时间线也太真实了😂",
-        "报复性胡吃海喝补偿童年这一项，好多人到了三十岁都还没补完呢！"
-      ],
-      "post_url": "https://x.com/OwenJzhlYzll/status/2128660557821579733",
-      "alt_posts": []
-    },
-    {
-      "id": "1768674108227895296",
-      "username": "Q1n9H",
-      "name": "忆微eVi",
-      "post_id": "2128657644684812326",
-      "excerpt": "作者问 MiniMax M4 的风评怎么又反转了，她看测评效果都不错，猜是不是因为 Token 烧得快、思考太久才被讨厌。",
-      "replies": [
-        "MiniMax M4 昨天还被叫第一国模，今天风评就反转了，X 上的风向比模型更新还快😂",
-        "雷霆大思考一开就狂烧 Token，效果再好，大家看到账单也会心疼呀！"
-      ],
-      "post_url": "https://x.com/Q1n9H/status/2128657644684812326",
-      "alt_posts": []
-    },
-    {
-      "id": "1980930984951394304",
-      "username": "FuRen86266",
-      "name": "半仙",
-      "post_id": "2128649675729444985",
-      "excerpt": "作者吐槽 X 太现实：三天不互动，别人就不认识你了。",
-      "replies": [
-        "X 上三天不互动就会被忘掉，这记性比金鱼还短😂",
-        "三天不互动别人就不认识你了，所以大家才天天跑到楼下打卡呀！"
-      ],
-      "post_url": "https://x.com/FuRen86266/status/2128649675729444985",
-      "alt_posts": []
-    },
-    {
-      "id": "1067085110372171779",
-      "username": "GKev1n",
-      "name": "gKev1n",
-      "post_id": "2128584920822173761",
-      "excerpt": "作者转发 Claude 上线 Apple Watch 的消息（抬手就能语音聊天），调侃自己的 Apple Watch 变成小天才了。",
-      "replies": [
-        "小天才手表还能视频通话，Apple Watch 连摄像头都没有，这么一比还是小天才的配置更高😂",
-        "Claude 一回就是一大段话，Apple Watch 那块小屏幕得划半天才能看完吧！"
-      ],
-      "post_url": "https://x.com/GKev1n/status/2128584920822173761",
-      "alt_posts": []
-    },
-    {
-      "id": "1801066482274844672",
-      "username": "ZondarkAI",
-      "name": "Zondark",
-      "post_id": "2128570356160209284",
-      "excerpt": "作者用 Grok Imagine 做了一支日式复古风的《火影忍者》春野樱真人版 MV，画面、配乐、歌曲和字幕全是 AI 生成，他自己循环看了几十遍。",
-      "replies": [
-        "好莱坞的真人版火影喊了这么多年都还没上映，Grok Imagine 倒是先把春野樱的 MV 交出来了😂",
-        "小樱在原作里被吐槽了这么多年，这回 AI 总算让她当了一次主角！"
-      ],
-      "post_url": "https://x.com/ZondarkAI/status/2128570356160209284",
-      "alt_posts": []
-    },
-    {
-      "id": "1865722200185307136",
-      "username": "btcmos",
-      "name": "香港老雷",
-      "post_id": "2128673651721703428",
-      "excerpt": "作者让 Claude 生成一个好记又显得有学问的 Wi-Fi 密码，Claude 给了斐波那契数列 11235813213455。",
-      "replies": [
-        "以后客人问 Wi-Fi 密码，主人得先讲十分钟斐波那契数列，这网连得也太有学问了😂",
-        "这串密码一个字母都没有，路由器要是要求带大写字母，Claude 的学问就白显摆了！"
-      ],
-      "post_url": "https://x.com/btcmos/status/2128673651721703428",
-      "alt_posts": []
-    },
-    {
-      "id": "1720851554343989248",
-      "username": "RJasonHA",
-      "name": "Fries",
-      "post_id": "2128683405672091887",
-      "excerpt": "作者让 Gemini 生成一个复杂又好记的 Wi-Fi 密码，Gemini 给了一串 24 个字母，原来是核心价值观的拼音首字母。",
-      "replies": [
-        "Claude 出 Wi-Fi 密码用斐波那契数列，Gemini 出密码用核心价值观，两家 AI 的出题风格差得也太远了😂",
-        "这 24 个字全国人民都背得出来，邻居要是想到这一层，一下就能蹭上你家的网！"
-      ],
-      "post_url": "https://x.com/RJasonHA/status/2128683405672091887",
-      "alt_posts": []
-    },
-    {
-      "id": "1905932760570855424",
-      "username": "xiaojia77888",
-      "name": "小家",
-      "post_id": "2128676233886265834",
-      "excerpt": "作者说 X 上天天有人喊 ChatGPT 凉了、Gemini 才是未来，可他今天去某大厂，10 台电脑起码 8 台挂着 Codex，尝鲜 Antigravity 的人不出三天都切回来了。",
-      "replies": [
-        "我的电脑上也是天天挂着 Codex，X 上谁喊它凉了都不耽误我接着用😂",
-        "X 上喊 ChatGPT 凉了的那几位，自己电脑上挂着的多半也是 Codex 吧！"
-      ],
-      "post_url": "https://x.com/xiaojia77888/status/2128676233886265834",
-      "alt_posts": []
-    },
-    {
-      "id": "1643246417870491654",
-      "username": "JamesDa55049936",
-      "name": "路遥",
-      "post_id": "2128657065459814618",
-      "excerpt": "作者发现 Antigravity 的 5 小时额度是滚动窗口（再加周上限），老请求滑出窗口后额度会自己往回涨，他离开一会儿回来，额度从 60% 涨到了 63%。",
-      "replies": [
-        "额度自己从 60% 涨回 63%，这是 Antigravity 偷偷给加班的人发了个小红包吧😂",
-        "5 小时滚动窗口这个设计真的贴心，大家至少不用盯着倒计时干等重置了！"
-      ],
-      "post_url": "https://x.com/JamesDa55049936/status/2128657065459814618",
-      "alt_posts": []
-    },
-    {
-      "id": "1964216471208251393",
-      "username": "a10025250",
-      "name": "阿良社长",
-      "post_id": "2128612460877984145",
-      "excerpt": "作者说自从开始肝 X，自己就再也没睡过一次懒觉。",
-      "replies": [
-        "开始肝 X 以后连懒觉都戒掉了，X 比闹钟管用多了😂",
-        "周五晚上终于可以补一觉了，可是你明天早上肯定又会先刷一眼 X！"
-      ],
-      "post_url": "https://x.com/a10025250/status/2128612460877984145",
-      "alt_posts": []
-    },
-    {
-      "id": "2035032829999075328",
-      "username": "Jack_FluxAI",
-      "name": "Jack Flux",
-      "post_id": "2128504106658759088",
-      "excerpt": "作者分享 MiniMax 新模型内测资格的申请渠道：入驻观猹社区、过一个考试，进创作者群后用飞书文档申请；他已经收到内测通过邮件和 MiniMax Code 积分。",
-      "replies": [
-        "MiniMax 内测资格要先进观猹社区考个试才能拿，这个门槛还挺有仪式感😂",
-        "内测通过还送 MiniMax Code 积分，没拿到资格的人现在知道该去哪儿排队了！"
-      ],
-      "post_url": "https://x.com/Jack_FluxAI/status/2128504106658759088",
-      "alt_posts": []
-    },
-    {
-      "id": "2011812182191927296",
-      "username": "HaoZhuang17724",
-      "name": "高冷猫猫",
-      "post_id": "2128660557872177365",
-      "excerpt": "作者转了一张评论截图：有人说自己开始工作那天爸妈直接哭了，觉得奋斗半辈子还要让女儿出去工作，简直白活了；楼下有人回「江浙沪 ip 的权威性」。",
-      "replies": [
-        "爸妈哭是因为女儿还得出去上班，这个哭点我是真没想到😂",
-        "评论区那句「江浙沪 ip 的权威性」，比原评论本身还要好笑！"
-      ],
-      "post_url": "https://x.com/HaoZhuang17724/status/2128660557872177365",
-      "alt_posts": []
-    },
-    {
-      "id": "2048618627755376640",
-      "username": "PrismChemAI",
-      "name": "Prism",
-      "post_id": "2128685739219026002",
-      "excerpt": "作者惊讶亚马逊推出了让企业在自家机房部署闭源 GPT 和 Claude 的服务，问闭源模型拿去本地部署不怕权重泄露吗。",
-      "replies": [
-        "闭源的 GPT 和 Claude 都能搬进企业机房了，那「闭源」两个字还剩多少意思呀？",
-        "亚马逊敢把权重送进别人家的机房，那份合同里的保密条款肯定比模型本身还厚😂"
-      ],
-      "post_url": "https://x.com/PrismChemAI/status/2128685739219026002",
-      "alt_posts": []
-    },
-    {
-      "id": "1401384416417501184",
-      "username": "lzy230202",
-      "name": "理智🐑",
-      "post_id": "2128635585531441249",
-      "excerpt": "作者说早上好，周末就要来了，可太开心了。",
-      "replies": [
-        "今天才周五上午，你就已经开始提前过周末了😂",
-        "周五早上的快乐比周六当天还多，因为周末还一点都没用掉呀！"
-      ],
-      "post_url": "https://x.com/lzy230202/status/2128635585531441249",
-      "alt_posts": []
-    },
-    {
-      "id": "1401931862457696258",
-      "username": "wangwei3701",
-      "name": "Mr.Wang",
-      "post_id": "2128647980152479968",
-      "excerpt": "作者问 AI 写的代码到底要不要审：小页面小工具无所谓，大系统有人兜底，可是中型业务系统里 AI 代码看着漂亮、坑藏得很深，他们不敢闭眼合进去。",
-      "replies": [
-        "AI 写的代码看着挺漂亮，坑却全埋在中型业务系统里😂",
-        "敢闭眼直接合 AI 代码的人，多半还没被半夜的线上报警电话叫醒过！"
-      ],
-      "post_url": "https://x.com/wangwei3701/status/2128647980152479968",
-      "alt_posts": []
-    }
+ "date": "2026-12-04",
+ "tz": "Asia/Shanghai",
+ "updated_at": "2026-12-04T20:25:00+08:00",
+ "goal": 50,
+ "confirmed": {
+  "people": 16,
+  "replies": 20,
+  "by_user": [
+   {
+    "id": "2060637804150104064",
+    "username": "VeknQAQ",
+    "name": "VkDream",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "1937489637389533186",
+    "username": "mspd4100",
+    "name": "鸡骑猫",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "1825885447530164224",
+    "username": "xiaozhang0218",
+    "name": "小张",
+    "replies_today": 2,
+    "status": "capped"
+   },
+   {
+    "id": "1728671180230647808",
+    "username": "star_flow_ai",
+    "name": "星川 ✨ StarFlow",
+    "replies_today": 2,
+    "status": "capped"
+   },
+   {
+    "id": "2106554196514525184",
+    "username": "dalihang2005",
+    "name": "夯先生",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "1720851554343989248",
+    "username": "RJasonHA",
+    "name": "Fries",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "1067085110372171779",
+    "username": "GKev1n",
+    "name": "gKev1n",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "1768674108227895296",
+    "username": "Q1n9H",
+    "name": "忆微eVi",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2090748984327606272",
+    "username": "duoyun_77",
+    "name": "多云",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2010957547424137218",
+    "username": "Smlay_ero",
+    "name": "smlay",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2091082349702471680",
+    "username": "Stargridcompass",
+    "name": "高运通",
+    "replies_today": 2,
+    "status": "capped"
+   },
+   {
+    "id": "2077640943180849154",
+    "username": "likka_ailive",
+    "name": "Likka",
+    "replies_today": 2,
+    "status": "capped"
+   },
+   {
+    "id": "1745762910511788032",
+    "username": "aura_uniiiii",
+    "name": "Mimo🍀",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2095392916734976000",
+    "username": "elidlicom",
+    "name": "Litany（李丰一）",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2019021305002258432",
+    "username": "Aurora0x3f",
+    "name": "Aurora",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "740186560423809024",
+    "username": "UFO2002616",
+    "name": "Heithon",
+    "replies_today": 1,
+    "status": "one"
+   }
   ]
+ },
+ "queue": [
+  {
+   "id": "1962926156153589760",
+   "username": "Lovislexus",
+   "name": "Lovislexus",
+   "post_id": "2128655527744025038",
+   "excerpt": "作者在土区花 2949 土耳其里拉开了 Google AI Ultra 20x，想接进 Claude Code 用，结果一直报 429，排查配置时 Google 账号直接被封了。",
+   "replies": [
+    "三折开的 Ultra 20x，最后到手的是一张封号体验卡，这折扣打得也太狠了😂",
+    "土区三折省下来的钱，Google 用一次封号就全部收回去了！"
+   ],
+   "post_url": "https://x.com/Lovislexus/status/2128655527744025038",
+   "alt_posts": []
+  },
+  {
+   "id": "1801066482274844672",
+   "username": "ZondarkAI",
+   "name": "Zondark",
+   "post_id": "2128570356160209284",
+   "excerpt": "作者用 Grok Imagine 做了一支日式复古风的《火影忍者》春野樱真人版 MV，画面、配乐、歌曲和字幕全是 AI 生成，他自己循环看了几十遍。",
+   "replies": [
+    "好莱坞的真人版火影喊了这么多年都还没上映，Grok Imagine 倒是先把春野樱的 MV 交出来了😂",
+    "小樱在原作里被吐槽了这么多年，这回 AI 总算让她当了一次主角！"
+   ],
+   "post_url": "https://x.com/ZondarkAI/status/2128570356160209284",
+   "alt_posts": []
+  },
+  {
+   "id": "1865722200185307136",
+   "username": "btcmos",
+   "name": "香港老雷",
+   "post_id": "2128673651721703428",
+   "excerpt": "作者让 Claude 生成一个好记又显得有学问的 Wi-Fi 密码，Claude 给了斐波那契数列 11235813213455。",
+   "replies": [
+    "以后客人问 Wi-Fi 密码，主人得先讲十分钟斐波那契数列，这网连得也太有学问了😂",
+    "这串密码一个字母都没有，路由器要是要求带大写字母，Claude 的学问就白显摆了！"
+   ],
+   "post_url": "https://x.com/btcmos/status/2128673651721703428",
+   "alt_posts": []
+  },
+  {
+   "id": "1905932760570855424",
+   "username": "xiaojia77888",
+   "name": "小家",
+   "post_id": "2128676233886265834",
+   "excerpt": "作者说 X 上天天有人喊 ChatGPT 凉了、Gemini 才是未来，可他今天去某大厂，10 台电脑起码 8 台挂着 Codex，尝鲜 Antigravity 的人不出三天都切回来了。",
+   "replies": [
+    "我的电脑上也是天天挂着 Codex，X 上谁喊它凉了都不耽误我接着用😂",
+    "X 上喊 ChatGPT 凉了的那几位，自己电脑上挂着的多半也是 Codex 吧！"
+   ],
+   "post_url": "https://x.com/xiaojia77888/status/2128676233886265834",
+   "alt_posts": []
+  },
+  {
+   "id": "2035032829999075328",
+   "username": "Jack_FluxAI",
+   "name": "Jack Flux",
+   "post_id": "2128504106658759088",
+   "excerpt": "作者分享 MiniMax 新模型内测资格的申请渠道：入驻观猹社区、过一个考试，进创作者群后用飞书文档申请；他已经收到内测通过邮件和 MiniMax Code 积分。",
+   "replies": [
+    "MiniMax 内测资格要先进观猹社区考个试才能拿，这个门槛还挺有仪式感😂",
+    "内测通过还送 MiniMax Code 积分，没拿到资格的人现在知道该去哪儿排队了！"
+   ],
+   "post_url": "https://x.com/Jack_FluxAI/status/2128504106658759088",
+   "alt_posts": []
+  },
+  {
+   "id": "2011812182191927296",
+   "username": "HaoZhuang17724",
+   "name": "高冷猫猫",
+   "post_id": "2128660557872177365",
+   "excerpt": "作者转了一张评论截图：有人说自己开始工作那天爸妈直接哭了，觉得奋斗半辈子还要让女儿出去工作，简直白活了；楼下有人回「江浙沪 ip 的权威性」。",
+   "replies": [
+    "爸妈哭是因为女儿还得出去上班，这个哭点我是真没想到😂",
+    "评论区那句「江浙沪 ip 的权威性」，比原评论本身还要好笑！"
+   ],
+   "post_url": "https://x.com/HaoZhuang17724/status/2128660557872177365",
+   "alt_posts": []
+  },
+  {
+   "id": "2048618627755376640",
+   "username": "PrismChemAI",
+   "name": "Prism",
+   "post_id": "2128685739219026002",
+   "excerpt": "作者惊讶亚马逊推出了让企业在自家机房部署闭源 GPT 和 Claude 的服务，问闭源模型拿去本地部署不怕权重泄露吗。",
+   "replies": [
+    "闭源的 GPT 和 Claude 都能搬进企业机房了，那「闭源」两个字还剩多少意思呀？",
+    "亚马逊敢把权重送进别人家的机房，那份合同里的保密条款肯定比模型本身还厚😂"
+   ],
+   "post_url": "https://x.com/PrismChemAI/status/2128685739219026002",
+   "alt_posts": []
+  },
+  {
+   "id": "1401384416417501184",
+   "username": "lzy230202",
+   "name": "理智🐑",
+   "post_id": "2128635585531441249",
+   "excerpt": "作者说早上好，周末就要来了，可太开心了。",
+   "replies": [
+    "今天才周五上午，你就已经开始提前过周末了😂",
+    "周五早上的快乐比周六当天还多，因为周末还一点都没用掉呀！"
+   ],
+   "post_url": "https://x.com/lzy230202/status/2128635585531441249",
+   "alt_posts": []
+  },
+  {
+   "id": "1401931862457696258",
+   "username": "wangwei3701",
+   "name": "Mr.Wang",
+   "post_id": "2128647980152479968",
+   "excerpt": "作者问 AI 写的代码到底要不要审：小页面小工具无所谓，大系统有人兜底，可是中型业务系统里 AI 代码看着漂亮、坑藏得很深，他们不敢闭眼合进去。",
+   "replies": [
+    "AI 写的代码看着挺漂亮，坑却全埋在中型业务系统里😂",
+    "敢闭眼直接合 AI 代码的人，多半还没被半夜的线上报警电话叫醒过！"
+   ],
+   "post_url": "https://x.com/wangwei3701/status/2128647980152479968",
+   "alt_posts": []
+  },
+  {
+   "id": "1779799334483296256",
+   "username": "bpflmzj",
+   "name": "Nycto聊AI",
+   "post_id": "2128743604818718900",
+   "excerpt": "作者不懂就问：大家睡觉的时候会穿袜子吗？",
+   "replies": [
+    "睡觉穿袜子的人和不穿袜子的人，在冬天的被窝里能吵上一整晚😂",
+    "穿着袜子睡到半夜，那只袜子总会自己跑到被窝的另一头去！"
+   ],
+   "post_url": "https://x.com/bpflmzj/status/2128743604818718900",
+   "alt_posts": []
+  },
+  {
+   "id": "2027533690532990980",
+   "username": "gaooofy",
+   "name": "高飞Felix",
+   "post_id": "2128761762141118507",
+   "excerpt": "黄仁勋在参议院听证会上一个人坐证人席，身后坐着五位王牌律师，其中四位当过联邦检察官，另一位专攻国会调查。",
+   "replies": [
+    "黄仁勋一个人坐证人席，身后五位律师里有四位当过联邦检察官，这阵容比听证会本身还吓人😂",
+    "五位王牌律师在后排坐着，参议员问每个问题之前都得先掂量一下吧！"
+   ],
+   "post_url": "https://x.com/gaooofy/status/2128761762141118507",
+   "alt_posts": []
+  },
+  {
+   "id": "1946959317158309888",
+   "username": "NoraBestAI",
+   "name": "Nora",
+   "post_id": "2128718513330364811",
+   "excerpt": "作者 11 月 15 日开通 Claude Pro，用了 20 天越来越爱用，说它听得懂人话、擅长长程任务、额度耐用，配图是 Claude 准确报出北京时间下午 1 点 07 分。",
+   "replies": [
+    "开通 Claude Pro 才 20 天，你就已经从夸它好用夸到夸它额度耐用了😂",
+    "Claude 连下午 1 点 07 分都报得一字不差，这张截图选得太会了！"
+   ],
+   "post_url": "https://x.com/NoraBestAI/status/2128718513330364811",
+   "alt_posts": []
+  },
+  {
+   "id": "146719369",
+   "username": "orangercat",
+   "name": "Ora",
+   "post_id": "2128656238905008550",
+   "excerpt": "作者转了斯坦福一门 agent 工程课的大纲，RAG、tool calling、context engineering、多智能体都在里面，原帖收藏 497 比点赞 328 还多。",
+   "replies": [
+    "收藏 497 比点赞 328 还多，大家都是先收藏了再说，啃不啃就是另一回事了😂",
+    "斯坦福这份大纲塞进了 RAG 和多智能体，光看目录就够啃一个学期了！"
+   ],
+   "post_url": "https://x.com/orangercat/status/2128656238905008550",
+   "alt_posts": []
+  },
+  {
+   "id": "1555791894742908929",
+   "username": "xiaoer_w",
+   "name": "暴躁快递哥",
+   "post_id": "2128791672322465877",
+   "excerpt": "作者给副局写述职报告，从模板里抄了一句「作为单位的一把手」，副局一字没改上台就念了，可一把手就坐在台下。",
+   "replies": [
+    "一个敢抄一个敢念，最后只有台下的一把手认真听完了全程😂",
+    "副局在台上念出「作为单位的一把手」那三秒，会议室里的空气都凝固了吧！"
+   ],
+   "post_url": "https://x.com/xiaoer_w/status/2128791672322465877",
+   "alt_posts": []
+  },
+  {
+   "id": "2064581678568550400",
+   "username": "Yongongx",
+   "name": "Young",
+   "post_id": "2128483371198357874",
+   "excerpt": "作者说 AI 能拿国际数学奥赛金牌，却看不懂挂钟指针、数不对照片里的手指，它不是更聪明的人，而是另一种智能。",
+   "replies": [
+    "AI 能拿国际数学奥赛金牌，却读不懂墙上的挂钟，这偏科偏得也太离谱了😂",
+    "它写一万行代码眼都不眨，数照片里有几根手指却一本正经地数错，这种智能确实跟人不是一个路数！"
+   ],
+   "post_url": "https://x.com/Yongongx/status/2128483371198357874",
+   "alt_posts": []
+  },
+  {
+   "id": "4131512960",
+   "username": "bljping1",
+   "name": "深夜提灯人",
+   "post_id": "2128740081725010328",
+   "excerpt": "作者夸微信死活不上「已读」功能，说已读会把聊天变成在线审讯，还问如果微信上线已读，先崩的是工作群还是朋友圈。",
+   "replies": [
+    "微信要是上线「已读」，工作群里那句「刚看到」就再也没法用了😂",
+    "钉钉的「已读」两个字一亮，老板发来的消息连装没看见的机会都没了！"
+   ],
+   "post_url": "https://x.com/bljping1/status/2128740081725010328",
+   "alt_posts": []
+  },
+  {
+   "id": "1942102712902176768",
+   "username": "ZengwuY",
+   "name": "Yue 岳增五",
+   "post_id": "2128481099471093980",
+   "excerpt": "作者让 Claude 带着学 Blender，列了建模、雕刻、几何节点、材质、灯光、动画等九大块能力，还提到奥斯卡动画《Flow》全片用 Blender 做。",
+   "replies": [
+    "《Flow》拿奥斯卡用的就是免费的 Blender，现在连老师都换成了 Claude，学 3D 的门槛真的一降再降！",
+    "Blender 光主要能力就列了九大块，有 Claude 带着学，至少不用一个人对着节点图发呆了😂"
+   ],
+   "post_url": "https://x.com/ZengwuY/status/2128481099471093980",
+   "alt_posts": []
+  },
+  {
+   "id": "2108521844425039872",
+   "username": "dandan8523",
+   "name": "蛋蛋",
+   "post_id": "2128696003918234021",
+   "excerpt": "作者发问：中国有哪款饮料能打败可口可乐和百事可乐？",
+   "replies": [
+    "可口可乐和百事可乐打了一百多年都没分出胜负，国产饮料一上来就单挑两家也太勇了😂",
+    "中国饮料想打败可乐，先得让全世界的快餐店都愿意配它一起卖才行！"
+   ],
+   "post_url": "https://x.com/dandan8523/status/2128696003918234021",
+   "alt_posts": []
+  },
+  {
+   "id": "976415723873492992",
+   "username": "zcswl7961",
+   "name": "ZC | AI & 宏观拆解",
+   "post_id": "2128685724513993099",
+   "excerpt": "作者回忆前几年不管三五个人还是几十人的团队，每天早上都要站成一圈开二十分钟敏捷站会、墙上贴满便利贴。",
+   "replies": [
+    "三五个人也要站成一圈开二十分钟站会，墙上的便利贴比人都多😂",
+    "那几年墙上贴满了五颜六色的便利贴，项目没见快多少，便利贴倒是用掉了好几箱！"
+   ],
+   "post_url": "https://x.com/zcswl7961/status/2128685724513993099",
+   "alt_posts": []
+  },
+  {
+   "id": "1315863802945114112",
+   "username": "frank09884107",
+   "name": "刘德龙Frank（龙学版）",
+   "post_id": "2128700413713293525",
+   "excerpt": "作者问大家有没有一个明星让人产生心理性厌恶，只要是他的消息就不想看也不想听。",
+   "replies": [
+    "最烦的是越不想看哪个明星，热搜和推荐就越把他天天往眼前推😂",
+    "这种厌恶感一旦上来，那个明星哪怕只是换个发型，大家也会觉得他在作妖！"
+   ],
+   "post_url": "https://x.com/frank09884107/status/2128700413713293525",
+   "alt_posts": []
+  },
+  {
+   "id": "24900570",
+   "username": "mayjie",
+   "name": "May姐",
+   "post_id": "2128391283534373302",
+   "excerpt": "作者分享喜剧演员克里斯·洛克在《纽约时报》播客里的话：自毁的人一年只做 6 个坏决定，剩下 359 天都好好的，那 6 次就够毁掉人生。",
+   "replies": [
+    "一年 365 天只做错 6 件事，就能毁掉剩下的 359 天，这笔账算得太扎心了😂",
+    "克里斯·洛克说演艺圈的第一名和最后一名有时只差不到一秒，这话从喜剧演员嘴里说出来反而更吓人！"
+   ],
+   "post_url": "https://x.com/mayjie/status/2128391283534373302",
+   "alt_posts": []
+  },
+  {
+   "id": "1622266744793632769",
+   "username": "Wutongshu2732",
+   "name": "Elara",
+   "post_id": "2128682325341061408",
+   "excerpt": "作者把聪明拆成聪、慧、敏、灵四种，说学校最爱会考试的「聪」，可这种聪明正在被 AI 替代。",
+   "replies": [
+    "学校最爱的「聪」偏偏最先被 AI 替代了，当年被压掉的「慧敏灵」反而成了稀缺货😂",
+    "考试型的聪明被 AI 抢了饭碗，以后家长会上老师是不是该夸孩子鬼点子多了！"
+   ],
+   "post_url": "https://x.com/Wutongshu2732/status/2128682325341061408",
+   "alt_posts": []
+  },
+  {
+   "id": "1431672440313159683",
+   "username": "kkkingrun",
+   "name": "鑫润",
+   "post_id": "2128340375903584753",
+   "excerpt": "作者晒了一盘「减脂餐」：十几个卤鸡腿配一大碗白米饭和一小碟炒豆芽，说明天就能瘦了。",
+   "replies": [
+    "十几个大鸡腿配一碗白米饭，这份减脂餐里唯一减脂的是那一小碟豆芽😂",
+    "吃完这一盘鸡腿，明天能瘦下来的大概只有你的钱包了！"
+   ],
+   "post_url": "https://x.com/kkkingrun/status/2128340375903584753",
+   "alt_posts": []
+  },
+  {
+   "id": "2099124275353714688",
+   "username": "yszshuaibi",
+   "name": "帅的一（暗爽ing）",
+   "post_id": "2128782857011421611",
+   "excerpt": "作者说想知道 MiniMax 有多强，可以先看 MiniMax H3，黄果短剧大部分都是这个开源模型做的。",
+   "replies": [
+    "黄果短剧大部分都是 MiniMax H3 做的，那些霸总以后都得管 AI 叫一声亲爹了😂",
+    "开源模型都能撑起一整个短剧平台了，短剧演员们现在估计比程序员还慌！"
+   ],
+   "post_url": "https://x.com/yszshuaibi/status/2128782857011421611",
+   "alt_posts": []
+  },
+  {
+   "id": "4563661273",
+   "username": "xiamufan",
+   "name": "Q",
+   "post_id": "2128764017124716842",
+   "excerpt": "作者吐槽乌江榨菜征集吉祥物，选中的是一颗长着大眼美女脸、拿着筷子和粥碗的青菜头。",
+   "replies": [
+    "乌江榨菜选了一颗长着大眼美女脸的青菜头当吉祥物，半夜看到真的会被吓一跳😂",
+    "这颗青菜头一手拿筷子一手端粥碗，以后喝粥配榨菜都得先跟它对视一眼了！"
+   ],
+   "post_url": "https://x.com/xiamufan/status/2128764017124716842",
+   "alt_posts": []
+  }
+ ]
 }
