@@ -1,12 +1,76 @@
 {
   "date": "2026-12-05",
   "tz": "Asia/Shanghai",
-  "updated_at": "2026-12-05T12:33:52+08:00",
+  "updated_at": "2026-12-05T20:25:00+08:00",
   "goal": 50,
   "confirmed": {
-    "people": 0,
-    "replies": 0,
-    "by_user": []
+    "people": 9,
+    "replies": 10,
+    "by_user": [
+      {
+        "id": "1825885447530164224",
+        "username": "xiaozhang0218",
+        "name": "小张",
+        "replies_today": 2,
+        "status": "capped"
+      },
+      {
+        "id": "2053229408027086850",
+        "username": "gshota666",
+        "name": "gshota",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2107876943718981632",
+        "username": "cfenghub",
+        "name": "CF长风",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1901144333719683072",
+        "username": "shengtang135754",
+        "name": "麦麦提",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1337743762080944135",
+        "username": "PixelBro_Z",
+        "name": "像素哥",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2095392916734976000",
+        "username": "elidlicom",
+        "name": "Litany（李丰一）",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1533713706122907648",
+        "username": "poolmoon6",
+        "name": "寒塘poolmoon",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2010957547424137218",
+        "username": "Smlay_ero",
+        "name": "smlay",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2832427459",
+        "username": "poteto",
+        "name": "poteto",
+        "replies_today": 1,
+        "status": "one"
+      }
+    ]
   },
   "queue": [
     {
@@ -127,32 +191,6 @@
       "alt_posts": []
     },
     {
-      "id": "2050976395795255296",
-      "username": "Jackmudr",
-      "name": "Jack",
-      "post_id": "2128854924884942990",
-      "excerpt": "作者说 Perplexity 两周用掉 1.11 万亿 Token，把 Gemini 4 Neon 跑冒烟了；CEO 晒出数据，结算前 2.5 小时单日已达 1568 亿，照节奏能冲到 1705 亿，日环比 13.2%，周环比 130.5%。",
-      "replies": [
-        "两周烧掉 1.11 万亿 Token，Neon 这是直接给人拿去烧冒烟了😂",
-        "离结算还剩两个半小时，单日已经 1568 亿，这速度比周环比那 130% 还可怕！"
-      ],
-      "post_url": "https://x.com/Jackmudr/status/2128854924884942990",
-      "alt_posts": []
-    },
-    {
-      "id": "1590359533985021952",
-      "username": "xxuln1",
-      "name": "光年外的Ping",
-      "post_id": "2128894857771098418",
-      "excerpt": "作者刚给 Claude 小号充上值还不到一个小时，就遇到风控，并吐槽不知道是谁传出 Claude 风控放松了。",
-      "replies": [
-        "Claude 的小号刚充上还没一个小时，风控倒是先到位了😂",
-        "外面还在传 Claude 风控放松了，他这边倒是充值比放行快得多！"
-      ],
-      "post_url": "https://x.com/xxuln1/status/2128894857771098418",
-      "alt_posts": []
-    },
-    {
       "id": "1905932760570855424",
       "username": "xiaojia77888",
       "name": "小家",
@@ -166,19 +204,6 @@
       "alt_posts": []
     },
     {
-      "id": "1901144333719683072",
-      "username": "shengtang135754",
-      "name": "麦麦提",
-      "post_id": "2128853076769693792",
-      "excerpt": "作者让 Gemini 做密码，得到 Gtyyj,1801b!，自己记不住；Gemini 解释是「宫廷玉液酒，180 一杯」，他一下子就记住了。",
-      "replies": [
-        "宫廷玉液酒 180 一杯，被 Gemini 写成了 Gtyyj,1801b! 这下倒是记住了😂",
-        "这密码黑客未必能破，可是客人只要听过那句酒价口诀，一下就能连上你家的网！"
-      ],
-      "post_url": "https://x.com/shengtang135754/status/2128853076769693792",
-      "alt_posts": []
-    },
-    {
       "id": "1880796500735000576",
       "username": "iecbearli",
       "name": "白熊发疯君",
@@ -189,19 +214,6 @@
         "别的模型早在这道题上偷偷补课了，M4 团队倒是把老实两个字坚持到底了！"
       ],
       "post_url": "https://x.com/iecbearli/status/2128684834730246436",
-      "alt_posts": []
-    },
-    {
-      "id": "163713680",
-      "username": "yangye01",
-      "name": "yangye",
-      "post_id": "2128792339514810483",
-      "excerpt": "作者说不少人打开个税 App，发现小黄鱼交易记录出现在经营收入明细里，担心卖旧手机也要补税；小黄鱼客服回应：报送交易信息不等于交税，得看交易性质。",
-      "replies": [
-        "在小黄鱼卖一部旧手机，个税 App 里居然出现了经营收入😂",
-        "客服说报送不等于交税，可是这经营收入四个字往明细里一放，谁看了都得先吓一跳！"
-      ],
-      "post_url": "https://x.com/yangye01/status/2128792339514810483",
       "alt_posts": []
     },
     {
@@ -244,19 +256,6 @@
       "alt_posts": []
     },
     {
-      "id": "2000581649906667521",
-      "username": "aiZttt__",
-      "name": "mengtao wang",
-      "post_id": "2129034949290549587",
-      "excerpt": "作者盘点 OpenAI 的骚操作：为排查 Bug 先去掉 Plus 的 5 小时限制又加回来；Tibo 的 28 天更新计划有一半时间在重置额度和修 Bug；停掉 200 美元 Pro，推出更贵的 500 美元 Pro。原帖在 GPT-6.2 额度计算错误一句处被截断，稿子只按已读到的这几条写。",
-      "replies": [
-        "Plus 的 5 小时限制刚拿掉，大家还没高兴完，OpenAI 又给加了回去😂",
-        "Tibo 说要 28 天更新一次，结果一半时间都在重置额度和修 Bug！"
-      ],
-      "post_url": "https://x.com/aiZttt__/status/2129034949290549587",
-      "alt_posts": []
-    },
-    {
       "id": "141606930",
       "username": "my189",
       "name": "justai",
@@ -296,19 +295,6 @@
       "alt_posts": []
     },
     {
-      "id": "2107876943718981632",
-      "username": "cfenghub",
-      "name": "CF长风",
-      "post_id": "2128730518707486756",
-      "excerpt": "作者推演 MiniMax M4 的舆论剧情：12 月 3 日发布惊喜、4 日测试叫好、5 日开始怀疑蒸馏、6 日再反转挑刺，并问还要补充哪些剧情。",
-      "replies": [
-        "MiniMax M4 才发布两天，剧情已经排到了蒸馏和挑刺😂",
-        "3 号还在吊打全世界，5 号就开始怀疑蒸馏，这反转比模型更新还准时！"
-      ],
-      "post_url": "https://x.com/cfenghub/status/2128730518707486756",
-      "alt_posts": []
-    },
-    {
       "id": "4144427234",
       "username": "HelouMaster",
       "name": "何陋轩主人",
@@ -332,6 +318,71 @@
         "换了个名字接着刷，这个班是一点都没歇上！"
       ],
       "post_url": "https://x.com/jiam58/status/2128500843448267199",
+      "alt_posts": []
+    },
+    {
+      "id": "2112253931887689728",
+      "username": "Yoonawrs3",
+      "name": "Yoona",
+      "post_id": "2129143959448584274",
+      "excerpt": "作者说以前不理解爸爸怎么能举着手机外放抖音还睡着，自己上班以后也开始这样了。",
+      "replies": [
+        "我上班才几年，就把我爸举着手机睡觉的绝活学会了😂",
+        "抖音外放就是打工人的摇篮曲，手机还举在手上，人已经先睡着了！"
+      ],
+      "post_url": "https://x.com/Yoonawrs3/status/2129143959448584274",
+      "alt_posts": []
+    },
+    {
+      "id": "1826362610792722432",
+      "username": "MasoNKai720",
+      "name": "KAI XU",
+      "post_id": "2129109265067409868",
+      "excerpt": "作者用 GitHub 接口把 6102 人收藏的 AI 做游戏仓库清单挨个查了一遍，星数没虚标；提醒 MCP for Blender 是 GPL-3.0，改了再发布得跟着开源，建议先挑一个引擎配一个 MCP 跑通。",
+      "replies": [
+        "6102 个人收藏了这份清单，真去挨个查星数的大概只有你一个😂",
+        "MCP for Blender 是 GPL-3.0 这一条应该放第一行，想拿它做能卖的游戏的人都得先看这一眼！"
+      ],
+      "post_url": "https://x.com/MasoNKai720/status/2129109265067409868",
+      "alt_posts": []
+    },
+    {
+      "id": "1998015968115875840",
+      "username": "777iiikk",
+      "name": "7ik.",
+      "post_id": "2129074868859928702",
+      "excerpt": "作者说 OpenAI 在定向灰度放优惠：100 刀的 Pro 首月只要 20 刀，和 Plus 同价，官网定价页出现「Claim special offer」蓝按钮就能领。",
+      "replies": [
+        "100 刀的 Pro 打到 20 刀，正在付 Plus 的人看了心里肯定不是滋味😂",
+        "首月能省 80 刀，可是下个月恢复原价前一定要记得退订，不然这 80 刀又还回去了！"
+      ],
+      "post_url": "https://x.com/777iiikk/status/2129074868859928702",
+      "alt_posts": []
+    },
+    {
+      "id": "891906970533351424",
+      "username": "RachelRifx",
+      "name": "Rachel",
+      "post_id": "2129113866877510141",
+      "excerpt": "作者转述外媒消息：xAI 几十万张 GPU 自家利用率只有 11%，马斯克转手把 22 万张卡租给 Anthropic、11 万张租给谷歌，月租分别是 12.5 亿和 9.2 亿美元。",
+      "replies": [
+        "自家显卡空转九成，老马转手租给对手，这包租公当得比做模型还赚😂",
+        "Anthropic 一个月付 12.5 亿刀租 xAI 的卡，Claude 现在算是住进马斯克家里了！"
+      ],
+      "post_url": "https://x.com/RachelRifx/status/2129113866877510141",
+      "alt_posts": []
+    },
+    {
+      "id": "1724848362367905792",
+      "username": "zkcolab",
+      "name": "明明就很桃",
+      "post_id": "2129084345650668025",
+      "excerpt": "作者按 Anthropic 自己说的算力上限算，训 Opus 5.5 总成本约 1.57 亿美元，但预训练利用率才 35%、强化学习只有 7.5%，大半算力在空转。",
+      "replies": [
+        "强化学习那步利用率只有 7.5%，这些卡大部分时间都在机房里摸鱼😂",
+        "1.57 亿美元里有一大半花在空转上，Anthropic 的财务看到这份账单得先哭一场！"
+      ],
+      "post_url": "https://x.com/zkcolab/status/2129084345650668025",
       "alt_posts": []
     }
   ]
