@@ -1,23 +1,51 @@
 {
  "date": "2026-12-06",
  "tz": "Asia/Shanghai",
- "updated_at": "2026-12-06T12:50:00+08:00",
+ "updated_at": "2026-12-06T20:20:00+08:00",
  "goal": 50,
  "confirmed": {
-  "people": 11,
-  "replies": 14,
+  "people": 24,
+  "replies": 33,
   "by_user": [
    {
-    "id": "2109279612496928768",
-    "username": "RainG999",
-    "name": "Rain",
-    "replies_today": 2,
+    "id": "1858863448286969856",
+    "username": "Jackson77li",
+    "name": "Jackson li",
+    "replies_today": 3,
     "status": "capped"
    },
    {
     "id": "1718117978607394816",
     "username": "SolaxisX",
     "name": "Phoebe",
+    "replies_today": 3,
+    "status": "capped"
+   },
+   {
+    "id": "2095392916734976000",
+    "username": "elidlicom",
+    "name": "Litany（李丰一）",
+    "replies_today": 2,
+    "status": "capped"
+   },
+   {
+    "id": "1337743762080944135",
+    "username": "PixelBro_Z",
+    "name": "像素哥",
+    "replies_today": 2,
+    "status": "capped"
+   },
+   {
+    "id": "2019021305002258432",
+    "username": "Aurora0x3f",
+    "name": "Aurora",
+    "replies_today": 2,
+    "status": "capped"
+   },
+   {
+    "id": "2109279612496928768",
+    "username": "RainG999",
+    "name": "Rain",
     "replies_today": 2,
     "status": "capped"
    },
@@ -27,6 +55,97 @@
     "name": "liftoff",
     "replies_today": 2,
     "status": "capped"
+   },
+   {
+    "id": "2060725637938024449",
+    "username": "JiaShen_AI",
+    "name": "JiaShen · Miralucis",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2101544198839394304",
+    "username": "mylesBaiM",
+    "name": "myles bsi",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2017946858740760578",
+    "username": "Aweissvulpes",
+    "name": "ElAleph",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2064143120569425920",
+    "username": "Litx4i",
+    "name": "秦潇胤",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "1901144333719683072",
+    "username": "shengtang135754",
+    "name": "麦麦提",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2076268363782017024",
+    "username": "xbquan",
+    "name": "quanxb",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "1929095647946473472",
+    "username": "LXiangchen71169",
+    "name": "阿卢玩AI",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2087817810970034176",
+    "username": "aiiii498",
+    "name": "Yarry",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "1492552952074338304",
+    "username": "fzc8848848",
+    "name": "Zichao 🐸",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2010957547424137218",
+    "username": "Smlay_ero",
+    "name": "smlay",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2060637804150104064",
+    "username": "VeknQAQ",
+    "name": "VkDream",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "1757041288405504000",
+    "username": "jianyi99",
+    "name": "简忆",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "1696542879735222272",
+    "username": "aymanemsi",
+    "name": "Aymane",
+    "replies_today": 1,
+    "status": "one"
    },
    {
     "id": "732358673725431808",
@@ -43,37 +162,9 @@
     "status": "one"
    },
    {
-    "id": "1337743762080944135",
-    "username": "PixelBro_Z",
-    "name": "像素哥",
-    "replies_today": 1,
-    "status": "one"
-   },
-   {
     "id": "2091912648719826944",
     "username": "Xanderwow_A",
     "name": "Xanderwow",
-    "replies_today": 1,
-    "status": "one"
-   },
-   {
-    "id": "1858863448286969856",
-    "username": "Jackson77li",
-    "name": "Jackson li",
-    "replies_today": 1,
-    "status": "one"
-   },
-   {
-    "id": "2019021305002258432",
-    "username": "Aurora0x3f",
-    "name": "Aurora",
-    "replies_today": 1,
-    "status": "one"
-   },
-   {
-    "id": "2095392916734976000",
-    "username": "elidlicom",
-    "name": "Litany（李丰一）",
     "replies_today": 1,
     "status": "one"
    },
@@ -189,19 +280,6 @@
     "三星是被 Note 7 炸怕了，苹果是被自己的配件生意绑住了，两家慢充的理由都很真实！"
    ],
    "post_url": "https://x.com/nirox0216/status/2129097964081885663",
-   "alt_posts": []
-  },
-  {
-   "id": "2076268363782017024",
-   "username": "xbquan",
-   "name": "quanxb",
-   "post_id": "2129071367693963279",
-   "excerpt": "作者又用 MiniMax M4 纯代码做了一个 3js 水墨风作品，耗时 1 小时 4 分钟，觉得它的前端能和 Opus 5.5 掰手腕。",
-   "replies": [
-    "纯代码 1 小时 4 分钟搓出一幅水墨风，MiniMax M4 这次的前端是真的能打！",
-    "水墨风都能用 3js 一行行写出来，美术同学看到这条估计要坐不住了😂"
-   ],
-   "post_url": "https://x.com/xbquan/status/2129071367693963279",
    "alt_posts": []
   },
   {
@@ -344,13 +422,13 @@
    "id": "1769568368015904768",
    "username": "Dav338876",
    "name": "小梦梦",
-   "post_id": "2129282711730975123",
-   "excerpt": "作者晒 ChatGPT-6.3 Astra 画的「鹈鹕骑车」，觉得效果超过 Opus 5.6，还调侃想充 Gemini Ultra 的可以先等一等。",
+   "post_id": "2129522487469686834",
+   "excerpt": "作者气炸了：她不联网问了自己的 GPT6.2Astra 100 次「知道 GLM 5.2 什么时候发布吗」，一直问不出准信；别人的 GPT6.2Astra 一问就露出马脚，原来已经被灰测成 6.3 Astra 了。",
    "replies": [
-    "每个新模型出来都得先考一遍鹈鹕骑车，这道题快成 AI 的高考作文了😂",
-    "6.3 Astra 还在灰测就压过 Opus 5.6，准备充 Gemini Ultra 的人确实可以先等一等！"
+    "问了 100 次还是 6.2 Astra，这灰测名单是真的不看诚意😂",
+    "别人的 GPT 一问就露出 6.3 Astra 的马脚，你的 GPT 却连 GLM 5.2 都不认识，这差距太扎心了！"
    ],
-   "post_url": "https://x.com/Dav338876/status/2129282711730975123",
+   "post_url": "https://x.com/Dav338876/status/2129522487469686834",
    "alt_posts": []
   },
   {
@@ -406,16 +484,29 @@
    "alt_posts": []
   },
   {
-   "id": "2101544198839394304",
-   "username": "mylesBaiM",
-   "name": "myles bsi",
-   "post_id": "2129235467614953878",
-   "excerpt": "作者晒 GPT-6.3/6.5 Astra 灰测和 Fable 5.2、6.2 Astra 的对比，说肉眼能看出 3D 细节建模更好，「Codex 用户天又亮了」。",
+   "id": "2878375452",
+   "username": "heydengai",
+   "name": "小邓同学",
+   "post_id": "2129496986584076676",
+   "post_url": "https://x.com/heydengai/status/2129496986584076676",
+   "excerpt": "作者调侃：人类花了几十年把编程语言从二进制发展到自然语言，结果 AI 来写代码以后，程序员每天只剩下点 Accept 或 Reject，又干回了二进制。",
    "replies": [
-    "6.3 Astra 还在灰测就把 3D 细节抠得这么细，Codex 用户确实又能熬夜了😂",
-    "Fable 5.2 刚被夸完没几天，就被拉出来当 6.3 Astra 的对照组了！"
+    "程序员学了一堆编程语言，最后每天只剩下点 Accept 和 Reject 这两个按钮😂",
+    "Accept 点多了手会顺，哪天手一滑点错一次，程序员就得自己回去读一遍 AI 写的代码！"
    ],
-   "post_url": "https://x.com/mylesBaiM/status/2129235467614953878",
+   "alt_posts": []
+  },
+  {
+   "id": "2107110248276480000",
+   "username": "Dhixoskxnai",
+   "name": "刀哥 ᴸᴱᴳᴱᴺᴰ",
+   "post_id": "2129377028809900541",
+   "post_url": "https://x.com/Dhixoskxnai/status/2129377028809900541",
+   "excerpt": "作者问：小区乒乓球台被大妈晒满萝卜干，怎么让她收走？配图评论区里有人说下午要来掀桌，大妈不收；另一位网友说太阳会把油漆晒进萝卜干、孙子吃了不好，大妈马上答应以后不这样晒了。",
+   "replies": [
+    "威胁要掀桌子大妈根本不怕，一提孙子吃了不好她马上就收了😂",
+    "那位网友一句「油漆会渗进萝卜干」，比物业贴十张告示都管用！"
+   ],
    "alt_posts": []
   }
  ]
