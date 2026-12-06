@@ -1,0 +1,422 @@
+{
+ "date": "2026-12-06",
+ "tz": "Asia/Shanghai",
+ "updated_at": "2026-12-06T12:50:00+08:00",
+ "goal": 50,
+ "confirmed": {
+  "people": 11,
+  "replies": 14,
+  "by_user": [
+   {
+    "id": "2109279612496928768",
+    "username": "RainG999",
+    "name": "Rain",
+    "replies_today": 2,
+    "status": "capped"
+   },
+   {
+    "id": "1718117978607394816",
+    "username": "SolaxisX",
+    "name": "Phoebe",
+    "replies_today": 2,
+    "status": "capped"
+   },
+   {
+    "id": "2016377836471529473",
+    "username": "woyaoqifei2027",
+    "name": "liftoff",
+    "replies_today": 2,
+    "status": "capped"
+   },
+   {
+    "id": "732358673725431808",
+    "username": "xiangning0",
+    "name": "相宁",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2091082349702471680",
+    "username": "Stargridcompass",
+    "name": "高运通",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "1337743762080944135",
+    "username": "PixelBro_Z",
+    "name": "像素哥",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2091912648719826944",
+    "username": "Xanderwow_A",
+    "name": "Xanderwow",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "1858863448286969856",
+    "username": "Jackson77li",
+    "name": "Jackson li",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2019021305002258432",
+    "username": "Aurora0x3f",
+    "name": "Aurora",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2095392916734976000",
+    "username": "elidlicom",
+    "name": "Litany（李丰一）",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "740186560423809024",
+    "username": "UFO2002616",
+    "name": "Heithon",
+    "replies_today": 1,
+    "status": "one"
+   }
+  ]
+ },
+ "queue": [
+  {
+   "id": "1380935071",
+   "username": "yeemio",
+   "name": "Yeemio",
+   "post_id": "2128834387613741501",
+   "excerpt": "作者说中文区疯转的土豆姐（@poteto）提示词被改得面目全非：原版四句里「把修过的 bug 写成属性测试」「挖出隐式不变量并证明」被砍掉，换成了「假设你有无限时间」这类鸡汤，建议直接用英文原版四句。",
+   "replies": [
+    "土豆姐原版四句全是硬活，到了中文区却变成了「假设你有无限时间」这种鸡汤😂",
+    "把 bug 写成属性测试那一条被砍掉以后，模型就只剩下改命名装专业这一招了！"
+   ],
+   "post_url": "https://x.com/yeemio/status/2128834387613741501",
+   "alt_posts": []
+  },
+  {
+   "id": "2107806916454109184",
+   "username": "Suercha007",
+   "name": "苏茶",
+   "post_id": "2129035413616771368",
+   "excerpt": "作者问：客户嫌系统准确率只有 98%、还得人工审，说做不到 100% 那要 AI 干嘛，怎么解释都不听，该怎么办？",
+   "replies": [
+    "客户要 AI 做到 100% 准确，可是他自己的员工也做不到 100% 啊😂",
+    "AI 先把 98% 过一遍，人只审剩下那 2%，这活已经省掉一大半了！"
+   ],
+   "post_url": "https://x.com/Suercha007/status/2129035413616771368",
+   "alt_posts": []
+  },
+  {
+   "id": "1590359533985021952",
+   "username": "xxuln1",
+   "name": "光年外的Ping",
+   "post_id": "2129108199882236129",
+   "excerpt": "作者吐槽 GPT 防御性很强，一点坏心思都直接拒绝；Gemini 却是你说两句好听的它就服软了。",
+   "replies": [
+    "Gemini 吃软不吃硬，夸两句就松口，这性格也太像人了😂",
+    "以后想让 AI 干点出格的事，大家都知道该先去找哪一家了🤣"
+   ],
+   "post_url": "https://x.com/xxuln1/status/2129108199882236129",
+   "alt_posts": []
+  },
+  {
+   "id": "2096614411482038272",
+   "username": "shx7016",
+   "name": "翔子",
+   "post_id": "2129077955922121163",
+   "excerpt": "作者是 ChatGPT Plus 用户，用 GPT-6.2 Astra 只发了一句「你好」，5 小时额度就掉了 2%，气得直骂 OpenAI 不如 Claude。",
+   "replies": [
+    "发一句「你好」就扣掉 2% 额度，这声招呼也太贵了😂",
+    "照这个算法，Plus 用户跟 6.2 Astra 打 50 次招呼，5 小时额度就全没了！"
+   ],
+   "post_url": "https://x.com/shx7016/status/2129077955922121163",
+   "alt_posts": []
+  },
+  {
+   "id": "1496273959838355457",
+   "username": "Nexuessy",
+   "name": "Nexus",
+   "post_id": "2128877377778540754",
+   "excerpt": "作者调侃 Gemini 4 Neon 扛的不是正常并发，而是被 Anthropic 封号逼疯后集体搬过来的中文开发者：从早到晚全自动跑项目，不把额度条干到 0% 不下班，Google 哪天收紧限额大家都有功劳。",
+   "replies": [
+    "Google 以为迎来的是优雅用户，结果来的是一群被封号逼疯的中文开发者😂",
+    "额度条不干到 0% 绝不下班，Google 哪天收紧限额，大家真得一起背这个锅！"
+   ],
+   "post_url": "https://x.com/Nexuessy/status/2128877377778540754",
+   "alt_posts": []
+  },
+  {
+   "id": "2051647851823022080",
+   "username": "Wavequester",
+   "name": "WQ哥",
+   "post_id": "2129096536546308433",
+   "excerpt": "作者发现 Antigravity 2.38.0 安装包里已经写进了一张「Gemini 额度一次补满」的重置券，但服务端开关还没开，现在用不了。",
+   "replies": [
+    "重置券已经装进安装包了，可是服务端开关不开，大家只能看着干着急😂",
+    "Gemini 限额一次补满这种好东西，Google 最好别等大家的额度都用光了才开开关！"
+   ],
+   "post_url": "https://x.com/Wavequester/status/2129096536546308433",
+   "alt_posts": []
+  },
+  {
+   "id": "1503380347668803586",
+   "username": "CaptainWang_",
+   "name": "王船长",
+   "post_id": "2128830753417101798",
+   "excerpt": "作者发起提问：抛开钱不说，你的梦中情车是哪一款？要实际点，不许吹牛。",
+   "replies": [
+    "我的梦中情车就是能在高速上替我开 90% 路程的车，国产新能源已经做到了😂",
+    "抛开钱不说，我最想要一辆自己会找车位、还会自己停进去的车！"
+   ],
+   "post_url": "https://x.com/CaptainWang_/status/2128830753417101798",
+   "alt_posts": []
+  },
+  {
+   "id": "1843663420169854976",
+   "username": "nirox0216",
+   "name": "NiRox｜美股实盘·出海工具",
+   "post_id": "2129097964081885663",
+   "excerpt": "作者分析苹果和三星不上百瓦快充的原因：三星被 2016 年 Note 7 炸怕了，苹果怕被起诉、还要靠慢充养 MagSafe；结果中国电池厂用硅碳负极把 7000mAh 大电池和百瓦快充塞进了轻薄机。",
+   "replies": [
+    "有线十分钟就充满的话，几百块的 MagSafe 磁吸板就真的没人买了😂",
+    "三星是被 Note 7 炸怕了，苹果是被自己的配件生意绑住了，两家慢充的理由都很真实！"
+   ],
+   "post_url": "https://x.com/nirox0216/status/2129097964081885663",
+   "alt_posts": []
+  },
+  {
+   "id": "2076268363782017024",
+   "username": "xbquan",
+   "name": "quanxb",
+   "post_id": "2129071367693963279",
+   "excerpt": "作者又用 MiniMax M4 纯代码做了一个 3js 水墨风作品，耗时 1 小时 4 分钟，觉得它的前端能和 Opus 5.5 掰手腕。",
+   "replies": [
+    "纯代码 1 小时 4 分钟搓出一幅水墨风，MiniMax M4 这次的前端是真的能打！",
+    "水墨风都能用 3js 一行行写出来，美术同学看到这条估计要坐不住了😂"
+   ],
+   "post_url": "https://x.com/xbquan/status/2129071367693963279",
+   "alt_posts": []
+  },
+  {
+   "id": "1555884687964327936",
+   "username": "hackdeacon",
+   "name": "黑衣执事",
+   "post_id": "2128858220072669555",
+   "excerpt": "作者盘点自己不想给的钱：学费、机建燃油费碳费、卫生巾、门槛费、物业费、社保医保、上海地铁溢价费。",
+   "replies": [
+    "卫生巾能和学费、物业费排进同一张清单，这笔钱是真的躲不掉😂",
+    "上海地铁溢价费也上榜了，每天通勤的人肯定都被这笔钱扎过心！"
+   ],
+   "post_url": "https://x.com/hackdeacon/status/2128858220072669555",
+   "alt_posts": []
+  },
+  {
+   "id": "1169225590077108224",
+   "username": "JacksAISites",
+   "name": "Jack",
+   "post_id": "2128940734464319703",
+   "excerpt": "作者（英文帖）说 Grok Bot 在 iOS 上的小组件很可爱，还好奇图里那个财务 bot 是怎么搭的，说正是他想要的。",
+   "replies": [
+    {
+     "text": "The widget is cute, but the finance bot on it is the real flex. Did they say what it actually tracks?",
+     "zh": "小组件是挺可爱，但上面那个财务 bot 才是真正的亮点。他们有说它具体在记什么吗？"
+    },
+    {
+     "text": "A finance bot on your home screen means your spending gets judged every time you unlock your phone 😂",
+     "zh": "把财务 bot 放在主屏上，就等于每次解锁手机都要被它审一遍花销😂"
+    }
+   ],
+   "post_url": "https://x.com/JacksAISites/status/2128940734464319703",
+   "alt_posts": []
+  },
+  {
+   "id": "2065708774334332928",
+   "username": "awe0_io",
+   "name": "阿零",
+   "post_id": "2129102426515116086",
+   "excerpt": "作者推荐一个 AI 导演 Skill：它不直接出视频，而是先把导演风格、焦段运镜、布光色彩、表演情绪、场面调度、分镜首帧这些决策做成可复用的步骤，再去生成和剪辑。",
+   "replies": [
+    "这个 Skill 先替你把焦段、布光和分镜都想好，才轮到模型去出片，顺序终于对了！",
+    "以前大家只会抄提示词，现在连导演怎么做决定都能打包成 Skill 抄走了😂"
+   ],
+   "post_url": "https://x.com/awe0_io/status/2129102426515116086",
+   "alt_posts": []
+  },
+  {
+   "id": "1092451779072090112",
+   "username": "ItsShangqi",
+   "name": "祝商祺|AI与数码",
+   "post_id": "2128997024737464448",
+   "excerpt": "作者讲 Excel 至今把 1900 年当成闰年的老错误：微软说是为了兼容早年的 Lotus 1-2-3，改了会让已有文件的日期全对不上。",
+   "replies": [
+    "一个 bug 留了几十年没人敢修，最后直接成了 Excel 的地基😂",
+    "微软宁可让 1900 年多出一个 2 月 29 日，也不敢动大家的旧表格！"
+   ],
+   "post_url": "https://x.com/ItsShangqi/status/2128997024737464448",
+   "alt_posts": []
+  },
+  {
+   "id": "1432607684675571714",
+   "username": "piazzzzzz",
+   "name": "easyjackson",
+   "post_id": "2128893109941764178",
+   "excerpt": "作者转述 Anthropic 联合创始人说今年多数 Claude 模型训练算力比外界想的低、突破主要靠算法；同时 Anthropic 还建议政府把 AI 算力监管门槛降低 90%，让更多模型受监管。",
+   "replies": [
+    "Anthropic 自己说训练用不了那么多卡，转头又建议把监管门槛降低 90%，这一手太会了😂",
+    "门槛降低 90% 以后，被监管的就不只是大厂了，小团队的模型也全被圈进去了！"
+   ],
+   "post_url": "https://x.com/piazzzzzz/status/2128893109941764178",
+   "alt_posts": []
+  },
+  {
+   "id": "700569775458557953",
+   "username": "YuCapYu",
+   "name": "诺米Time",
+   "post_id": "2129219689272549594",
+   "excerpt": "作者发问：给你 100 万，但每天凌晨 3 点必须起来跑 10km，坚持一年，你干不干？",
+   "replies": [
+    "100 万摊到 365 天，每天凌晨 3 点跑 10km 才挣 2700 多块，我得好好算算😂",
+    "钱是能拿到，可是连着一年凌晨 3 点起床跑步，身体可能先扛不住了！"
+   ],
+   "post_url": "https://x.com/YuCapYu/status/2129219689272549594",
+   "alt_posts": []
+  },
+  {
+   "id": "1972522209425195008",
+   "username": "JangXiin",
+   "name": "Xiin",
+   "post_id": "2129166749572432069",
+   "excerpt": "作者吐槽马斯克身为 xAI 老板，天天跑去谷歌评论区夸 Gemini Neon、给谷歌提建议，问 Grok 还是不是亲生的。",
+   "replies": [
+    "xAI 的老板天天去谷歌楼下夸 Neon，Grok 看到估计要闹脾气了😂",
+    "马斯克在谷歌评论区提建议比在自家还勤快，谷歌都该给他发一份顾问工资了！"
+   ],
+   "post_url": "https://x.com/JangXiin/status/2129166749572432069",
+   "alt_posts": []
+  },
+  {
+   "id": "2083764331741892608",
+   "username": "hpyhh7",
+   "name": "雯雯",
+   "post_id": "2129373355463852066",
+   "excerpt": "作者晒早餐：一笼汤包加一碗馄饨，热气腾腾很舒服。",
+   "replies": [
+    "一笼汤包再配一碗馄饨，冬天早上吃上这一口，人一下子就醒了！",
+    "汤包一口咬下去先烫嘴，再喝口馄饨汤，这才是周末早餐该有的样子😂"
+   ],
+   "post_url": "https://x.com/hpyhh7/status/2129373355463852066",
+   "alt_posts": []
+  },
+  {
+   "id": "1761908210204848128",
+   "username": "MacroYuvo",
+   "name": "MacroYu",
+   "post_id": "2129105741181284721",
+   "excerpt": "作者在 Reddit 看到一个 45 岁退休的老外：退休时净资产 650 万美元，近四年没领工资、每年花 10 万美元左右，现在净资产反而涨到 789 万美元。",
+   "replies": [
+    "四年不上班每年花 10 万美元，净资产还多了 139 万，退休反而比上班挣得多😂",
+    "650 万美元每年只花 10 万，花钱的速度根本追不上钱自己长的速度！"
+   ],
+   "post_url": "https://x.com/MacroYuvo/status/2129105741181284721",
+   "alt_posts": []
+  },
+  {
+   "id": "2071598275007045632",
+   "username": "bobzyyk",
+   "name": "暴金佳",
+   "post_id": "2129396483447275750",
+   "excerpt": "作者写了个段子：土区 AI 会员大面积掉号后，一批人跑去招行办万事达卡，柜员问境外消费多少，客户答「看 Anthropic 封号的频率」；AI 没淘汰程序员，倒先把他们练成了跨境支付专家。",
+   "replies": [
+    "境外消费多少要看 Anthropic 封号的频率，这个回答太真实了😂",
+    "没出过国的人比谁都清楚土耳其物价，AI 先把大家逼成了跨境支付专家！"
+   ],
+   "post_url": "https://x.com/bobzyyk/status/2129396483447275750",
+   "alt_posts": []
+  },
+  {
+   "id": "1769568368015904768",
+   "username": "Dav338876",
+   "name": "小梦梦",
+   "post_id": "2129282711730975123",
+   "excerpt": "作者晒 ChatGPT-6.3 Astra 画的「鹈鹕骑车」，觉得效果超过 Opus 5.6，还调侃想充 Gemini Ultra 的可以先等一等。",
+   "replies": [
+    "每个新模型出来都得先考一遍鹈鹕骑车，这道题快成 AI 的高考作文了😂",
+    "6.3 Astra 还在灰测就压过 Opus 5.6，准备充 Gemini Ultra 的人确实可以先等一等！"
+   ],
+   "post_url": "https://x.com/Dav338876/status/2129282711730975123",
+   "alt_posts": []
+  },
+  {
+   "id": "2050976395795255296",
+   "username": "Jackmudr",
+   "name": "Jack",
+   "post_id": "2129158032223617124",
+   "excerpt": "作者引用 Arena 4500 场真实 Agent 实测：Qwen4-35B-A3B 冲到开源第 11，和自家上代旗舰 Qwen3.8-Max 跑分 1087 对 1088 几乎一样，单次任务成本却从 1.67 美元降到 0.10 美元，便宜了 94%。",
+   "replies": [
+    "跑分 1087 对 1088 只差 1 分，成本却从 1.67 美元砍到 0.10 美元，旗舰有点尴尬了😂",
+    "便宜 94% 还几乎同分，以后跑 Agent 的人谁还舍得用 Qwen3.8-Max 呀！"
+   ],
+   "post_url": "https://x.com/Jackmudr/status/2129158032223617124",
+   "alt_posts": []
+  },
+  {
+   "id": "2000581649906667521",
+   "username": "aiZttt__",
+   "name": "mengtao wang",
+   "post_id": "2129034949290549587",
+   "excerpt": "作者细数 OpenAI 的骚操作：给 Plus 去掉 5 小时限制又加回来、Tibo 的 28 天更新计划一半时间在重置额度和修 bug、暂停 $200 Pro 又推出更贵的 $500 Pro、GPT-6.2 发布时额度算错等。",
+   "replies": [
+    "Tibo 的 28 天更新计划，一半时间都在重置额度和修 bug，这个节奏我太熟悉了😂",
+    "$200 的 Pro 先停卖，再推出 $500 的新档，OpenAI 这涨价方式也太直接了！"
+   ],
+   "post_url": "https://x.com/aiZttt__/status/2129034949290549587",
+   "alt_posts": []
+  },
+  {
+   "id": "1431807855082934274",
+   "username": "huagechen",
+   "name": "孙小画",
+   "post_id": "2129200855941578793",
+   "excerpt": "作者调侃 Gemini 4 Neon 抢走 14% 份额后 Anthropic 放低身段：前天看到亚洲 IP 秒封，今天 Claude Pro 半价 10 美元、中国护照闭眼秒过。",
+   "replies": [
+    "前天看到亚洲 IP 就封号，今天中国护照闭眼秒过，Anthropic 这脸翻得也太快了😂",
+    "Gemini 4 Neon 才抢走 14% 份额，Claude Pro 就降到 10 美元了，竞争才是最好的折扣！"
+   ],
+   "post_url": "https://x.com/huagechen/status/2129200855941578793",
+   "alt_posts": []
+  },
+  {
+   "id": "2096963850734321664",
+   "username": "lelefun2000",
+   "name": "一棵树",
+   "post_id": "2129075152193462392",
+   "excerpt": "作者人生第一次吃海底捞，觉得味道没想象中好，还是更喜欢重庆老火锅。",
+   "replies": [
+    "海底捞赢在服务，可是论锅底的味道，重庆老火锅确实更能打！",
+    "第一次吃海底捞就拿它和重庆老火锅比，这对海底捞来说太难了😂"
+   ],
+   "post_url": "https://x.com/lelefun2000/status/2129075152193462392",
+   "alt_posts": []
+  },
+  {
+   "id": "2101544198839394304",
+   "username": "mylesBaiM",
+   "name": "myles bsi",
+   "post_id": "2129235467614953878",
+   "excerpt": "作者晒 GPT-6.3/6.5 Astra 灰测和 Fable 5.2、6.2 Astra 的对比，说肉眼能看出 3D 细节建模更好，「Codex 用户天又亮了」。",
+   "replies": [
+    "6.3 Astra 还在灰测就把 3D 细节抠得这么细，Codex 用户确实又能熬夜了😂",
+    "Fable 5.2 刚被夸完没几天，就被拉出来当 6.3 Astra 的对照组了！"
+   ],
+   "post_url": "https://x.com/mylesBaiM/status/2129235467614953878",
+   "alt_posts": []
+  }
+ ]
+}
