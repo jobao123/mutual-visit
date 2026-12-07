@@ -188,7 +188,7 @@
 </head>
 <body>
   <main>
-    <p id="progress">今天 — / 50</p>
+    <p id="progress">今天 — / 20</p>
     <section id="card" hidden>
       <h1><a id="name" target="x-reply" rel="noopener"></a></h1>
       <p id="handle"><a target="x-reply" rel="noopener"></a></p>
@@ -328,7 +328,7 @@
       var pinned = personByKey(pinnedKey);
       if (pinned) return pinned;
       pinnedKey = null;
-      if (progressCount() >= (data.goal || 50)) return null;
+      if (progressCount() >= (data.goal || 20)) return null;
       var left = remaining();
       var person = left[0] || null;
       if (person) pinnedKey = keyOf(person);
