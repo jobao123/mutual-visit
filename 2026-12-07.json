@@ -1,279 +1,279 @@
 {
- "date": "2026-12-07",
- "tz": "Asia/Shanghai",
- "updated_at": "2026-12-07T12:40:00+08:00",
- "goal": 50,
- "confirmed": {
-  "people": 0,
-  "replies": 0,
-  "by_user": []
- },
- "queue": [
-  {
-   "id": "1399881226249461761",
-   "username": "cDnG27jmadRGZmW",
-   "name": "水",
-   "post_id": "2129368975909982374",
-   "excerpt": "作者并排发了两张吉隆坡双子塔的照片，一张是白天的蓝天，一张是夜里灯光全开的样子，配文只有一句「白天不懂夜的黑」。",
-   "replies": [
-    "白天的双子塔还只是两根针，一到晚上就换成钻石头饰了😂",
-    "夜里的双子塔把灯全打开了，旁边那栋金色大楼也跟着抢戏！"
-   ],
-   "post_url": "https://x.com/cDnG27jmadRGZmW/status/2129368975909982374",
-   "alt_posts": []
+  "date": "2026-12-07",
+  "tz": "Asia/Shanghai",
+  "updated_at": "2026-12-07T12:40:00+08:00",
+  "goal": 20,
+  "confirmed": {
+    "people": 0,
+    "replies": 0,
+    "by_user": []
   },
-  {
-   "id": "1964216471208251393",
-   "username": "a10025250",
-   "name": "阿良社长",
-   "post_id": "2129554188594233681",
-   "excerpt": "作者列出一份「好男人标准」，写着满足 7 条以上才算万里挑一，里面包括身高 165 到 180 厘米、体重 60 到 75 公斤、税后月薪 6000 以上，还要有一辆 10 万以上的车。",
-   "replies": [
-    "税后月薪刚过 6000，却还得配一辆 10 万的车，这标准自己先打架了😂",
-    "这 7 条全满足才叫万里挑一，身高体重工资车子一样都不能少！"
-   ],
-   "post_url": "https://x.com/a10025250/status/2129554188594233681",
-   "alt_posts": []
-  },
-  {
-   "id": "1356090858454413314",
-   "username": "Hamburgerai",
-   "name": "蛋黄堡",
-   "post_id": "2129435695064477904",
-   "excerpt": "作者转发一段客厅视频：地板上投影出彩色栏杆和跑道，一位男士在客厅里跨栏跑酷，字幕写着这是给丈夫的圣诞礼物。作者说这是把地铁跑酷和健身结合的天才想法。",
-   "replies": [
-    "客厅地毯上直接投影出栏杆，以后跑酷不用出门去钻地铁了😂",
-    "圣诞礼物直接把跑道铺在客厅里，健身房这下连门都不用出了！"
-   ],
-   "post_url": "https://x.com/Hamburgerai/status/2129435695064477904",
-   "alt_posts": []
-  },
-  {
-   "id": "1989525113344344064",
-   "username": "BoboShouyu",
-   "name": "Bobo-",
-   "post_id": "2129583353074749770",
-   "excerpt": "作者在 App Store 搜「X」，结果第一条是小红书广告，第二条是名叫「X vpn」的加速器，官方 X 应用反而搜不到。",
-   "replies": [
-    "在 App Store 搜 X，先跳出来的却是小红书和一款叫 X vpn 的加速器😂",
-    "官方应用自己失踪了，倒把名字让给了一款网络加速器，这搜法也太冤了！"
-   ],
-   "post_url": "https://x.com/BoboShouyu/status/2129583353074749770",
-   "alt_posts": []
-  },
-  {
-   "id": "1744283651909816320",
-   "username": "_chinaflow",
-   "name": "中华",
-   "post_id": "2129535561505608157",
-   "excerpt": "作者说，在日本，长辈给小辈夹菜是很严重的忌讳。",
-   "replies": [
-    "在日本给小辈夹菜是犯忌讳的，这碗菜夹出去比说错话还严重😂",
-    "国内饭桌上夹菜是关心，到了日本这手伸过去就成了失礼！"
-   ],
-   "post_url": "https://x.com/_chinaflow/status/2129535561505608157",
-   "alt_posts": []
-  },
-  {
-   "id": "1865722200185307136",
-   "username": "btcmos",
-   "name": "香港老雷",
-   "post_id": "2129575162320449706",
-   "excerpt": "作者觉得 GPT 6.3 Astra 灰测不值得吹，说现在的 GPT 像戴着脚镣手铐跳舞的臃肿胖子，Claude 虽然也戴着脚镣，却是体能更好的瘦子运动员。",
-   "replies": [
-    "现在的 GPT 像戴着脚镣跳舞的胖子，同样戴脚镣的 Claude 却还能满场跑😂",
-    "两家都戴着脚镣手铐，可是 Claude 至少还跑得动，GPT 这灰测实在吹不起来！"
-   ],
-   "post_url": "https://x.com/btcmos/status/2129575162320449706",
-   "alt_posts": []
-  },
-  {
-   "id": "1401384416417501184",
-   "username": "lzy230202",
-   "name": "理智🐑",
-   "post_id": "2129566706658168929",
-   "excerpt": "作者发问：发现外星人和发现鬼，哪个对人类的贡献更大一点？",
-   "replies": [
-    "发现外星人至少能证明天上有伴，发现鬼多半先把人吓跑😂",
-    "鬼要是被发现了，人类先忙着躲，哪还顾得上给它记一笔贡献！"
-   ],
-   "post_url": "https://x.com/lzy230202/status/2129566706658168929",
-   "alt_posts": []
-  },
-  {
-   "id": "1929979552572272640",
-   "username": "chen_toms613",
-   "name": "TOMS CHEN",
-   "post_id": "2129576594188779718",
-   "excerpt": "作者说，内向的人在外面为了不尴尬，没事就划手机，这种感觉太真了。",
-   "replies": [
-    "内向的人一出门就掏出手机，这哪是看消息，分明是给自己找个挡箭牌😂",
-    "对面要是突然开口聊天，手机还得假装有条重要消息在刷！"
-   ],
-   "post_url": "https://x.com/chen_toms613/status/2129576594188779718",
-   "alt_posts": []
-  },
-  {
-   "id": "121628645",
-   "username": "_pingcheng",
-   "name": "Ping Cheng",
-   "post_id": "2129188322673295792",
-   "excerpt": "作者说自己在车上跟 Grok 聊 FSD 时发现，车机里的 Grok 能跟他的 Grok Bot 通话，Grok Bot 又能操作他的 Mac mini，于是形成了「对特斯拉说话 → Grok Bot → Mac mini → Claude Code 把任务做完」的链路，称之为在路上 vibe coding。",
-   "replies": [
+  "queue": [
     {
-     "text": "Talking to the Tesla can now reach Claude Code on a Mac mini. The car has basically turned into a moving terminal 😂",
-     "zh": "对特斯拉说句话，现在能一路传到 Mac mini 上的 Claude Code，这车基本变成移动终端了😂"
+      "id": "1399881226249461761",
+      "username": "cDnG27jmadRGZmW",
+      "name": "水",
+      "post_id": "2129368975909982374",
+      "excerpt": "作者并排发了两张吉隆坡双子塔的照片，一张是白天的蓝天，一张是夜里灯光全开的样子，配文只有一句「白天不懂夜的黑」。",
+      "replies": [
+        "白天的双子塔还只是两根针，一到晚上就换成钻石头饰了😂",
+        "夜里的双子塔把灯全打开了，旁边那栋金色大楼也跟着抢戏！"
+      ],
+      "post_url": "https://x.com/cDnG27jmadRGZmW/status/2129368975909982374",
+      "alt_posts": []
     },
     {
-     "text": "Grok in the car talks to Grok Bot, and Grok Bot drives the Mac mini. The commute just became a handover meeting.",
-     "zh": "车机里的 Grok 先跟 Grok Bot 通话，Grok Bot 再去操作 Mac mini，通勤路上变成了一场交接会。"
+      "id": "1964216471208251393",
+      "username": "a10025250",
+      "name": "阿良社长",
+      "post_id": "2129554188594233681",
+      "excerpt": "作者列出一份「好男人标准」，写着满足 7 条以上才算万里挑一，里面包括身高 165 到 180 厘米、体重 60 到 75 公斤、税后月薪 6000 以上，还要有一辆 10 万以上的车。",
+      "replies": [
+        "税后月薪刚过 6000，却还得配一辆 10 万的车，这标准自己先打架了😂",
+        "这 7 条全满足才叫万里挑一，身高体重工资车子一样都不能少！"
+      ],
+      "post_url": "https://x.com/a10025250/status/2129554188594233681",
+      "alt_posts": []
+    },
+    {
+      "id": "1356090858454413314",
+      "username": "Hamburgerai",
+      "name": "蛋黄堡",
+      "post_id": "2129435695064477904",
+      "excerpt": "作者转发一段客厅视频：地板上投影出彩色栏杆和跑道，一位男士在客厅里跨栏跑酷，字幕写着这是给丈夫的圣诞礼物。作者说这是把地铁跑酷和健身结合的天才想法。",
+      "replies": [
+        "客厅地毯上直接投影出栏杆，以后跑酷不用出门去钻地铁了😂",
+        "圣诞礼物直接把跑道铺在客厅里，健身房这下连门都不用出了！"
+      ],
+      "post_url": "https://x.com/Hamburgerai/status/2129435695064477904",
+      "alt_posts": []
+    },
+    {
+      "id": "1989525113344344064",
+      "username": "BoboShouyu",
+      "name": "Bobo-",
+      "post_id": "2129583353074749770",
+      "excerpt": "作者在 App Store 搜「X」，结果第一条是小红书广告，第二条是名叫「X vpn」的加速器，官方 X 应用反而搜不到。",
+      "replies": [
+        "在 App Store 搜 X，先跳出来的却是小红书和一款叫 X vpn 的加速器😂",
+        "官方应用自己失踪了，倒把名字让给了一款网络加速器，这搜法也太冤了！"
+      ],
+      "post_url": "https://x.com/BoboShouyu/status/2129583353074749770",
+      "alt_posts": []
+    },
+    {
+      "id": "1744283651909816320",
+      "username": "_chinaflow",
+      "name": "中华",
+      "post_id": "2129535561505608157",
+      "excerpt": "作者说，在日本，长辈给小辈夹菜是很严重的忌讳。",
+      "replies": [
+        "在日本给小辈夹菜是犯忌讳的，这碗菜夹出去比说错话还严重😂",
+        "国内饭桌上夹菜是关心，到了日本这手伸过去就成了失礼！"
+      ],
+      "post_url": "https://x.com/_chinaflow/status/2129535561505608157",
+      "alt_posts": []
+    },
+    {
+      "id": "1865722200185307136",
+      "username": "btcmos",
+      "name": "香港老雷",
+      "post_id": "2129575162320449706",
+      "excerpt": "作者觉得 GPT 6.3 Astra 灰测不值得吹，说现在的 GPT 像戴着脚镣手铐跳舞的臃肿胖子，Claude 虽然也戴着脚镣，却是体能更好的瘦子运动员。",
+      "replies": [
+        "现在的 GPT 像戴着脚镣跳舞的胖子，同样戴脚镣的 Claude 却还能满场跑😂",
+        "两家都戴着脚镣手铐，可是 Claude 至少还跑得动，GPT 这灰测实在吹不起来！"
+      ],
+      "post_url": "https://x.com/btcmos/status/2129575162320449706",
+      "alt_posts": []
+    },
+    {
+      "id": "1401384416417501184",
+      "username": "lzy230202",
+      "name": "理智🐑",
+      "post_id": "2129566706658168929",
+      "excerpt": "作者发问：发现外星人和发现鬼，哪个对人类的贡献更大一点？",
+      "replies": [
+        "发现外星人至少能证明天上有伴，发现鬼多半先把人吓跑😂",
+        "鬼要是被发现了，人类先忙着躲，哪还顾得上给它记一笔贡献！"
+      ],
+      "post_url": "https://x.com/lzy230202/status/2129566706658168929",
+      "alt_posts": []
+    },
+    {
+      "id": "1929979552572272640",
+      "username": "chen_toms613",
+      "name": "TOMS CHEN",
+      "post_id": "2129576594188779718",
+      "excerpt": "作者说，内向的人在外面为了不尴尬，没事就划手机，这种感觉太真了。",
+      "replies": [
+        "内向的人一出门就掏出手机，这哪是看消息，分明是给自己找个挡箭牌😂",
+        "对面要是突然开口聊天，手机还得假装有条重要消息在刷！"
+      ],
+      "post_url": "https://x.com/chen_toms613/status/2129576594188779718",
+      "alt_posts": []
+    },
+    {
+      "id": "121628645",
+      "username": "_pingcheng",
+      "name": "Ping Cheng",
+      "post_id": "2129188322673295792",
+      "excerpt": "作者说自己在车上跟 Grok 聊 FSD 时发现，车机里的 Grok 能跟他的 Grok Bot 通话，Grok Bot 又能操作他的 Mac mini，于是形成了「对特斯拉说话 → Grok Bot → Mac mini → Claude Code 把任务做完」的链路，称之为在路上 vibe coding。",
+      "replies": [
+        {
+          "text": "Talking to the Tesla can now reach Claude Code on a Mac mini. The car has basically turned into a moving terminal 😂",
+          "zh": "对特斯拉说句话，现在能一路传到 Mac mini 上的 Claude Code，这车基本变成移动终端了😂"
+        },
+        {
+          "text": "Grok in the car talks to Grok Bot, and Grok Bot drives the Mac mini. The commute just became a handover meeting.",
+          "zh": "车机里的 Grok 先跟 Grok Bot 通话，Grok Bot 再去操作 Mac mini，通勤路上变成了一场交接会。"
+        }
+      ],
+      "post_url": "https://x.com/_pingcheng/status/2129188322673295792",
+      "alt_posts": []
+    },
+    {
+      "id": "2108535159125651456",
+      "username": "Colin_4270",
+      "name": "Colin",
+      "post_id": "2129517705854345496",
+      "excerpt": "作者写了一句：相亲就是让不会泡妞的，去泡最难泡的妞。",
+      "replies": [
+        "相亲把最不会开场的人，直接送去见最难聊开的人，这安排也太狠了😂",
+        "两边都是第一次见面，还没热身就要互相过关，这难度一开始就拉满了！"
+      ],
+      "post_url": "https://x.com/Colin_4270/status/2129517705854345496",
+      "alt_posts": []
+    },
+    {
+      "id": "2118331869129551873",
+      "username": "heRiverYY",
+      "name": "HE胖虎",
+      "post_id": "2129523751272288529",
+      "excerpt": "作者展示 PreTrainBench 测试：只给 AI 24 小时和 16 张 H100，让它从零训练模型。结果 Gemini 4 Neon 得到 35.6 分，GPT-6.2 Astra 得到 34.7 分，作者说这分数已经接近 AA 智力榜上的 DeepSeek V4.1 Flash。",
+      "replies": [
+        "只给 24 小时和 16 张 H100，Gemini 4 Neon 从零炼出来就拿到了 35.6 分😂",
+        "Gemini 4 Neon 拿了 35.6 分，GPT-6.2 Astra 是 34.7 分，两家从零炼一天，分差不到 1 分！"
+      ],
+      "post_url": "https://x.com/heRiverYY/status/2129523751272288529",
+      "alt_posts": []
+    },
+    {
+      "id": "2029692299496804354",
+      "username": "TqMiracle18260",
+      "name": "深海的鱼",
+      "post_id": "2129200275823215015",
+      "excerpt": "作者把小道消息排成日历：从 11 月 1 日到 12 月 5 日，几乎每天都有人说 DeepSeek V4.1 Pro 今天会发布，结果一直没等到。",
+      "replies": [
+        "从 11 月 1 日说到 12 月 5 日，DeepSeek V4.1 Pro 天天都是「今天出」😂",
+        "这日历要是再画下去，V4.1 Pro 的发布日能从冬天一直排到明年春天！"
+      ],
+      "post_url": "https://x.com/TqMiracle18260/status/2129200275823215015",
+      "alt_posts": []
+    },
+    {
+      "id": "2018341978963156993",
+      "username": "EastgoCC",
+      "name": "Eastgo",
+      "post_id": "2129114103117746333",
+      "excerpt": "作者发了一段表情包动画：黄色小人已经笑到捂脸，旁边粉色小人还在往桌子上加东西，配文是「当你笑得不行了但是你的朋友还在加料」。",
+      "replies": [
+        "黄色小人已经笑到捂脸了，旁边那位还在往桌子上加东西😂",
+        "笑到停不下来的时候，朋友还往火上浇油，这局是真的没有暂停键！"
+      ],
+      "post_url": "https://x.com/EastgoCC/status/2129114103117746333",
+      "alt_posts": []
+    },
+    {
+      "id": "1980930984951394304",
+      "username": "FuRen86266",
+      "name": "半仙",
+      "post_id": "2129742818579222853",
+      "excerpt": "作者觉得天天宣扬「公司是我家」很奇怪，认为公司和员工只是契约关系：你付工资，我干活，并不是一家人。",
+      "replies": [
+        "工资是公司付的，活是员工干的，这明明是契约，却非要说成一家亲😂",
+        "「公司是我家」喊得越响，越像在把上班说成回家，这关系被说歪了！"
+      ],
+      "post_url": "https://x.com/FuRen86266/status/2129742818579222853",
+      "alt_posts": []
+    },
+    {
+      "id": "2095044312044027905",
+      "username": "jzewn",
+      "name": "一只白猫",
+      "post_id": "2129747721343123918",
+      "excerpt": "作者说，所谓看淡一切，就是连外卖备注都懒得写。",
+      "replies": [
+        "看淡到连外卖备注都不写了，饭送到门口才算数😂",
+        "辣或不辣都随它去吧，备注栏空着，这才叫真正放下了！"
+      ],
+      "post_url": "https://x.com/jzewn/status/2129747721343123918",
+      "alt_posts": []
+    },
+    {
+      "id": "2048618627755376640",
+      "username": "PrismChemAI",
+      "name": "Prism",
+      "post_id": "2129525758863511905",
+      "excerpt": "作者想了三天三夜也想不明白：Anthropic 只有 5000 多名员工，却消耗了全球 35% 的 Claude token 用量，他们到底是怎么用的。",
+      "replies": [
+        "Anthropic 才 5000 多人，却用掉了全球 35% 的 Claude token，这人均用量也太猛了😂",
+        "5000 多人就占掉 35% 的用量，剩下那 65% 才分给全世界的用户！"
+      ],
+      "post_url": "https://x.com/PrismChemAI/status/2129525758863511905",
+      "alt_posts": []
+    },
+    {
+      "id": "2108521844425039872",
+      "username": "dandan8523",
+      "name": "蛋蛋",
+      "post_id": "2129413682962829312",
+      "excerpt": "作者问：以前的人喜欢把东西留给下一代，现在一些年轻人更希望自己这一代就把日子过好，这是观念变了，还是时代变了？",
+      "replies": [
+        "留给下一代的那一笔，现在有人已经决定先花在自己身上了😂",
+        "东西还没留下去，自己这一代就已经先把日子排满了！"
+      ],
+      "post_url": "https://x.com/dandan8523/status/2129413682962829312",
+      "alt_posts": []
+    },
+    {
+      "id": "2066289079394635776",
+      "username": "MingyuLi98",
+      "name": "Allen｜Mingyu Li",
+      "post_id": "2129585085821473160",
+      "excerpt": "作者发了一段 2022 年写、2024 年改定的文字，说陪父母吃饭、陪太太逛街、陪儿子去玩具反斗城，以及买菜做饭洗衣，重要性都不低于学术；搞学术多一个不多、少一个不少，但为人子、为人夫、为人父只有今生。配文是「与诸公共勉」。",
+      "replies": [
+        "陪儿子去一趟玩具反斗城，在这段话里和搞学术放在了同一杆秤上😂",
+        "学术岗位少一个人影响不大，可是为人父母这件事没有来世可以补！"
+      ],
+      "post_url": "https://x.com/MingyuLi98/status/2129585085821473160",
+      "alt_posts": []
+    },
+    {
+      "id": "1962926156153589760",
+      "username": "Lovislexus",
+      "name": "Lovislexus",
+      "post_id": "2129771682567262383",
+      "excerpt": "作者说 Atomic Chat 在 iPhone 16 Pro 上跑通了 Qwen 4 35B-A3B，24GB 量化模型用 8GB 内存就能跑，不用会员、不用 API，断网也能聊。",
+      "replies": [
+        "iPhone 上能本地跑 350 亿参数的 Qwen 4，会员和 API 这回都用不上了😂",
+        "8GB 内存就带动了 24GB 的量化模型，断网以后它还能在手机里接着聊！"
+      ],
+      "post_url": "https://x.com/Lovislexus/status/2129771682567262383",
+      "alt_posts": []
+    },
+    {
+      "id": "1752015897731166208",
+      "username": "cocosamococo",
+      "name": "coco",
+      "post_id": "2127698885833531615",
+      "excerpt": "作者去看了马斯克的主页，发现过去 24 小时马斯克发了 90 条帖，平均每 15 分钟一条，还问 Grok 自己一天发 50 条会不会被优化。",
+      "replies": [
+        "马斯克 24 小时发了 90 条帖，平均 15 分钟一条，这更新速度比闹钟还勤快😂",
+        "人家一天能发 90 条，自己发 50 条还要问会不会被优化，这对比有点扎心！"
+      ],
+      "post_url": "https://x.com/cocosamococo/status/2127698885833531615",
+      "alt_posts": []
     }
-   ],
-   "post_url": "https://x.com/_pingcheng/status/2129188322673295792",
-   "alt_posts": []
-  },
-  {
-   "id": "2108535159125651456",
-   "username": "Colin_4270",
-   "name": "Colin",
-   "post_id": "2129517705854345496",
-   "excerpt": "作者写了一句：相亲就是让不会泡妞的，去泡最难泡的妞。",
-   "replies": [
-    "相亲把最不会开场的人，直接送去见最难聊开的人，这安排也太狠了😂",
-    "两边都是第一次见面，还没热身就要互相过关，这难度一开始就拉满了！"
-   ],
-   "post_url": "https://x.com/Colin_4270/status/2129517705854345496",
-   "alt_posts": []
-  },
-  {
-   "id": "2118331869129551873",
-   "username": "heRiverYY",
-   "name": "HE胖虎",
-   "post_id": "2129523751272288529",
-   "excerpt": "作者展示 PreTrainBench 测试：只给 AI 24 小时和 16 张 H100，让它从零训练模型。结果 Gemini 4 Neon 得到 35.6 分，GPT-6.2 Astra 得到 34.7 分，作者说这分数已经接近 AA 智力榜上的 DeepSeek V4.1 Flash。",
-   "replies": [
-    "只给 24 小时和 16 张 H100，Gemini 4 Neon 从零炼出来就拿到了 35.6 分😂",
-    "Gemini 4 Neon 拿了 35.6 分，GPT-6.2 Astra 是 34.7 分，两家从零炼一天，分差不到 1 分！"
-   ],
-   "post_url": "https://x.com/heRiverYY/status/2129523751272288529",
-   "alt_posts": []
-  },
-  {
-   "id": "2029692299496804354",
-   "username": "TqMiracle18260",
-   "name": "深海的鱼",
-   "post_id": "2129200275823215015",
-   "excerpt": "作者把小道消息排成日历：从 11 月 1 日到 12 月 5 日，几乎每天都有人说 DeepSeek V4.1 Pro 今天会发布，结果一直没等到。",
-   "replies": [
-    "从 11 月 1 日说到 12 月 5 日，DeepSeek V4.1 Pro 天天都是「今天出」😂",
-    "这日历要是再画下去，V4.1 Pro 的发布日能从冬天一直排到明年春天！"
-   ],
-   "post_url": "https://x.com/TqMiracle18260/status/2129200275823215015",
-   "alt_posts": []
-  },
-  {
-   "id": "2018341978963156993",
-   "username": "EastgoCC",
-   "name": "Eastgo",
-   "post_id": "2129114103117746333",
-   "excerpt": "作者发了一段表情包动画：黄色小人已经笑到捂脸，旁边粉色小人还在往桌子上加东西，配文是「当你笑得不行了但是你的朋友还在加料」。",
-   "replies": [
-    "黄色小人已经笑到捂脸了，旁边那位还在往桌子上加东西😂",
-    "笑到停不下来的时候，朋友还往火上浇油，这局是真的没有暂停键！"
-   ],
-   "post_url": "https://x.com/EastgoCC/status/2129114103117746333",
-   "alt_posts": []
-  },
-  {
-   "id": "1980930984951394304",
-   "username": "FuRen86266",
-   "name": "半仙",
-   "post_id": "2129742818579222853",
-   "excerpt": "作者觉得天天宣扬「公司是我家」很奇怪，认为公司和员工只是契约关系：你付工资，我干活，并不是一家人。",
-   "replies": [
-    "工资是公司付的，活是员工干的，这明明是契约，却非要说成一家亲😂",
-    "「公司是我家」喊得越响，越像在把上班说成回家，这关系被说歪了！"
-   ],
-   "post_url": "https://x.com/FuRen86266/status/2129742818579222853",
-   "alt_posts": []
-  },
-  {
-   "id": "2095044312044027905",
-   "username": "jzewn",
-   "name": "一只白猫",
-   "post_id": "2129747721343123918",
-   "excerpt": "作者说，所谓看淡一切，就是连外卖备注都懒得写。",
-   "replies": [
-    "看淡到连外卖备注都不写了，饭送到门口才算数😂",
-    "辣或不辣都随它去吧，备注栏空着，这才叫真正放下了！"
-   ],
-   "post_url": "https://x.com/jzewn/status/2129747721343123918",
-   "alt_posts": []
-  },
-  {
-   "id": "2048618627755376640",
-   "username": "PrismChemAI",
-   "name": "Prism",
-   "post_id": "2129525758863511905",
-   "excerpt": "作者想了三天三夜也想不明白：Anthropic 只有 5000 多名员工，却消耗了全球 35% 的 Claude token 用量，他们到底是怎么用的。",
-   "replies": [
-    "Anthropic 才 5000 多人，却用掉了全球 35% 的 Claude token，这人均用量也太猛了😂",
-    "5000 多人就占掉 35% 的用量，剩下那 65% 才分给全世界的用户！"
-   ],
-   "post_url": "https://x.com/PrismChemAI/status/2129525758863511905",
-   "alt_posts": []
-  },
-  {
-   "id": "2108521844425039872",
-   "username": "dandan8523",
-   "name": "蛋蛋",
-   "post_id": "2129413682962829312",
-   "excerpt": "作者问：以前的人喜欢把东西留给下一代，现在一些年轻人更希望自己这一代就把日子过好，这是观念变了，还是时代变了？",
-   "replies": [
-    "留给下一代的那一笔，现在有人已经决定先花在自己身上了😂",
-    "东西还没留下去，自己这一代就已经先把日子排满了！"
-   ],
-   "post_url": "https://x.com/dandan8523/status/2129413682962829312",
-   "alt_posts": []
-  },
-  {
-   "id": "2066289079394635776",
-   "username": "MingyuLi98",
-   "name": "Allen｜Mingyu Li",
-   "post_id": "2129585085821473160",
-   "excerpt": "作者发了一段 2022 年写、2024 年改定的文字，说陪父母吃饭、陪太太逛街、陪儿子去玩具反斗城，以及买菜做饭洗衣，重要性都不低于学术；搞学术多一个不多、少一个不少，但为人子、为人夫、为人父只有今生。配文是「与诸公共勉」。",
-   "replies": [
-    "陪儿子去一趟玩具反斗城，在这段话里和搞学术放在了同一杆秤上😂",
-    "学术岗位少一个人影响不大，可是为人父母这件事没有来世可以补！"
-   ],
-   "post_url": "https://x.com/MingyuLi98/status/2129585085821473160",
-   "alt_posts": []
-  },
-  {
-   "id": "1962926156153589760",
-   "username": "Lovislexus",
-   "name": "Lovislexus",
-   "post_id": "2129771682567262383",
-   "excerpt": "作者说 Atomic Chat 在 iPhone 16 Pro 上跑通了 Qwen 4 35B-A3B，24GB 量化模型用 8GB 内存就能跑，不用会员、不用 API，断网也能聊。",
-   "replies": [
-    "iPhone 上能本地跑 350 亿参数的 Qwen 4，会员和 API 这回都用不上了😂",
-    "8GB 内存就带动了 24GB 的量化模型，断网以后它还能在手机里接着聊！"
-   ],
-   "post_url": "https://x.com/Lovislexus/status/2129771682567262383",
-   "alt_posts": []
-  },
-  {
-   "id": "1752015897731166208",
-   "username": "cocosamococo",
-   "name": "coco",
-   "post_id": "2127698885833531615",
-   "excerpt": "作者去看了马斯克的主页，发现过去 24 小时马斯克发了 90 条帖，平均每 15 分钟一条，还问 Grok 自己一天发 50 条会不会被优化。",
-   "replies": [
-    "马斯克 24 小时发了 90 条帖，平均 15 分钟一条，这更新速度比闹钟还勤快😂",
-    "人家一天能发 90 条，自己发 50 条还要问会不会被优化，这对比有点扎心！"
-   ],
-   "post_url": "https://x.com/cocosamococo/status/2127698885833531615",
-   "alt_posts": []
-  }
- ]
+  ]
 }
