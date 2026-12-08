@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-08",
+  "tz": "Asia/Shanghai",
+  "updated_at": "2026-12-08T12:40:00+08:00",
+  "goal": 20,
+  "confirmed": {
+    "people": 8,
+    "replies": 10,
+    "by_user": [
+      {
+        "id": "732358673725431808",
+        "username": "xiangning0",
+        "name": "相宁",
+        "replies_today": 2,
+        "status": "capped"
+      },
+      {
+        "id": "1634019099872464897",
+        "username": "parkgo_dev",
+        "name": "ParkK",
+        "replies_today": 2,
+        "status": "capped"
+      },
+      {
+        "id": "2010957547424137218",
+        "username": "Smlay_ero",
+        "name": "smlay",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "740186560423809024",
+        "username": "UFO2002616",
+        "name": "Heithon",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1781922512735244288",
+        "username": "laopai1990",
+        "name": "Patrick 老派",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1994485839402057728",
+        "username": "YxzRainy",
+        "name": "兴雨",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1745762910511788032",
+        "username": "aura_uniiiii",
+        "name": "Mimo🍀",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1533713706122907648",
+        "username": "poolmoon6",
+        "name": "寒塘poolmoon",
+        "replies_today": 1,
+        "status": "one"
+      }
+    ]
+  },
+  "queue": [
+    {
+      "id": "2183277272",
+      "username": "ailiangzi",
+      "name": "量子纠缠AI",
+      "post_id": "2130030808048246951",
+      "post_url": "https://x.com/ailiangzi/status/2130030808048246951",
+      "excerpt": "作者对比以前和现在写软件的方式：以前要选框架、翻指南、一步步搭积木；现在就是丢个对话框，甚至连对话框都没有，只剩一个黑乎乎的终端，最后一句是「Leader：干吧。」",
+      "replies": [
+        "以前写软件还要自己选框架、翻指南，现在写软件只剩一个黑终端，Leader 甩一句「干吧」就开工了😂",
+        "Leader 只甩了一句「干吧」，以前那些框架和指南全被这句话打发走了😂"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "1744722596225290240",
+      "username": "hboot0230",
+      "name": "hboot",
+      "post_id": "2129925210132640114",
+      "post_url": "https://x.com/hboot0230/status/2129925210132640114",
+      "excerpt": "作者说以前写代码累了可以停下来休息；现在 AI 在后台写代码，自己反而觉得应该同时再处理另一个任务。AI 接管了一部分工作，人却更难心安理得地休息，他问生产力工具会不会正在变成焦虑制造机。",
+      "replies": [
+        "AI 在后台替你写代码，你却更不敢停下来休息了，这生产力工具怎么反过来催人了😂",
+        "以前累了就能歇一会儿，现在 AI 一开工，人反而得再找一件活来填空！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "2118229072035926016",
+      "username": "Pasakflx",
+      "name": "Pasak",
+      "post_id": "2129829424811970925",
+      "post_url": "https://x.com/Pasakflx/status/2129829424811970925",
+      "excerpt": "作者发现 GPT 突然变聪明了，特意打电话问 OpenAI 客服是不是偷偷给他灰测了新模型。客服沉默了几秒，说：先生，您先别激动，我们只是把您的降智保护关了。",
+      "replies": [
+        "GPT 突然变聪明，原来不是灰测了新模型，是 OpenAI 把降智保护关掉了😂",
+        "客服沉默了几秒才开口，这句话听着像承认之前一直在给 GPT 踩刹车！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "137942756",
+      "username": "yangtingxiao",
+      "name": "Shawn Young",
+      "post_id": "2130068978467049798",
+      "post_url": "https://x.com/yangtingxiao/status/2130068978467049798",
+      "excerpt": "作者说国行苹果智能终于要来了：iOS 27.3 RC 凌晨推送，距离国行 Apple Intelligence 正式上线又近了一步。当初冲着 AI 买 iPhone 16 的人，手机都快用成老款了，而这版苹果智能已经迟到了两年多。",
+      "replies": [
+        "冲着 AI 买的 iPhone 16 都快用成老款了，国行 Apple Intelligence 才在 iOS 27.3 RC 里露了个头😂",
+        "iOS 27.3 现在还是 RC 版，国行 Apple Intelligence 只是露了个头，正式上线还没到😂"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "2065708774334332928",
+      "username": "awe0_io",
+      "name": "阿零",
+      "post_id": "2129991349541957711",
+      "post_url": "https://x.com/awe0_io/status/2129991349541957711",
+      "excerpt": "作者说在 Muse 里开反重力简直神了，刚好补齐了 Muse 的智力问题，从此 Muse 不再只是用来盯梢的。",
+      "replies": [
+        "Muse 以前只适合盯梢，一开反重力，智力问题居然被补上了😂",
+        "在 Muse 里面塞进反重力，这组合听着像给盯梢的人换了一副新脑子！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "2107806916454109184",
+      "username": "Suercha007",
+      "name": "苏茶",
+      "post_id": "2130130124003840356",
+      "post_url": "https://x.com/Suercha007/status/2130130124003840356",
+      "excerpt": "作者写了一段面试对话。候选人说团队自研了 Agent Harness，面试官说开源 agent 也能做这些。候选人说自研更能贴合垂直业务，面试官最后追问：那我写个 skill、挂个 tool、设置下权限，不一个样？",
+      "replies": [
+        "面试官最后那句太狠了，写个 skill、挂个 tool、设下权限，自研 Harness 就被问穿了😂",
+        "候选人刚说自研更能贴合业务，面试官一句「不一个样」就把这层包装拆掉了！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "2035032829999075328",
+      "username": "Jack_FluxAI",
+      "name": "Jack Flux",
+      "post_id": "2129857532160274589",
+      "post_url": "https://x.com/Jack_FluxAI/status/2129857532160274589",
+      "excerpt": "作者说很多人觉得 Orca 功能太复杂、上手门槛高。他自己做减法，只留两个核心功能：把不同 Agent 的会话拉进项目里，以及给每个项目单独配一个 Bot。日常交互直接找管项目的 Bot，用下来挺丝滑。",
+      "replies": [
+        "Orca 被好多人说太复杂，结果他日常只用两个功能就顺了，这门槛像是被功能列表吓出来的😂",
+        "他把不同 Agent 的会话拉进一个项目，再给项目配一个 Bot，Orca 最劝退的那部分就被他跳过去了！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "141606930",
+      "username": "my189",
+      "name": "justai",
+      "post_id": "2129569752448373228",
+      "post_url": "https://x.com/my189/status/2129569752448373228",
+      "excerpt": "作者刚测完鹈鹕，又让本地跑的 Qwen4-35B-A3B 写一个 3D 版天坛祈年殿。模型以 14 tok/s 跑了 20 分钟，做出一个 41KB 的单文件 HTML。预览里三层屋顶、鎏金宝顶、白玉台基都在，还能用鼠标拖着转。",
+      "replies": [
+        "本地 Qwen4-35B-A3B 慢悠悠跑了 20 分钟，交出一个 41KB 的 3D 天坛，屋顶一层都没少😂",
+        "鹈鹕测完他还嫌不够，又加码让 Qwen 搓祈年殿，鎏金宝顶都能用鼠标拖着转了！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "1590359533985021952",
+      "username": "xxuln1",
+      "name": "光年外的Ping",
+      "post_id": "2130106133377683535",
+      "post_url": "https://x.com/xxuln1/status/2130106133377683535",
+      "excerpt": "作者说 Claude Sonnet 5.6 不把 3D 建模当人看，自己人都麻了，不敢相信这是 AI 写的代码。视频耗时 19 分钟，他还感谢 mylesBaiM 提供了提示词。",
+      "replies": [
+        "Sonnet 5.6 用 19 分钟写出了 3D 建模，作者看完都不敢信这是 AI 写的代码😂",
+        "提示词是 mylesBaiM 给的，交出这份 3D 建模的却是 Claude Sonnet 5.6，这配合也太顺了！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "2085636063612268544",
+      "username": "Maxq5xs",
+      "name": "Max",
+      "post_id": "2129990382218051603",
+      "post_url": "https://x.com/Maxq5xs/status/2129990382218051603",
+      "excerpt": "作者惊叹 Claude Sonnet 5.6 用纯单文件 HTML 手搓出了一个 3D 鹈鹕骑车，觉得这也太帅了。",
+      "replies": [
+        "单文件 HTML 搓出了 3D 鹈鹕骑车，Claude Sonnet 5.6 这也太省事了😂",
+        "鹈鹕都骑上车了，Claude Sonnet 5.6 还只用了一个 HTML 文件，这建模门槛被它踩没了😂"
+      ],
+      "alt_posts": []
+    }
+  ]
+}
