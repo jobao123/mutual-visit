@@ -1,11 +1,11 @@
 {
   "date": "2026-12-08",
   "tz": "Asia/Shanghai",
-  "updated_at": "2026-12-08T12:40:00+08:00",
+  "updated_at": "2026-12-08T20:21:44+08:00",
   "goal": 20,
   "confirmed": {
-    "people": 8,
-    "replies": 10,
+    "people": 17,
+    "replies": 20,
     "by_user": [
       {
         "id": "732358673725431808",
@@ -60,6 +60,69 @@
         "id": "1533713706122907648",
         "username": "poolmoon6",
         "name": "寒塘poolmoon",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "557094358",
+        "username": "MacArray",
+        "name": "曼达洛人",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2095392916734976000",
+        "username": "elidlicom",
+        "name": "Litany（李丰一）",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2060725637938024449",
+        "username": "JiaShen_AI",
+        "name": "JiaShen · Miralucis",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2008102017353535488",
+        "username": "w1sh151016",
+        "name": "Leaplep",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2011253849412235265",
+        "username": "rezoundous",
+        "name": "Tyler",
+        "replies_today": 2,
+        "status": "capped"
+      },
+      {
+        "id": "1953337039510003712",
+        "username": "thsottiaux",
+        "name": "Tibo",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2043320765454462977",
+        "username": "Densitylucky",
+        "name": "Density | AI 魔法师",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "28250809",
+        "username": "qwjcool",
+        "name": "robert.qiu",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2016377836471529473",
+        "username": "woyaoqifei2027",
+        "name": "liftoff",
         "replies_today": 1,
         "status": "one"
       }
