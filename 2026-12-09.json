@@ -1,12 +1,19 @@
 {
  "date": "2026-12-09",
  "tz": "Asia/Shanghai",
- "updated_at": "2026-12-09T12:22:34+08:00",
+ "updated_at": "2026-12-09T20:14:31+08:00",
  "goal": 20,
  "confirmed": {
-  "people": 5,
-  "replies": 9,
+  "people": 8,
+  "replies": 17,
   "by_user": [
+   {
+    "id": "2095392916734976000",
+    "username": "elidlicom",
+    "name": "Litany（李丰一）",
+    "replies_today": 6,
+    "status": "capped"
+   },
    {
     "id": "732358673725431808",
     "username": "xiangning0",
@@ -39,6 +46,20 @@
     "id": "2087817810970034176",
     "username": "aiiii498",
     "name": "Yarry",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "1825885447530164224",
+    "username": "xiaozhang0218",
+    "name": "小张",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2077640943180849154",
+    "username": "likka_ailive",
+    "name": "Likka",
     "replies_today": 1,
     "status": "one"
    }
