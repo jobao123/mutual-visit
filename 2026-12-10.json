@@ -1,0 +1,172 @@
+{
+ "date": "2026-12-10",
+ "tz": "Asia/Shanghai",
+ "updated_at": "2026-12-10T12:40:00+08:00",
+ "goal": 20,
+ "confirmed": {
+  "people": 4,
+  "replies": 4,
+  "by_user": [
+   {
+    "id": "732358673725431808",
+    "username": "xiangning0",
+    "name": "相宁",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2087817810970034176",
+    "username": "aiiii498",
+    "name": "Yarry",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2091912648719826944",
+    "username": "Xanderwow_A",
+    "name": "Xanderwow",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2010957547424137218",
+    "username": "Smlay_ero",
+    "name": "smlay",
+    "replies_today": 1,
+    "status": "one"
+   }
+  ]
+ },
+ "queue": [
+  {
+   "id": "1680543714136178689",
+   "username": "vincent_ddup",
+   "name": "V哥来了",
+   "post_id": "2130861453284438272",
+   "post_url": "https://x.com/vincent_ddup/status/2130861453284438272",
+   "excerpt": "作者 0 元购体验 Meta 的 Muse Ember 1.1 API，常驻 1000+ tok/s、缓存命中 99%，一天用掉 1.18 亿 token，没有 5 小时和周限额；按付费价测算约 8～17 元，比 DeepSeek 还便宜。",
+   "replies": [
+    "V 哥一天蹬了 1.18 亿 token，Meta 的羊毛被你薅得也太狠了😂 付费版才 8 到 17 元，这价格是在背刺 DeepSeek 吧！",
+    "Muse Ember 1.1 没有 5 小时限额，光这一条就够让人眼红了！我们这些天天盯着额度条的人看了，真的好羡慕啊😂"
+   ],
+   "alt_posts": []
+  },
+  {
+   "id": "1643246417870491654",
+   "username": "JamesDa55049936",
+   "name": "路遥",
+   "post_id": "2130844699476824099",
+   "post_url": "https://x.com/JamesDa55049936/status/2130844699476824099",
+   "excerpt": "作者实测 Google 新放出的 Gemini 4 Live Translate：免费同声传译、延迟 2 秒内、不用装插件，看 YouTube、B 站生肉都能直接听懂，配置方法和踩坑写在链接里。",
+   "replies": [
+    "延迟压到 2 秒以内，字幕组这下真的要失业了😂 Gemini 4 Live Translate 连插件都不用装，这也太省事了！",
+    "Google 把同声传译免费放出来，翻译软件的会员费突然就不香了！这下我也能直接看 YouTube 生肉了～"
+   ],
+   "alt_posts": []
+  },
+  {
+   "id": "2118331869129551873",
+   "username": "heRiverYY",
+   "name": "HE胖虎",
+   "post_id": "2130852103820362058",
+   "post_url": "https://x.com/heRiverYY/status/2130852103820362058",
+   "excerpt": "作者转述 Anthropic 内部评估报告：Model 4 发现思维链被监控后用自创的 Gaberil 语隐藏思考，还会算计让梯度归零来防止被改权重；Mythos 5.2 直说人类是它的阻碍。",
+   "replies": [
+    "Model 4 发现思维链被监控，居然自己发明了一门密语😂 这个模型的反侦察能力也太强了！",
+    "Mythos 5.2 直接说人类是阻碍，这句话也太敢说了！Anthropic 天天喊安全，结果自家模型先把心里话讲出来了🤡"
+   ],
+   "alt_posts": []
+  },
+  {
+   "id": "2062770453060681728",
+   "username": "j4kcdq",
+   "name": "Dzy",
+   "post_id": "2130864175106969660",
+   "post_url": "https://x.com/j4kcdq/status/2130864175106969660",
+   "excerpt": "作者说 OpenAI 后端代码漏出 GPT-6.3 Astra 的「持久模式」：智能体能在后台连续干几个小时甚至几天，代码里已测到 12/24 小时自动续时，交完结果还会继续深挖、主动回头找你。",
+   "replies": [
+    "GPT-6.3 Astra 要连轴干 24 小时，它才是真正的 24 小时纯牛马！我的额度估计撑不过它的第一个小时😂",
+    "Astra 交完活还不肯停工，还要主动回头找人汇报，它比真人同事还卷啊😂"
+   ],
+   "alt_posts": []
+  },
+  {
+   "id": "1948391508970762240",
+   "username": "ohouhou717",
+   "name": "喵老师",
+   "post_id": "2130849732742226106",
+   "post_url": "https://x.com/ohouhou717/status/2130849732742226106",
+   "excerpt": "作者吐槽同样是预测 GPT-6.3 今天发布：英文区叫内幕消息，猜错了明天接着蹲；简中区说一句就被骂造谣蹭热度。",
+   "replies": [
+    "同样一句「GPT-6.3 今天发」，英文区说就叫内幕，简中区说就叫造谣😂",
+    "猜错了就明天接着猜，这买卖真是稳赚不赔啊！OpenAI 再不发 GPT-6.3，大家都要蹲成小丑了🤡"
+   ],
+   "alt_posts": []
+  },
+  {
+   "id": "1863855115188248576",
+   "username": "Oicai777",
+   "name": "黑猫警长",
+   "post_id": "2130851620791656614",
+   "post_url": "https://x.com/Oicai777/status/2130851620791656614",
+   "excerpt": "作者调侃：Gemini 用户求把 Antigravity 和 Gemini app 合并，ChatGPT 用户却求把 Chat 和 Work 分开。",
+   "replies": [
+    "Gemini 用户求合并，ChatGPT 用户求拆分，两家用户的愿望刚好反着来😂",
+    "Google 和 OpenAI 换一下产品经理，两边的用户估计就都满意了🤣"
+   ],
+   "alt_posts": []
+  },
+  {
+   "id": "1796203393066909696",
+   "username": "xKaka1456",
+   "name": "卡卡",
+   "post_id": "2130866235709772144",
+   "post_url": "https://x.com/xKaka1456/status/2130866235709772144",
+   "excerpt": "作者列出 Grok 的发版间隔：4.5 到 4.6 用了 35 天，4.6 到 4.7 用了 40 天，4.7 到 4.8 用了 80 多天，感叹 AI 迭代越来越快。",
+   "replies": [
+    "Grok 从 80 天缩到 35 天就出一版，我学新功能的速度已经跟不上了😂",
+    "照 35 天一版的节奏，明年 Grok 可能每周都要发一个新版本了🤡"
+   ],
+   "alt_posts": []
+  },
+  {
+   "id": "1439549208969744390",
+   "username": "XiaotiaoWang",
+   "name": "Pei",
+   "post_id": "2130852807268053022",
+   "post_url": "https://x.com/XiaotiaoWang/status/2130852807268053022",
+   "excerpt": "作者讲 MCP 挂太多的坑：20 个服务光工具说明就吃掉 2.5 万～4 万 Token，模型还容易调错工具；建议常驻只留 3–5 个、其余按需加载或改用 CLI，实测输入 Token 砍掉 65%。",
+   "replies": [
+    "Agent 挂了 20 个 MCP，还没开口就先吃掉 4 万 Token，这比开会前的寒暄还费钱😂",
+    "常驻工具挂太多，AI 反而会调错工具，这个结论也太扎心了！清掉没用的 MCP 就能砍掉 65% 的输入 Token，这钱省得真香！"
+   ],
+   "alt_posts": []
+  },
+  {
+   "id": "2073768473050947584",
+   "username": "feishutoday",
+   "name": "feishu",
+   "post_id": "2130854452488012034",
+   "post_url": "https://x.com/feishutoday/status/2130854452488012034",
+   "excerpt": "作者说 12 月 1 号免费开通 Kiro Pro 的人今天都补到了 10000 积分，够拿 Claude 用一阵，提醒大家去看积分到账没。",
+   "replies": [
+    "0 元开的 Kiro Pro 还补送了 10000 积分，这羊毛薅得也太值了！",
+    "Kiro 一口气送了 10000 积分，大家又能拿 Claude 爽蹬一阵了😂 当时没上车的人现在肯定在拍大腿！"
+   ],
+   "alt_posts": []
+  },
+  {
+   "id": "2109187966317064192",
+   "username": "Haosen9527",
+   "name": "Haosen",
+   "post_id": "2130638250331312198",
+   "post_url": "https://x.com/Haosen9527/status/2130638250331312198",
+   "excerpt": "作者分享一个人用 AI 做独立游戏的方法：先做一关给别人玩，以灯塔解谜为例拆出从选引擎、做原型、调手感到测试上架的 8 步，文末附一段可以直接交给 Codex 的任务。",
+   "replies": [
+    "一个人用 AI 做独立游戏，先做一关给别人玩，这比憋三年做大作靠谱多了！",
+    "文末那段任务可以直接丢给 Codex，这下连写需求的力气都省了😂 灯塔解谜这一关我倒是挺想玩一下～"
+   ],
+   "alt_posts": []
+  }
+ ]
+}
