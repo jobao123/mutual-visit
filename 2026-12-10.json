@@ -1,18 +1,116 @@
 {
  "date": "2026-12-10",
  "tz": "Asia/Shanghai",
- "updated_at": "2026-12-10T12:40:00+08:00",
+ "updated_at": "2026-12-10T20:25:00+08:00",
  "goal": 20,
  "confirmed": {
-  "people": 4,
-  "replies": 4,
+  "people": 17,
+  "replies": 24,
   "by_user": [
+   {
+    "id": "1825885447530164224",
+    "username": "xiaozhang0218",
+    "name": "小张",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2011253849412235265",
+    "username": "rezoundous",
+    "name": "rezoundous",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "755687040272826368",
+    "username": "HainoHaruu",
+    "name": "HainoHaruu",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2010957547424137218",
+    "username": "Smlay_ero",
+    "name": "smlay",
+    "replies_today": 2,
+    "status": "capped"
+   },
+   {
+    "id": "2129081968575033344",
+    "username": "Jessie19_0509",
+    "name": "Refil!3am",
+    "replies_today": 2,
+    "status": "capped"
+   },
+   {
+    "id": "1796203393066909696",
+    "username": "xKaka1456",
+    "name": "卡卡",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "1634019099872464897",
+    "username": "parkgo_dev",
+    "name": "ParkK",
+    "replies_today": 1,
+    "status": "one"
+   },
    {
     "id": "732358673725431808",
     "username": "xiangning0",
     "name": "相宁",
+    "replies_today": 4,
+    "status": "capped"
+   },
+   {
+    "id": "1972522209425195008",
+    "username": "JangXiin",
+    "name": "Xiin",
     "replies_today": 1,
     "status": "one"
+   },
+   {
+    "id": "1937489637389533186",
+    "username": "mspd4100",
+    "name": "鸡骑猫",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2043320765454462977",
+    "username": "Densitylucky",
+    "name": "Density | AI 魔法师",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "557094358",
+    "username": "MacArray",
+    "name": "曼达洛人",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "1718117978607394816",
+    "username": "SolaxisX",
+    "name": "Phoebe",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2019021305002258432",
+    "username": "Aurora0x3f",
+    "name": "Aurora",
+    "replies_today": 2,
+    "status": "capped"
+   },
+   {
+    "id": "2095392916734976000",
+    "username": "elidlicom",
+    "name": "Litany（李丰一）",
+    "replies_today": 2,
+    "status": "capped"
    },
    {
     "id": "2087817810970034176",
@@ -25,13 +123,6 @@
     "id": "2091912648719826944",
     "username": "Xanderwow_A",
     "name": "Xanderwow",
-    "replies_today": 1,
-    "status": "one"
-   },
-   {
-    "id": "2010957547424137218",
-    "username": "Smlay_ero",
-    "name": "smlay",
     "replies_today": 1,
     "status": "one"
    }
@@ -117,19 +208,6 @@
    "alt_posts": []
   },
   {
-   "id": "1796203393066909696",
-   "username": "xKaka1456",
-   "name": "卡卡",
-   "post_id": "2130866235709772144",
-   "post_url": "https://x.com/xKaka1456/status/2130866235709772144",
-   "excerpt": "作者列出 Grok 的发版间隔：4.5 到 4.6 用了 35 天，4.6 到 4.7 用了 40 天，4.7 到 4.8 用了 80 多天，感叹 AI 迭代越来越快。",
-   "replies": [
-    "Grok 从 80 天缩到 35 天就出一版，我学新功能的速度已经跟不上了😂",
-    "照 35 天一版的节奏，明年 Grok 可能每周都要发一个新版本了🤡"
-   ],
-   "alt_posts": []
-  },
-  {
    "id": "1439549208969744390",
    "username": "XiaotiaoWang",
    "name": "Pei",
@@ -165,6 +243,19 @@
    "replies": [
     "一个人用 AI 做独立游戏，先做一关给别人玩，这比憋三年做大作靠谱多了！",
     "文末那段任务可以直接丢给 Codex，这下连写需求的力气都省了😂 灯塔解谜这一关我倒是挺想玩一下～"
+   ],
+   "alt_posts": []
+  },
+  {
+   "id": "2073117451269877760",
+   "username": "xiax0603",
+   "name": "xiax｜AI & Agents",
+   "post_id": "2130915929563566254",
+   "post_url": "https://x.com/xiax0603/status/2130915929563566254",
+   "excerpt": "作者吐槽 Google AI Ultra 刚开放第三方接入就成了额度粉碎机：20X 档 200 刀的月额度一上午就能烧空，缓存命中率 30%～90% 全看号，bug 也多，劝没上车的别急着送钱。",
+   "replies": [
+    "200 刀的月额度一上午就烧空了，这哪是订阅，这是碎钞机啊😂",
+    "缓存命中率从 30% 到 90% 全看号，Google 这是把 Ultra 做成抽卡游戏了🤡 运气差的人花了钱还不如用原生 Antigravity！"
    ],
    "alt_posts": []
   }
