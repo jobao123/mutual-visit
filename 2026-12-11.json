@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-11",
+  "tz": "Asia/Shanghai",
+  "updated_at": "2026-12-11T12:35:00+08:00",
+  "goal": 20,
+  "confirmed": {
+    "people": 0,
+    "replies": 0,
+    "by_user": []
+  },
+  "queue": [
+    {
+      "id": "2878375452",
+      "username": "heydengai",
+      "name": "小邓同学",
+      "post_id": "2131173963447566447",
+      "post_url": "https://x.com/heydengai/status/2131173963447566447",
+      "excerpt": "作者引 Anthropic 对全球 49 万人的调查：AI 发展到现在，受益最大的是体力活和服务业；软件开发、IT 受益受损各占一半，艺术设计吃亏多于占便宜。",
+      "replies": [
+        "Anthropic 调查了 49 万人，结论是干体力活的反而占了便宜😂 我们爸妈省吃俭用供我们读书，就是为了不干体力活啊！",
+        "搞艺术、搞设计的人吃亏比占便宜还多，天天用 AI 出图的那批人心里早就有数了吧！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "1595431122027966464",
+      "username": "Pengpry",
+      "name": "方块",
+      "post_id": "2130857996670681438",
+      "post_url": "https://x.com/Pengpry/status/2130857996670681438",
+      "excerpt": "作者感叹：我们还在研究怎么用 Muse 运营自媒体账号，日本人已经用 Muse 自动带货赚钱了。",
+      "replies": [
+        "我们还在研究 Muse 怎么写文案，日本人已经让 Muse 直接收钱了😂",
+        "日本人都用 Muse 自动带货了，直播间的主播们这下也要开始担心饭碗了！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "1769568368015904768",
+      "username": "Dav338876",
+      "name": "小梦梦",
+      "post_id": "2131191332500840895",
+      "post_url": "https://x.com/Dav338876/status/2131191332500840895",
+      "excerpt": "作者今天生日，问 Grok 4.8 发布了没有；GPT-6.3 Astra 没蹲到，说要是 Elon 今天发 Grok 4.8 就算收到生日礼物。",
+      "replies": [
+        "把生日愿望许给 Elon，这个风险也太大了吧😂 Astra 我昨晚也蹲到半夜，最后也没有蹲到！",
+        "先祝你生日快乐！Grok 4.8 要是今天真的发布了，这份生日礼物就算是 Elon 亲手送给你的🎁"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "1643246417870491654",
+      "username": "JamesDa55049936",
+      "name": "路遥",
+      "post_id": "2131177140653805885",
+      "post_url": "https://x.com/JamesDa55049936/status/2131177140653805885",
+      "excerpt": "作者推荐一篇 Anthropic 内部工程师写的长文，说这是讲「给文字去 AI 味」讲得最透的一篇，读了好几遍。",
+      "replies": [
+        "教大家去 AI 味教得最好的人，居然是 Anthropic 造 AI 的工程师😂",
+        "造 AI 的人亲自出来教大家去 AI 味，这就像厨师出来劝大家少点外卖一样！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "1727697053206413312",
+      "username": "don_tech1",
+      "name": "晨空",
+      "post_id": "2130613444667969758",
+      "post_url": "https://x.com/don_tech1/status/2130613444667969758",
+      "excerpt": "作者观察：现在的 AI 用户毫无模型忠诚度，切换成本几乎为零，模型公司光靠跑分领先很难留住人，开源模型因此吃掉了很多流量。",
+      "replies": [
+        "模型忠诚度为零这件事，额度用完的那一刻最能说明问题😂 哪家还有额度，大家就去用哪家！",
+        "跑分领先一周，用户就只忠诚一周，模型公司现在比网红还要焦虑！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "1431807855082934274",
+      "username": "huagechen",
+      "name": "孙小画",
+      "post_id": "2131158147348000897",
+      "post_url": "https://x.com/huagechen/status/2131158147348000897",
+      "excerpt": "作者吐槽黑五订了一年 Google AI Pro 的人：接第三方 Agent 权限不够要上 Ultra，自家 Antigravity 不稳定、任务没跑完额度先见底。",
+      "replies": [
+        "黑五省下的那点折扣，最后全都要补给 Ultra 了😂",
+        "Antigravity 的任务还没跑完，额度就先见底了，这个 Pro 会员开得真像试用装！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "1948391508970762240",
+      "username": "ohouhou717",
+      "name": "喵老师",
+      "post_id": "2131214891453411679",
+      "post_url": "https://x.com/ohouhou717/status/2131214891453411679",
+      "excerpt": "作者转发网传 GPT-6.3 Astra 跑分：AA 智能指数 62→74、长周期自主任务约 72 小时等，并说明是根据图表推算的，不是官方实测。",
+      "replies": [
+        "这些跑分还只是推算出来的，大家的期待值就已经被拉满了😂 Astra 能自己跑 72 小时，Plus 的额度可撑不了 72 小时！",
+        "AA 智能指数从 62 跳到 74，这要是真的，OpenAI 这次就是憋了个大招！可惜 Astra 到现在还在让大家干等。"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "4144427234",
+      "username": "HelouMaster",
+      "name": "何陋轩主人",
+      "post_id": "2131040736066130174",
+      "post_url": "https://x.com/HelouMaster/status/2131040736066130174",
+      "excerpt": "作者判断 Muse 在北美的路基本锁死：向上卷不过 Codex 和 Claude 的生态，向下缺一键导入浏览器、信用卡、打电话的基建，大概率走 OpenClaw 的老路。",
+      "replies": [
+        "Muse 上卷不过 Codex 和 Claude，下又够不着信用卡和打电话，这个位置确实尴尬😂",
+        "画饼收割浅度用户这条路，OpenClaw 已经替 Muse 完整走过一遍了！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "1169225590077108224",
+      "username": "JacksAISites",
+      "name": "Jack",
+      "post_id": "2130665553131958693",
+      "post_url": "https://x.com/JacksAISites/status/2130665553131958693",
+      "excerpt": "作者搭了个「Gemini 视频创作」bot 翻拍一条 9.57 秒汉服舞：第一版太慢，bot 按原片把提示词改到四分之一秒、把被拒的表情描述换掉，第二版 9.58 秒，用了 34% 的 5 小时 Pro 额度。",
+      "replies": [
+        "Gemini 拒了 open-mouth smile，改成露一点牙就过了，这个审核真的太玄学了😂",
+        "你只回了一个 ok 和一个问题，bot 就把节拍对到了四分之一秒，这才叫真正的偷懒！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "1897852700626501634",
+      "username": "JizaeYu",
+      "name": "黑司机",
+      "post_id": "2131005370445549607",
+      "post_url": "https://x.com/JizaeYu/status/2131005370445549607",
+      "excerpt": "作者写年底总结段子：员工、领导、秘书、HR 全用 AI 互相写和评，最后公司裁掉了打印机以外的所有人，因为打印机至少还有实体价值。",
+      "replies": [
+        "全公司都在用 AI 写总结，最后只有打印机保住了饭碗😂",
+        "HR 用 AI 评估大家的 AI 使用效率，这个闭环已经完全不需要人类了！"
+      ],
+      "alt_posts": []
+    }
+  ]
+}
