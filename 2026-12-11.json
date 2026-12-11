@@ -1,12 +1,90 @@
 {
   "date": "2026-12-11",
   "tz": "Asia/Shanghai",
-  "updated_at": "2026-12-11T12:35:00+08:00",
+  "updated_at": "2026-12-11T20:18:11+08:00",
   "goal": 20,
   "confirmed": {
-    "people": 0,
-    "replies": 0,
-    "by_user": []
+    "people": 11,
+    "replies": 12,
+    "by_user": [
+      {
+        "id": "2035388985879728128",
+        "username": "YeYu_Yours",
+        "name": "夜屿Yoru",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1755712109348794368",
+        "username": "dmasliy385",
+        "name": "🔥 D. and Claude🔥",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2091082349702471680",
+        "username": "Stargridcompass",
+        "name": "高运通",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2028085363131244548",
+        "username": "mzdashu",
+        "name": "牧子大叔",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2033842995360137216",
+        "username": "icedritual",
+        "name": "PM",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2101544198839394304",
+        "username": "mylesBaiM",
+        "name": "myles bsi",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2104898435342303233",
+        "username": "henghengaye",
+        "name": "henghengcat🐈",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "149615276",
+        "username": "gailcweiner",
+        "name": "Gail Weiner",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "740186560423809024",
+        "username": "UFO2002616",
+        "name": "Heithon",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2010957547424137218",
+        "username": "Smlay_ero",
+        "name": "smlay",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "732358673725431808",
+        "username": "xiangning0",
+        "name": "相宁",
+        "replies_today": 2,
+        "status": "capped"
+      }
+    ]
   },
   "queue": [
     {
@@ -43,7 +121,7 @@
       "post_url": "https://x.com/Dav338876/status/2131191332500840895",
       "excerpt": "作者今天生日，问 Grok 4.8 发布了没有；GPT-6.3 Astra 没蹲到，说要是 Elon 今天发 Grok 4.8 就算收到生日礼物。",
       "replies": [
-        "把生日愿望许给 Elon，这个风险也太大了吧😂 Astra 我昨晚也蹲到半夜，最后也没有蹲到！",
+        "把生日愿望许给 Elon，这个风险也太大了吧😂 Astra 今天都还没蹲到，这份生日礼物还在路上！",
         "先祝你生日快乐！Grok 4.8 要是今天真的发布了，这份生日礼物就算是 Elon 亲手送给你的🎁"
       ],
       "alt_posts": []
