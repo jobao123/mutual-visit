@@ -1,165 +1,172 @@
 {
- "date": "2026-12-12",
- "tz": "Asia/Shanghai",
- "updated_at": "2026-12-12T12:30:00+08:00",
- "goal": 20,
- "confirmed": {
-  "people": 3,
-  "replies": 3,
-  "by_user": [
-   {
-    "id": "2043320765454462977",
-    "username": "Densitylucky",
-    "name": "Density | AI 魔法师",
-    "replies_today": 1,
-    "status": "one"
-   },
-   {
-    "id": "2010957547424137218",
-    "username": "Smlay_ero",
-    "name": "smlay",
-    "replies_today": 1,
-    "status": "one"
-   },
-   {
-    "id": "1953337039510003712",
-    "username": "thsottiaux",
-    "name": "Tibo",
-    "replies_today": 1,
-    "status": "one"
-   }
+  "date": "2026-12-12",
+  "tz": "Asia/Shanghai",
+  "updated_at": "2026-12-12T20:22:00+08:00",
+  "goal": 20,
+  "confirmed": {
+    "people": 4,
+    "replies": 4,
+    "by_user": [
+      {
+        "id": "2043320765454462977",
+        "username": "Densitylucky",
+        "name": "Density | AI 魔法师",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2010957547424137218",
+        "username": "Smlay_ero",
+        "name": "smlay",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1953337039510003712",
+        "username": "thsottiaux",
+        "name": "Tibo",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2095392916734976000",
+        "username": "elidlicom",
+        "name": "elidlicom",
+        "replies_today": 1,
+        "status": "one"
+      }
+    ]
+  },
+  "queue": [
+    {
+      "id": "2098675920169238529",
+      "username": "iiiyyuuuax",
+      "name": "iiiyyuu",
+      "post_id": "2131418858129109182",
+      "post_url": "https://x.com/iiiyyuuuax/status/2131418858129109182",
+      "excerpt": "作者自嘲：每月只付 20 美元订阅，却熬夜蹲 GPT-6.3 Astra 发布，感觉跟当年拿千元机看苹果发布会一模一样。",
+      "replies": [
+        "付 20 刀的人熬夜最积极，付 200 刀的人说不定早睡了😂",
+        "苹果发布会看完就能下单，6.3 Astra 熬到半夜还不一定推到你账号上！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "1666252507637772288",
+      "username": "TonyZhang12025",
+      "name": "Tony",
+      "post_id": "2131075596679811178",
+      "post_url": "https://x.com/TonyZhang12025/status/2131075596679811178",
+      "excerpt": "作者凌晨 1:14 打开 ChatGPT，被它招呼「嗨，夜猫子，什么事让你睡不着？」；截图里 5 小时和每周额度都重置回 100%，他猜 GPT 6.3 Astra 要来了。",
+      "replies": [
+        "凌晨 1 点 14 分还在刷 ChatGPT，它不叫你夜猫子才奇怪呢😂",
+        "额度一夜之间回到 100%，这比任何官方预告都更像新模型要来的信号！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "2105640403143905280",
+      "username": "iamtheQwen",
+      "name": "我是倩文",
+      "post_id": "2131334519957712951",
+      "post_url": "https://x.com/iamtheQwen/status/2131334519957712951",
+      "excerpt": "作者说上一代 ChatGPT 旗舰发布还不到一个月，6.3 Astra 就要来了；他猜一是 6.2 Astra 差评太多，二是奥特曼想靠新模型保住位置。",
+      "replies": [
+        "6.2 Astra 还没被骂完，6.3 Astra 就赶来救场了😂",
+        "不到一个月就换代，大家还没摸清 6.2 的脾气，又得重新适应 6.3 了！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "2063553298461003776",
+      "username": "Spirit7947",
+      "name": "萧火灵",
+      "post_id": "2131565952848289913",
+      "post_url": "https://x.com/Spirit7947/status/2131565952848289913",
+      "excerpt": "作者问大家 GPT-6.3 Astra 出来了准备用它干嘛，还说听说一周以后就降智。",
+      "replies": [
+        "一周后就降智的话，这一周大家都得把它当牛马往死里用了😂",
+        "每次新模型上线都有人喊一周降智，这个传言来得比新模型还准时！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "1401931862457696258",
+      "username": "wangwei3701",
+      "name": "Mr.Wang",
+      "post_id": "2131577277012160540",
+      "post_url": "https://x.com/wangwei3701/status/2131577277012160540",
+      "excerpt": "作者吐槽 GPT-6.3 Astra 一发布，网上全是鹈鹕骑自行车；而且现在吹爆 6.3 的人，往前翻正好是骂 6.2 的那批人。",
+      "replies": [
+        "鹈鹕骑车已经成了模型发布的固定节目，鹈鹕本鹈都快累瘫了😂",
+        "上周骂 6.2 Astra 的人这周吹 6.3 Astra，他们换口风的速度比 OpenAI 发版还快！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "1929979552572272640",
+      "username": "chen_toms613",
+      "name": "TOMS CHEN",
+      "post_id": "2131207704190636499",
+      "post_url": "https://x.com/chen_toms613/status/2131207704190636499",
+      "excerpt": "作者说 Muse 开放香港地区了，用香港 IP 就能随便注册，以前卖的成品号一下子不值钱了，还让有邀请码的人去评论区交流。",
+      "replies": [
+        "Muse 一开放香港，囤成品号的人一夜之间全砸手里了😂",
+        "评论区已经 143 条回复了，大家找邀请码的劲头比用 Muse 本身还足！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "2095044312044027905",
+      "username": "jzewn",
+      "name": "一只白猫",
+      "post_id": "2131564500679885269",
+      "post_url": "https://x.com/jzewn/status/2131564500679885269",
+      "excerpt": "作者发了一张 GPT 拟人图：举着 OpenAI 盾牌的「防御龙」大喊「我先叠甲」，身上挂满「免责声明」「仅供参考」「不构成承诺」的牌子，吐槽 GPT 回答前先把免责话叠满。",
+      "replies": [
+        "GPT 每次回答前先挂五块免责牌，真正的干货只剩一小段了😂",
+        "「具体以实际情况为准」这块牌子挂在最下面，GPT 的回答结尾也总是这一句！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "2011812182191927296",
+      "username": "HaoZhuang17724",
+      "name": "高冷猫猫",
+      "post_id": "2131428798574838223",
+      "post_url": "https://x.com/HaoZhuang17724/status/2131428798574838223",
+      "excerpt": "作者说客户申请退款，发来一张速溶咖啡玻璃罐裂开、咖啡粉撒在纸箱里的照片，问大家这张图是不是 AI 做的。",
+      "replies": [
+        "现在客户拍个碎罐子，卖家还得先判断这是不是 AI 画的😂",
+        "以前退款只看物流单，现在退款还得先过一遍 AI 鉴定，卖家也太难了！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "2061519004125298688",
+      "username": "qianwan_X",
+      "name": "杨千万",
+      "post_id": "2131325313699491840",
+      "post_url": "https://x.com/qianwan_X/status/2131325313699491840",
+      "excerpt": "作者晒出刚拿到的招商银行万事达卡，问大家怎么用它买 ChatGPT 会员。",
+      "replies": [
+        "万事达卡都拿到手了，最后一步卡在怎么给 ChatGPT 交钱😂",
+        "OpenAI 收钱的门槛比用 ChatGPT 的门槛还高，国内用户都得先学会办卡！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "1720851554343989248",
+      "username": "RJasonHA",
+      "name": "Fries",
+      "post_id": "2131454039682597000",
+      "post_url": "https://x.com/RJasonHA/status/2131454039682597000",
+      "excerpt": "作者半夜报告：好消息是 GPT 6.3 Astra 已经开始发布，坏消息是只推给了少部分人，他熬不住先去睡了，说明天再战。",
+      "replies": [
+        "熬到半夜等来的是灰度推送，OpenAI 这波最会折磨夜猫子😂",
+        "兄弟先睡是对的，灰度推送熬一整夜也不一定能轮到你！"
+      ],
+      "alt_posts": []
+    }
   ]
- },
- "queue": [
-  {
-   "id": "2098675920169238529",
-   "username": "iiiyyuuuax",
-   "name": "iiiyyuu",
-   "post_id": "2131418858129109182",
-   "post_url": "https://x.com/iiiyyuuuax/status/2131418858129109182",
-   "excerpt": "作者自嘲：每月只付 20 美元订阅，却熬夜蹲 GPT-6.3 Astra 发布，感觉跟当年拿千元机看苹果发布会一模一样。",
-   "replies": [
-    "付 20 刀的人熬夜最积极，付 200 刀的人说不定早睡了😂",
-    "苹果发布会看完就能下单，6.3 Astra 熬到半夜还不一定推到你账号上！"
-   ],
-   "alt_posts": []
-  },
-  {
-   "id": "1666252507637772288",
-   "username": "TonyZhang12025",
-   "name": "Tony",
-   "post_id": "2131075596679811178",
-   "post_url": "https://x.com/TonyZhang12025/status/2131075596679811178",
-   "excerpt": "作者凌晨 1:14 打开 ChatGPT，被它招呼「嗨，夜猫子，什么事让你睡不着？」；截图里 5 小时和每周额度都重置回 100%，他猜 GPT 6.3 Astra 要来了。",
-   "replies": [
-    "凌晨 1 点 14 分还在刷 ChatGPT，它不叫你夜猫子才奇怪呢😂",
-    "额度一夜之间回到 100%，这比任何官方预告都更像新模型要来的信号！"
-   ],
-   "alt_posts": []
-  },
-  {
-   "id": "2105640403143905280",
-   "username": "iamtheQwen",
-   "name": "我是倩文",
-   "post_id": "2131334519957712951",
-   "post_url": "https://x.com/iamtheQwen/status/2131334519957712951",
-   "excerpt": "作者说上一代 ChatGPT 旗舰发布还不到一个月，6.3 Astra 就要来了；他猜一是 6.2 Astra 差评太多，二是奥特曼想靠新模型保住位置。",
-   "replies": [
-    "6.2 Astra 还没被骂完，6.3 Astra 就赶来救场了😂",
-    "不到一个月就换代，大家还没摸清 6.2 的脾气，又得重新适应 6.3 了！"
-   ],
-   "alt_posts": []
-  },
-  {
-   "id": "2063553298461003776",
-   "username": "Spirit7947",
-   "name": "萧火灵",
-   "post_id": "2131565952848289913",
-   "post_url": "https://x.com/Spirit7947/status/2131565952848289913",
-   "excerpt": "作者问大家 GPT-6.3 Astra 出来了准备用它干嘛，还说听说一周以后就降智。",
-   "replies": [
-    "一周后就降智的话，这一周大家都得把它当牛马往死里用了😂",
-    "每次新模型上线都有人喊一周降智，这个传言来得比新模型还准时！"
-   ],
-   "alt_posts": []
-  },
-  {
-   "id": "1401931862457696258",
-   "username": "wangwei3701",
-   "name": "Mr.Wang",
-   "post_id": "2131577277012160540",
-   "post_url": "https://x.com/wangwei3701/status/2131577277012160540",
-   "excerpt": "作者吐槽 GPT-6.3 Astra 一发布，网上全是鹈鹕骑自行车；而且现在吹爆 6.3 的人，往前翻正好是骂 6.2 的那批人。",
-   "replies": [
-    "鹈鹕骑车已经成了模型发布的固定节目，鹈鹕本鹈都快累瘫了😂",
-    "上周骂 6.2 Astra 的人这周吹 6.3 Astra，他们换口风的速度比 OpenAI 发版还快！"
-   ],
-   "alt_posts": []
-  },
-  {
-   "id": "1929979552572272640",
-   "username": "chen_toms613",
-   "name": "TOMS CHEN",
-   "post_id": "2131207704190636499",
-   "post_url": "https://x.com/chen_toms613/status/2131207704190636499",
-   "excerpt": "作者说 Muse 开放香港地区了，用香港 IP 就能随便注册，以前卖的成品号一下子不值钱了，还让有邀请码的人去评论区交流。",
-   "replies": [
-    "Muse 一开放香港，囤成品号的人一夜之间全砸手里了😂",
-    "评论区已经 143 条回复了，大家找邀请码的劲头比用 Muse 本身还足！"
-   ],
-   "alt_posts": []
-  },
-  {
-   "id": "2095044312044027905",
-   "username": "jzewn",
-   "name": "一只白猫",
-   "post_id": "2131564500679885269",
-   "post_url": "https://x.com/jzewn/status/2131564500679885269",
-   "excerpt": "作者发了一张 GPT 拟人图：举着 OpenAI 盾牌的「防御龙」大喊「我先叠甲」，身上挂满「免责声明」「仅供参考」「不构成承诺」的牌子，吐槽 GPT 回答前先把免责话叠满。",
-   "replies": [
-    "GPT 每次回答前先挂五块免责牌，真正的干货只剩一小段了😂",
-    "「具体以实际情况为准」这块牌子挂在最下面，GPT 的回答结尾也总是这一句！"
-   ],
-   "alt_posts": []
-  },
-  {
-   "id": "2011812182191927296",
-   "username": "HaoZhuang17724",
-   "name": "高冷猫猫",
-   "post_id": "2131428798574838223",
-   "post_url": "https://x.com/HaoZhuang17724/status/2131428798574838223",
-   "excerpt": "作者说客户申请退款，发来一张速溶咖啡玻璃罐裂开、咖啡粉撒在纸箱里的照片，问大家这张图是不是 AI 做的。",
-   "replies": [
-    "现在客户拍个碎罐子，卖家还得先判断这是不是 AI 画的😂",
-    "以前退款只看物流单，现在退款还得先过一遍 AI 鉴定，卖家也太难了！"
-   ],
-   "alt_posts": []
-  },
-  {
-   "id": "2061519004125298688",
-   "username": "qianwan_X",
-   "name": "杨千万",
-   "post_id": "2131325313699491840",
-   "post_url": "https://x.com/qianwan_X/status/2131325313699491840",
-   "excerpt": "作者晒出刚拿到的招商银行万事达卡，问大家怎么用它买 ChatGPT 会员。",
-   "replies": [
-    "万事达卡都拿到手了，最后一步卡在怎么给 ChatGPT 交钱😂",
-    "OpenAI 收钱的门槛比用 ChatGPT 的门槛还高，国内用户都得先学会办卡！"
-   ],
-   "alt_posts": []
-  },
-  {
-   "id": "1720851554343989248",
-   "username": "RJasonHA",
-   "name": "Fries",
-   "post_id": "2131454039682597000",
-   "post_url": "https://x.com/RJasonHA/status/2131454039682597000",
-   "excerpt": "作者半夜报告：好消息是 GPT 6.3 Astra 已经开始发布，坏消息是只推给了少部分人，他熬不住先去睡了，说明天再战。",
-   "replies": [
-    "熬到半夜等来的是灰度推送，OpenAI 这波最会折磨夜猫子😂",
-    "兄弟先睡是对的，灰度推送熬一整夜也不一定能轮到你！"
-   ],
-   "alt_posts": []
-  }
- ]
 }
