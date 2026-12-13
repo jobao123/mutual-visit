@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-13",
+  "tz": "Asia/Shanghai",
+  "updated_at": "2026-12-13T12:06:00+08:00",
+  "goal": 20,
+  "confirmed": {
+    "people": 3,
+    "replies": 3,
+    "by_user": [
+      {
+        "id": "732358673725431808",
+        "username": "xiangning0",
+        "name": "相宁",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "950683852497965056",
+        "username": "gabrielchua",
+        "name": "gabrielchua",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2091912648719826944",
+        "username": "Xanderwow_A",
+        "name": "Xanderwow",
+        "replies_today": 1,
+        "status": "one"
+      }
+    ]
+  },
+  "queue": [
+    {
+      "id": "2073117451269877760",
+      "username": "xiax0603",
+      "name": "xiax｜AI & Agents",
+      "post_id": "2131851484094722339",
+      "post_url": "https://x.com/xiax0603/status/2131851484094722339",
+      "excerpt": "作者用对话段子吐槽最新榜单：MiniMax M4 从第 17 名冲上来、GLM 5.4 也超车，xAI 还说自己稳得很，结果原地不动被人超了。附了各家最强模型排行图。",
+      "replies": [
+        "MiniMax 从第 17 名一路飞上来，xAI 还在原地喊稳得很😂",
+        "别家都在一版接一版地更新，xAI 发布完就躺平，被超车一点都不冤！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "2054976871209553920",
+      "username": "LJL06019",
+      "name": "JL",
+      "post_id": "2131807444502446191",
+      "post_url": "https://x.com/LJL06019/status/2131807444502446191",
+      "excerpt": "作者说 AI 一天就把要画一个月的电路板快画完了，564 个封装、1450 个过孔，他现在只关心 DRC（设计规则检查）能不能过，还自嘲硬件人只剩焊接了。",
+      "replies": [
+        "AI 一天画完 1450 个过孔，DRC 报错估计也能一天刷出一千条😂",
+        "以前硬件人笑程序员先被 AI 抢饭碗，现在 564 个封装也被 AI 一天摆完了！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "1121235746164076544",
+      "username": "nic0203",
+      "name": "Nic_",
+      "post_id": "2131740300137963745",
+      "post_url": "https://x.com/nic0203/status/2131740300137963745",
+      "excerpt": "作者总结 GPT-6.3 发布第一天中文 AI 圈的五个阶段：凌晨等发布、早上吹跑分赢 Fable 5.2、中午人手一只骑车鹈鹕、下午额度翻三倍、晚上说失望，第二天开始等 Opus 5.6。",
+      "replies": [
+        "早上还在吹跑分赢了 Fable 5.2，晚上就说很失望，这一天比坐过山车还刺激😂",
+        "第二天就开始等 Opus 5.6，中文 AI 圈对新模型的热情只能撑 24 小时！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "2109841453648355328",
+      "username": "XuK512520",
+      "name": "许可之",
+      "post_id": "2131928924905205814",
+      "post_url": "https://x.com/XuK512520/status/2131928924905205814",
+      "excerpt": "作者说没空为 6.3 Astra 降智难过了，Anthropic 的 Fable5.5 要来了；他预测它会在榜单第一挂两个月左右，但大家会因为封号用不上。",
+      "replies": [
+        "6.3 Astra 的降智还没骂完，大家已经开始排队等 Fable5.5 了😂",
+        "Fable5.5 就算在榜单第一挂两个月，被封号的人也只能在旁边看榜单！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "1590359533985021952",
+      "username": "xxuln1",
+      "name": "光年外的Ping",
+      "post_id": "2131704883510202865",
+      "post_url": "https://x.com/xxuln1/status/2131704883510202865",
+      "excerpt": "作者给 GPT 发了一张户型图，GPT 用纯代码做出一个 154.8㎡ 可自由漫游的 3D 样板间：13 个区域独立控灯，水龙头能放水、燃气灶能点火，整个房子只是一个 3MB 的 HTML 文件。",
+      "replies": [
+        "一个 3MB 的 HTML 都能点燃气灶，装修公司那几张效果图一下子不香了😂",
+        "GPT 连水龙头放水都做出来了，售楼处的样板间都没它这么卷！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "2065708774334332928",
+      "username": "awe0_io",
+      "name": "阿零",
+      "post_id": "2131717068307480725",
+      "post_url": "https://x.com/awe0_io/status/2131717068307480725",
+      "excerpt": "作者分享 Nano Banana 3 的玩法：把一张角色设定图拆成 47 个透明图层，再用 WebGL2 做成 Live2D 动画，支持面部捕捉、表情和头发服装物理模拟，浏览器里就能跑，源码和 Agent Skill 都公开了。",
+      "replies": [
+        "一张设定图拆成 47 个透明图层，画师拆图层的活也被 Nano Banana 3 抢走了😂",
+        "头发和衣服都带物理模拟，还直接在浏览器里跑，做 Live2D 的门槛这下快没了！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "1946959317158309888",
+      "username": "NoraBestAI",
+      "name": "Nora",
+      "post_id": "2131929535209967664",
+      "post_url": "https://x.com/NoraBestAI/status/2131929535209967664",
+      "excerpt": "作者吐槽今天的 ChatGPT 6.3 Astra 突然变得又慢又蠢，像一夜回到解放前，觉得自己的会员费交亏了。",
+      "replies": [
+        "6.3 Astra 才风光了一天就又慢又蠢，降智来得比额度重置还快😂",
+        "会员费一分没少交，模型却一夜回到解放前，这波背刺确实有点狠！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "2050976395795255296",
+      "username": "Jackmudr",
+      "name": "Jack",
+      "post_id": "2131749706170868212",
+      "post_url": "https://x.com/Jackmudr/status/2131749706170868212",
+      "excerpt": "作者介绍谷歌免费放出 11 套官方 AI 设计技能包，挂进 Antigravity 配 Gemini 用，专治 AI 做网页总是蓝紫渐变加死板卡片的塑料感。",
+      "replies": [
+        "蓝紫渐变配死板卡片，AI 前端的祖传审美终于有人来治了😂",
+        "Atmospheric Glass 玻璃质感一套上，AI 搓的页面终于不像廉价外包做的了！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "2035032829999075328",
+      "username": "Jack_FluxAI",
+      "name": "Jack Flux",
+      "post_id": "2131745767509655801",
+      "post_url": "https://x.com/Jack_FluxAI/status/2131745767509655801",
+      "excerpt": "作者照着别人的帖子让 Codex 帮忙越狱 Kindle，截图里 Codex 先把 494 个文件备份好，到越狱这一步却拒绝执行，说了是学习目的也不肯，作者急得团团转。",
+      "replies": [
+        "Codex 先帮你备份了 494 个文件，到越狱这一步突然讲起原则了😂",
+        "你说是学习目的，Codex 只用 1 秒就拒绝了你，这回它一点都不懒！"
+      ],
+      "alt_posts": []
+    },
+    {
+      "id": "705728771186294786",
+      "username": "williamdotai",
+      "name": "William-Xu",
+      "post_id": "2131603202898559460",
+      "post_url": "https://x.com/williamdotai/status/2131603202898559460",
+      "excerpt": "作者给 GPT Astra 6.3 开 Max，睡前丢了一段湖边台钓小游戏的提示词，31 分钟就做出了带人物体力、鱼体力和地点切换的钓鱼游戏。",
+      "replies": [
+        "Astra 开 Max 跑了 31 分钟，你睡一觉就多了一个钓鱼游戏😂",
+        "这个游戏里的鱼上钩以后还要算体力，钓起来比真去湖边还累！"
+      ],
+      "alt_posts": []
+    }
+  ]
+}
