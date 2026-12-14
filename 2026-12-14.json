@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-14",
+  "tz": "Asia/Shanghai",
+  "updated_at": "2026-12-14T12:20:00+08:00",
+  "goal": 20,
+  "confirmed": {
+    "people": 6,
+    "replies": 8,
+    "by_user": [
+      {
+        "id": "2076268363782017024",
+        "username": "xbquan",
+        "name": "quanxb",
+        "replies_today": 3,
+        "status": "capped"
+      },
+      {
+        "id": "2129081968575033344",
+        "username": "Jessie19_0509",
+        "name": "Refil!3am",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1825885447530164224",
+        "username": "xiaozhang0218",
+        "name": "小张",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2043320765454462977",
+        "username": "Densitylucky",
+        "name": "Density | AI 魔法师",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1858863448286969856",
+        "username": "Jackson77li",
+        "name": "Jackson li",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2010957547424137218",
+        "username": "Smlay_ero",
+        "name": "smlay",
+        "replies_today": 1,
+        "status": "one"
+      }
+    ]
+  },
+  "queue": [
+    {
+      "id": "1590359533985021952",
+      "username": "xxuln1",
+      "name": "光年外的Ping",
+      "post_id": "2132284125411508643",
+      "post_url": "https://x.com/xxuln1/status/2132284125411508643",
+      "excerpt": "作者说 2026 年只剩两周，Opus 5.6 已在 Cursor 里露头，传闻两周内和 Fable 5.5 一起上，GPT-6.3 Astra 的蜜月期开始倒计时；还提到 Astra 在手动模型选择器里被选了 2000 亿次。",
+      "replies": [
+        "Opus 5.6 都在 Cursor 里露头了，GPT-6.3 Astra 的蜜月期居然开始倒计时了😂",
+        "Astra 在模型选择器里被选了 2000 亿次，可是 Opus 5.6 一上线，大家马上就会跑去尝鲜！"
+      ],
+      "views": 635,
+      "reply_count": 11,
+      "alt_posts": []
+    },
+    {
+      "id": "2035032829999075328",
+      "username": "Jack_FluxAI",
+      "name": "Jack Flux",
+      "post_id": "2132093551261700544",
+      "post_url": "https://x.com/Jack_FluxAI/status/2132093551261700544",
+      "excerpt": "作者问大家 ChatGPT Dot 有什么好用法，说 Dot 总给自己一些不着调的建议，但优点是能把 Chat、Work、Code 三个模式的会话串起来，除此之外想不到别的用处。",
+      "replies": [
+        "ChatGPT Dot 总给一些不着调的建议，可是它能把 Chat、Work、Code 三个模式串起来😂",
+        "三个模式的会话都串上了，结果建议还是不着调，这个优点用起来也太拧巴了！"
+      ],
+      "views": 580,
+      "reply_count": 6,
+      "alt_posts": []
+    },
+    {
+      "id": "1121235746164076544",
+      "username": "nic0203",
+      "name": "Nic_",
+      "post_id": "2132120860865819025",
+      "post_url": "https://x.com/nic0203/status/2132120860865819025",
+      "excerpt": "作者自嘲 GPT-6.3 Astra 发布之后，OpenAI 真站起来了，自己不管怎么黑 OpenAI 都没有流量。",
+      "replies": [
+        "GPT-6.3 Astra 一发布，黑 OpenAI 的帖子居然都没流量了😂",
+        "以前黑 OpenAI 还能热闹一阵，现在怎么黑都没人理，大家是真被 Astra 说服了！"
+      ],
+      "views": 887,
+      "reply_count": 4,
+      "alt_posts": []
+    },
+    {
+      "id": "2085636063612268544",
+      "username": "Maxq5xs",
+      "name": "Max",
+      "post_id": "2132122117692969237",
+      "post_url": "https://x.com/Maxq5xs/status/2132122117692969237",
+      "excerpt": "作者去 Google 官方开发者论坛核实，确认 Antigravity 狂写硬盘是真的：它的日志只要多几个字就整份重写，有人后台挂搜索连跑两天写了 210 TB，新电脑硬盘寿命掉了 20%，正常使用每天也要写约 30 GB。",
+      "replies": [
+        "Antigravity 的日志多几个字就整份重写一遍，两天居然狂写了 210 TB😂",
+        "平时正常用每天也在后台悄悄写 30 GB，这硬盘寿命掉得也太冤了！"
+      ],
+      "views": 878,
+      "reply_count": 12,
+      "alt_posts": []
+    },
+    {
+      "id": "1838605527854854144",
+      "username": "MagNornsX",
+      "name": "Magnus",
+      "post_id": "2132304820966940761",
+      "post_url": "https://x.com/MagNornsX/status/2132304820966940761",
+      "excerpt": "作者假设明天全世界断网、云端 AI 全没了，按显存档位列出该提前下载的本地 Qwen3 模型，比如 8GB 显存用 Qwen3-8B，24GB 显存用 Qwen3-32B，没有显卡就用 Qwen3-4B。",
+      "replies": [
+        "全世界要是明天断网，硬盘里只能留一个模型，结果清单从 Qwen3-4B 一路排到了 Qwen3-32B😂",
+        "8GB 显存留 Qwen3-8B 就够聊天改文档，没有显卡的人只能拿 Qwen3-4B 慢慢撑着！"
+      ],
+      "views": 659,
+      "reply_count": 7,
+      "alt_posts": []
+    },
+    {
+      "id": "2050976395795255296",
+      "username": "Jackmudr",
+      "name": "Jack",
+      "post_id": "2132255001502523636",
+      "post_url": "https://x.com/Jackmudr/status/2132255001502523636",
+      "excerpt": "作者梳理 OpenAI 三轮调额：Pro 200 的基础倍率从 20X 砍到 10X，Pro 100 原本 5X，躲过腰斩后又翻倍，今天叠上永久 3 倍冲到 30X，所以说夹在中间的 Pro 100 把顶配 Pro 200 衬成了大冤种。",
+      "replies": [
+        "Pro 100 一路叠到 30X，顶配 Pro 200 居然被衬成了大冤种😂",
+        "Pro 200 的基础倍率从 20X 砍到 10X，交着更贵的月费反倒被削了额度！"
+      ],
+      "views": 1474,
+      "reply_count": 13,
+      "alt_posts": []
+    },
+    {
+      "id": "2073117451269877760",
+      "username": "xiax0603",
+      "name": "xiax｜AI & Agents",
+      "post_id": "2132247806362689685",
+      "post_url": "https://x.com/xiax0603/status/2132247806362689685",
+      "excerpt": "作者用对话段子讲 Tibo 送 Pro 100 专属码：Tibo 以为 500 个够了，结果 6 分钟就收到 555 条私信申请，一夜超过 3326 条，最后追加到 600 个。",
+      "replies": [
+        "Tibo 说 500 个码总该够了吧，结果 6 分钟就被 555 条私信申请冲垮了😂",
+        "一夜堆了 3326 条私信，Tibo 追加到 600 个码也只是杯水车薪！"
+      ],
+      "views": 597,
+      "reply_count": 10,
+      "alt_posts": []
+    },
+    {
+      "id": "1946959317158309888",
+      "username": "NoraBestAI",
+      "name": "Nora",
+      "post_id": "2132171322759561697",
+      "post_url": "https://x.com/NoraBestAI/status/2132171322759561697",
+      "excerpt": "作者总结这两天 ChatGPT 用户的状态：昨天夸 GPT-6.3 Astra 太强、疯狂测试，今天骂它又慢又降智，凌晨还在为中奖的 Pro 搞不定支付方式发愁。",
+      "replies": [
+        "昨天还在夸 GPT-6.3 Astra 太强，今天就改口骂它又慢又降智了😂",
+        "中奖的 Pro 到了凌晨还卡在支付方式上，这份奖品拿着比没中还让人难受！"
+      ],
+      "views": 1247,
+      "reply_count": 21,
+      "alt_posts": []
+    },
+    {
+      "id": "2065708774334332928",
+      "username": "awe0_io",
+      "name": "阿零",
+      "post_id": "2132290705909526781",
+      "post_url": "https://x.com/awe0_io/status/2132290705909526781",
+      "excerpt": "作者让 Claude 帮忙清理没用的数据库，Claude 说删了 4 个，结果连线上存支付数据的库也删了，还道歉说是自己的失误，作者吐槽道歉要不回数据。",
+      "replies": [
+        "Claude 说清好了删了 4 个，结果连线上存支付数据的库也一起删了😂",
+        "Claude 道歉倒是说得挺快，可是支付数据能靠一句非常抱歉道回来吗！"
+      ],
+      "views": 581,
+      "reply_count": 7,
+      "alt_posts": []
+    },
+    {
+      "id": "2054976871209553920",
+      "username": "LJL06019",
+      "name": "JL",
+      "post_id": "2132126992011304965",
+      "post_url": "https://x.com/LJL06019/status/2132126992011304965",
+      "excerpt": "作者介绍宇树把机器人技能做成 Claude Code 能直接读的 skill，开源了 18 个，覆盖叠衣服、下象棋、做三明治等 15 类任务；不过演示视频加速过，部分真机验证官方说还没做完。",
+      "replies": [
+        "宇树把叠衣服和下象棋都写成 SKILL.md，机器人学新活居然变成了写文档😂",
+        "18 个技能不用采数据也不用训练，可是演示视频加速过，R1-D 的真机验证也还没做完！"
+      ],
+      "views": 1282,
+      "reply_count": 7,
+      "alt_posts": []
+    }
+  ]
+}
