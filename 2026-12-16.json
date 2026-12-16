@@ -1,25 +1,46 @@
 {
  "date": "2026-12-16",
  "tz": "Asia/Shanghai",
- "updated_at": "2026-12-16T12:27:00+08:00",
+ "updated_at": "2026-12-16T20:22:07+08:00",
  "goal": 20,
  "confirmed": {
-  "people": 5,
-  "replies": 6,
+  "people": 10,
+  "replies": 19,
   "by_user": [
    {
     "id": "1937489637389533186",
     "username": "mspd4100",
     "name": "鸡骑猫",
-    "replies_today": 2,
+    "replies_today": 3,
     "status": "capped"
    },
    {
     "id": "2129081968575033344",
     "username": "Jessie19_0509",
     "name": "Refil!3am",
-    "replies_today": 1,
-    "status": "one"
+    "replies_today": 2,
+    "status": "capped"
+   },
+   {
+    "id": "2091912648719826944",
+    "username": "Xanderwow_A",
+    "name": "Xanderwow",
+    "replies_today": 5,
+    "status": "capped"
+   },
+   {
+    "id": "1634019099872464897",
+    "username": "parkgo_dev",
+    "name": "ParkK",
+    "replies_today": 2,
+    "status": "capped"
+   },
+   {
+    "id": "1858863448286969856",
+    "username": "Jackson77li",
+    "name": "Jackson li",
+    "replies_today": 2,
+    "status": "capped"
    },
    {
     "id": "1994485839402057728",
@@ -41,6 +62,20 @@
     "name": "Litany｜李丰一（道）",
     "replies_today": 1,
     "status": "one"
+   },
+   {
+    "id": "2010957547424137218",
+    "username": "Smlay_ero",
+    "name": "smlay",
+    "replies_today": 1,
+    "status": "one"
+   },
+   {
+    "id": "2016377836471529473",
+    "username": "woyaoqifei2027",
+    "name": "liftoff",
+    "replies_today": 1,
+    "status": "one"
    }
   ]
  },
@@ -56,8 +91,8 @@
     "Pro 50 在套餐页上写着用量不限，可是底下又补了一句受防滥用措施限制😂",
     "Plus 用户盼 Pro 50 盼了这么久，结果这个套餐的名字直接把每月 50 刀的价格写在了脸上！"
    ],
-   "views": 1920,
-   "reply_count": 27,
+   "views": 2305,
+   "reply_count": 31,
    "alt_posts": []
   },
   {
@@ -68,10 +103,10 @@
    "post_url": "https://x.com/RachelRifx/status/2132841099937128682",
    "excerpt": "作者推荐 GitHub 上爆火的开源项目 VoiceStudio，说它可以替代 ElevenLabs：能克隆声音，能给外语视频自动配字幕和多语种配音（支持 646 种语言），还能把长文章做成有声书，全程在本地电脑运行。",
    "replies": [
-    "VoiceStudio 一口气支持 646 种语言配音，ElevenLabs 的付费用户估计要开始心疼订阅费了😂",
-    "VoiceStudio 全程都在自己电脑上跑，克隆声音、配字幕、做有声书都不用交 API 费，ElevenLabs 的订阅费还真有点难续下去了！"
+    "VoiceStudio 刚开源，ElevenLabs 的付费用户就得想想订阅还续不续了😂",
+    "VoiceStudio 支持 646 种语言配音，ElevenLabs 的多语种配音生意怕是要被这个免费开源项目抢走一大块！"
    ],
-   "views": 583,
+   "views": 629,
    "reply_count": 6,
    "alt_posts": []
   },
@@ -83,11 +118,11 @@
    "post_url": "https://x.com/Aly12138/status/2132891436563521694",
    "excerpt": "作者建议用 Codex 或 Claude Code 做网站时用上 Playwright Trace Viewer：测试失败时它会记下点了哪个按钮、哪个网络请求失败，作者把它比作给网页测试装的行车记录仪，还附了配置和一段可交给 Codex 的提示词。",
    "replies": [
-    "用户只能截一张报错图发给 AI，可是截图只告诉 AI 最后出了什么错，前面怎么一步步出错它根本看不到😂",
-    "AI 死活复现不了的前端 Bug，Playwright Trace Viewer 却把每次点击和失败的请求都录了下来，这下行车记录仪比截图靠谱多了！"
+    "AI 对着一张报错截图猜了半天，Playwright Trace Viewer 早把前面每一次点击都录下来了😂",
+    "跟 Codex 争论一个前端 Bug 到底存不存在，还不如直接把 Playwright 的 trace.zip 丢给它看！"
    ],
-   "views": 762,
-   "reply_count": 19,
+   "views": 960,
+   "reply_count": 22,
    "alt_posts": []
   },
   {
@@ -98,11 +133,11 @@
    "post_url": "https://x.com/Q1n9H/status/2133021260661846272",
    "excerpt": "作者说 GPT-6.3 Astra 现在能通过视频猜出手机密码，担心以后还有没有隐私；视频画面里用彩色线条标出手指划过手机屏幕的轨迹，下方留着四个密码格。",
    "replies": [
-    "6.3 Astra 光看视频里手指划过的轨迹，就能把手机密码猜出来，锁屏密码以后怕是防不住摄像头了😱",
-    "视频里的手指轨迹都被标成了彩色折线，Astra 顺着这几条线就能还原解锁动作，隐私真的越来越难藏了！"
+    "锁屏密码本来就是防别人偷看的，结果 6.3 Astra 看一段视频就能把密码猜出来😱",
+    "解锁时手指划过的路线都被标成了彩色折线，这锁屏密码等于自己把答案画在了屏幕上！"
    ],
-   "views": 967,
-   "reply_count": 7,
+   "views": 1192,
+   "reply_count": 8,
    "alt_posts": []
   },
   {
@@ -116,8 +151,8 @@
     "谷歌的申诉页也要求先登录才能进去，可是一点进去又被踢回「Verify it's you」，想申诉的人连门都进不去😂",
     "只是在新手机上切了一下 Antigravity，主力谷歌号的所有设备就一起被踢下线，这风控下手也太狠了！"
    ],
-   "views": 662,
-   "reply_count": 2,
+   "views": 1673,
+   "reply_count": 3,
    "alt_posts": []
   },
   {
@@ -128,11 +163,11 @@
    "post_url": "https://x.com/laizhi2001/status/2133037775045972024",
    "excerpt": "作者问 CC Switch 是不是已经凉了：以前配 Claude Code 或 Codex 中转几乎人手一个，后来中转站越来越强，作者配中转 API 改成直连，不再需要这一层。",
    "replies": [
-    "以前配中转几乎人手一个 CC Switch，现在大家都改成直连，它连出场机会都没了😂",
+    "以前配中转几乎人手一个 CC Switch，现在作者自己配中转 API 都改走直连了😂",
     "CC Switch 当初是给中转站当中间人的，结果中转站一变强，这个中间人就先失业了！"
    ],
-   "views": 775,
-   "reply_count": 15,
+   "views": 102222,
+   "reply_count": 85,
    "alt_posts": [
     {
      "post_id": "2132897157544058954",
@@ -149,11 +184,11 @@
    "post_url": "https://x.com/NpieAI/status/2132813671953031202",
    "excerpt": "作者说测了很多轮，想让 DeepSeek-V4.1-Flash-1214 发挥最好，应该用 DeepSeek Harness 加官方 API 直连；为了省钱改用 WorkBuddy 里的同款模型，原生能力会大打折扣。",
    "replies": [
-    "DeepSeek 放到 WorkBuddy 里跑，原生能力直接打了折扣，省钱反而把模型用废了😂",
-    "测了这么多轮，最后还是 DeepSeek Harness 加官方 API 直连最稳，绕一圈纯属折腾！"
+    "为了省钱改用 WorkBuddy 里的 DeepSeek，结果原生能力先被打了折扣😂",
+    "作者测了这么多轮，最后给出的最优解还是 DeepSeek Harness 加官方 API 直连，省钱那条路直接被判了折腾！"
    ],
-   "views": 23800,
-   "reply_count": 20,
+   "views": 34864,
+   "reply_count": 27,
    "alt_posts": []
   },
   {
@@ -167,8 +202,8 @@
     "OpenAI 的模型都强成这样了，大家惦记的居然还是 Pro 50 能不能取消 5 小时限制😂",
     "作者把这句话叫作绝对正确的事实，可是 OpenAI 想封神，先得跟 Pro 50 的 5 小时限制商量一下😂"
    ],
-   "views": 1359,
-   "reply_count": 14,
+   "views": 3918,
+   "reply_count": 19,
    "alt_posts": []
   },
   {
@@ -180,9 +215,9 @@
    "excerpt": "作者说 Claude 封控越来越严，大家都在折腾各种防封办法，怀疑风控是真抓得准还是宁可错杀，每次登录都像开盲盒一样提心吊胆。",
    "replies": [
     "大家都在到处研究 Claude 的防封办法，可是正常登录一次也跟开盲盒一样，谁也不知道这次会不会被误伤😂",
-    "大家到处研究防封姿势，可是连风控是抓得准还是宁可错杀，都还没人说得清！"
+    "Claude 封得越来越严，大家研究防封姿势的劲头，比研究怎么用它干活还足😂"
    ],
-   "views": 601,
+   "views": 622,
    "reply_count": 1,
    "alt_posts": []
   },
@@ -195,10 +230,10 @@
    "excerpt": "作者读了 Anthropic 前线部署工程师（FDE）团队的实战长文，讲企业 Agent 从原型到生产会卡在权限批不下来、业务专家没空、合规没人签字，并总结了先砍需求、开工前定验收标准、用生产脏数据做评测等做法。",
    "replies": [
     "企业里的 Agent 原型几天就能搭出来，可是真落地时系统权限批不下来，最懂业务的专家也没空看输出😂",
-    "Anthropic 的 FDE 写代码只占很小一块，大部分时间都花在抠业务专家脑子里的经验和啃脏数据上！"
+    "原型几天就能拿出来演示，真要进生产却卡在权限和签字上，Agent 最难啃的根本不是代码😂"
    ],
-   "views": 1346,
-   "reply_count": 5,
+   "views": 2301,
+   "reply_count": 7,
    "alt_posts": []
   }
  ]
