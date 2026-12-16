@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-16",
+  "tz": "Asia/Shanghai",
+  "updated_at": "2026-12-16T12:24:00+08:00",
+  "goal": 20,
+  "confirmed": {
+    "people": 5,
+    "replies": 6,
+    "by_user": [
+      {
+        "id": "1937489637389533186",
+        "username": "mspd4100",
+        "name": "鸡骑猫",
+        "replies_today": 2,
+        "status": "capped"
+      },
+      {
+        "id": "2129081968575033344",
+        "username": "Jessie19_0509",
+        "name": "Refil!3am",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1994485839402057728",
+        "username": "YxzRainy",
+        "name": "兴雨",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "1948391508970762240",
+        "username": "ohouhou717",
+        "name": "喵老师",
+        "replies_today": 1,
+        "status": "one"
+      },
+      {
+        "id": "2095392916734976000",
+        "username": "elidlicom",
+        "name": "Litany｜李丰一（道）",
+        "replies_today": 1,
+        "status": "one"
+      }
+    ]
+  },
+  "queue": [
+    {
+      "id": "2073784722132779008",
+      "username": "antonyaigc",
+      "name": "Antony",
+      "post_id": "2132806479195557909",
+      "post_url": "https://x.com/antonyaigc/status/2132806479195557909",
+      "excerpt": "作者说 ChatGPT 订阅用户盼了很久的 Pro 50 本周要来了，既有 Pro 的血统又不用花太多钱，Plus 用户不用再担心额度；配图是 Pro 套餐页，显示 US$50/月，可选 50、200、500 三档。",
+      "replies": [
+        "Pro 50 在套餐页上写着用量不限，可是底下又补了一句受防滥用措施限制😂",
+        "Plus 用户盼 Pro 50 盼了这么久，结果这个套餐的名字直接把每月 50 刀的价格写在了脸上！"
+      ],
+      "views": 1920,
+      "reply_count": 27,
+      "alt_posts": []
+    },
+    {
+      "id": "891906970533351424",
+      "username": "RachelRifx",
+      "name": "Rachel",
+      "post_id": "2132841099937128682",
+      "post_url": "https://x.com/RachelRifx/status/2132841099937128682",
+      "excerpt": "作者推荐 GitHub 上爆火的开源项目 VoiceStudio，说它可以替代 ElevenLabs：能克隆声音，能给外语视频自动配字幕和多语种配音（支持 646 种语言），还能把长文章做成有声书，全程在本地电脑运行。",
+      "replies": [
+        "VoiceStudio 一口气支持 646 种语言配音，ElevenLabs 的付费用户估计要开始心疼订阅费了😂",
+        "VoiceStudio 全程在自己电脑上跑，克隆声音、配字幕、做有声书都不用交 API 费！"
+      ],
+      "views": 583,
+      "reply_count": 6,
+      "alt_posts": []
+    },
+    {
+      "id": "2085927426073522176",
+      "username": "Aly12138",
+      "name": "阿狸｜Aly",
+      "post_id": "2132891436563521694",
+      "post_url": "https://x.com/Aly12138/status/2132891436563521694",
+      "excerpt": "作者建议用 Codex 或 Claude Code 做网站时用上 Playwright Trace Viewer：测试失败时它会记下点了哪个按钮、哪个网络请求失败，作者把它比作给网页测试装的行车记录仪，还附了配置和一段可交给 Codex 的提示词。",
+      "replies": [
+        "用户只能截一张报错图发给 AI，可是截图只告诉 AI 最后出了什么错，前面怎么一步步出错它根本看不到😂",
+        "Playwright 把每一步操作和失败的请求都记下来，AI 修 Bug 终于不用跟用户隔空猜谜了！"
+      ],
+      "views": 762,
+      "reply_count": 19,
+      "alt_posts": []
+    },
+    {
+      "id": "1768674108227895296",
+      "username": "Q1n9H",
+      "name": "忆微eVi",
+      "post_id": "2133021260661846272",
+      "post_url": "https://x.com/Q1n9H/status/2133021260661846272",
+      "excerpt": "作者说 GPT-6.3 Astra 现在能通过视频猜出手机密码，担心以后还有没有隐私；视频画面里用彩色线条标出手指划过手机屏幕的轨迹，下方留着四个密码格。",
+      "replies": [
+        "6.3 Astra 光看视频里手指划过的轨迹，就能把手机密码猜出来，锁屏密码以后怕是防不住摄像头了😱",
+        "视频里的手指轨迹都被标成了彩色折线，Astra 顺着这几条线就能还原解锁动作，隐私真的越来越难藏了！"
+      ],
+      "views": 967,
+      "reply_count": 7,
+      "alt_posts": []
+    },
+    {
+      "id": "2029692299496804354",
+      "username": "TqMiracle18260",
+      "name": "深海的鱼",
+      "post_id": "2133042181174878602",
+      "post_url": "https://x.com/TqMiracle18260/status/2133042181174878602",
+      "excerpt": "作者提醒用 ChatGPT Plus 跑 Codex 的人关掉默认开关：Chat 和 Codex 合并后，深度思考、语音、生图和 Codex 都耗额度，只有 Instant 纯文字不耗，而默认开着的自动提升智能会让普通聊天偷偷耗额度。",
+      "replies": [
+        "Plus 用户只是普通聊两句天，默认开着的自动提升智能就把额度偷偷吃掉了😂",
+        "大家最好去设置里关掉自动切换，日常闲聊改用 Instant，不然 Codex 的额度会被闲聊提前花光！"
+      ],
+      "views": 760,
+      "reply_count": 7,
+      "alt_posts": []
+    },
+    {
+      "id": "1768302018870030336",
+      "username": "laizhi2001",
+      "name": "Yogurt",
+      "post_id": "2133037775045972024",
+      "post_url": "https://x.com/laizhi2001/status/2133037775045972024",
+      "excerpt": "作者问 CC Switch 是不是已经凉了：以前配 Claude Code 或 Codex 中转几乎人手一个，后来中转站越来越强，作者配中转 API 改成直连，不再需要这一层。",
+      "replies": [
+        "以前配中转几乎人手一个 CC Switch，现在大家都改成直连，它连出场机会都没了😂",
+        "CC Switch 当初是给中转站当中间人的，结果中转站一变强，这个中间人就先失业了！"
+      ],
+      "views": 775,
+      "reply_count": 15,
+      "alt_posts": [
+        {
+          "post_id": "2132897157544058954",
+          "post_url": "https://x.com/laizhi2001/status/2132897157544058954",
+          "note": "备选：测 AI 聪不聪明不用看跑分，让它只回是或不是"
+        }
+      ]
+    },
+    {
+      "id": "1689995966047465472",
+      "username": "NpieAI",
+      "name": "嗯哌AI",
+      "post_id": "2132813671953031202",
+      "post_url": "https://x.com/NpieAI/status/2132813671953031202",
+      "excerpt": "作者说测了很多轮，想让 DeepSeek-V4.1-Flash-1214 发挥最好，应该用 DeepSeek Harness 加官方 API 直连；为了省钱改用 WorkBuddy 里的同款模型，原生能力会大打折扣。",
+      "replies": [
+        "DeepSeek 放到 WorkBuddy 里跑，原生能力直接打了折扣，省钱反而把模型用废了😂",
+        "测了这么多轮，最后还是 DeepSeek Harness 加官方 API 直连最稳，绕一圈纯属折腾！"
+      ],
+      "views": 23800,
+      "reply_count": 20,
+      "alt_posts": []
+    },
+    {
+      "id": "2048618627755376640",
+      "username": "PrismChemAI",
+      "name": "Prism",
+      "post_id": "2133019782106513814",
+      "post_url": "https://x.com/PrismChemAI/status/2133019782106513814",
+      "excerpt": "作者说一个绝对正确的事实：OpenAI 离封神只差一个没有 5 小时限制的 Pro 50 套餐。",
+      "replies": [
+        "OpenAI 的模型都强成这样了，大家惦记的居然还是 Pro 50 能不能取消 5 小时限制😂",
+        "Pro 50 只要还带着 5 小时限制，大家就觉得 OpenAI 离封神还差这一步！"
+      ],
+      "views": 1359,
+      "reply_count": 14,
+      "alt_posts": []
+    },
+    {
+      "id": "2116951261715349504",
+      "username": "nero3692",
+      "name": "nero",
+      "post_id": "2132792422694547576",
+      "post_url": "https://x.com/nero3692/status/2132792422694547576",
+      "excerpt": "作者说 Claude 封控越来越严，大家都在折腾各种防封办法，怀疑风控是真抓得准还是宁可错杀，每次登录都像开盲盒一样提心吊胆。",
+      "replies": [
+        "Claude 封控越来越严，正常登录一次都跟开盲盒一样，谁也不知道这次会不会被封😂",
+        "大家到处研究防封姿势，可是连风控是抓得准还是宁可错杀，都还没人说得清！"
+      ],
+      "views": 601,
+      "reply_count": 1,
+      "alt_posts": []
+    },
+    {
+      "id": "2107806916454109184",
+      "username": "Suercha007",
+      "name": "苏茶",
+      "post_id": "2132860734174384553",
+      "post_url": "https://x.com/Suercha007/status/2132860734174384553",
+      "excerpt": "作者读了 Anthropic 前线部署工程师（FDE）团队的实战长文，讲企业 Agent 从原型到生产会卡在权限批不下来、业务专家没空、合规没人签字，并总结了先砍需求、开工前定验收标准、用生产脏数据做评测等做法。",
+      "replies": [
+        "企业里的 Agent 原型几天就能搭出来，可是真落地时系统权限批不下来，最懂业务的专家也没空看输出😂",
+        "Anthropic 的 FDE 写代码只占很小一块，大部分时间都花在抠业务专家脑子里的经验和啃脏数据上！"
+      ],
+      "views": 1346,
+      "reply_count": 5,
+      "alt_posts": []
+    }
+  ]
+}
